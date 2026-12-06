@@ -1,0 +1,164 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "rivieres-du-chef-et-ashuapmushuan-bernard-goutier-2022",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Rapid/water classes (length in m or km; black for lower difficulty, red for RIII+/SIII+ requiring scouting; hyphenated grades like RII-III increase from low [EB] to high [EH] water, while reverse grades like SIII-II decrease from EB to EH): EV = Eau-vive (swifts); RI/RII (black) and RIII–RVI (red) = rapids; SII (black) and SIII–SVI (red) = ledges/drops (seuils); C with red U-bracket = Chute (falls); K with red U-bracket = Cascade; cross-river black/red hash marks indicate rapid extent. Yellow diamond with black portager icon + distance = portage. Green single tent + digit (1–5) + letter (A–E) = campsite (capacity 1–5 tents); green double tent + G + letter (A–E) = group campsite (>5 tents); camping quality A excellent, B très bon, C correct, D passable, E médiocre/dépannage. Yellow numbered circle = map sheet number (1 = start of mapped route). Purple circle with km + leader dot = river distance in 5 km increments (km 0 = mouth). Green compass rose (red half-needle = geographic North) = map orientation. Solid black bar across river = ~1 km overlap boundary between adjacent sheets. Unlisted recurring icons on map sheets: red square white canoeist icon ('Accès km ...') = road/river access point; brown cabin icon = chalet/camp.",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière du Chef",
+    "Rivière Ashuapmushuan",
+    "Lac Laganière",
+    "Lac des Canots",
+    "Lac Complexe",
+    "Ruisseau Desautels",
+    "Lac Desautels",
+    "Lac des Portages",
+    "Chute de la Chaudière",
+    "Île du Notaire"
+  ],
+  "nts_sheets": [
+    "32A/14",
+    "32A/15",
+    "32H/03",
+    "32H/06",
+    "32H/11",
+    "32H/12",
+    "32H/13",
+    "32H/14",
+    "32I/04"
+  ],
+  "observed_flow_text": "Entre 300 et 210 m³/s (août 2020); entre 220 et 450 m³/s (fin juillet 2020); entre 225 et 150 m³/s (début juillet 2016); entre 160 et 210 m³/s (fin juillet 2013) — Station hydrique 061901 pour l'Ashuapmushuan",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "legend"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "inset_detail"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "All 15 Toporama river sheets (pages 3–15, 17–18) and the satellite detail sheet (page 16) are rotated 180° (South up / North down) so the southward-flowing river runs bottom-to-top (river-right = page-right); consequently all base topo text, geographic lat/lon ticks, and printed UTM grid labels (including full principal labels like 613000 m E / 5465000 m N at the top-right neatline corner) are upside down.",
+    "Combines two sequential rivers in one PDF: sheets 1–8 (pages 3–10, 'Du Chef-Ashuapmushuan 2022') map Rivière du Chef from Lac Laganière (km 280) to the confluence (km 145); sheets 9–15 (pages 11–18, 'Ashuapmushuan 2022') continue down Rivière Ashuapmushuan from km 145 to Île du Notaire (km 45), ending 45 km upstream of the km 0 mouth at Lac Saint-Jean.",
+    "Page 16 (sheet 13A) is a full-page ungridded satellite/aerial photo enlargement of Petites Chutes Chaudière, Chute de la Chaudière, and Rapide du Goujon portages with no Toporama base map or UTM grid.",
+    "Pages 3, 4, 8, 13, 14, and 15 contain rectangular pasted high-resolution satellite photo insets (e.g., Maxar Technologies) overlaid onto the Toporama base rasters to show detailed rapid/falls lines (Rapide du Fer à Cheval, Rapide des Îles, Rapide des Deux Portages, Chute de la Chaudière, Petites Chutes Chaudière) and must be masked during automated base-map grid/channel extraction.",
+    "Pages 8, 13, 17, and 18 place the title/licence/NTS/NAD83 header text vertically (rotated 90°) along the right margin instead of horizontally along the top margin.",
+    "Several Toporama river sheets span multiple NTS 1:50,000 sheets seamlessly (e.g., 32H13-32H14, 32H13-H12-H11, 32H12-H11, 32H06-H11, 32H03-32A14) with ~1 km inter-sheet overlap marked by solid black horizontal bars.",
+    "Page 1 text mentions '(voir page suivante pour la carte de localisation)', but page 2 contains only the legend and no overview/location map is present in the PDF.",
+    "Page 1 base-map table has a minor typo '32 I04 1'; page 3 sheet header confirms NTS sheet 32I04.",
+    "Dual hyphenated rapid ratings encode flow-dependent difficulty (e.g., RII-III increases with water level; SIII-II decreases with water level), and several rapids note island splits or alternate side-creek cordelle routes."
+  ],
+  "survey_date": "1995, 2002, 2013, 2016, 2019, 2020 (édition mai 2022)",
+  "catalog_row": {
+    "guide_slug": "rivieres-du-chef-et-ashuapmushuan-bernard-goutier-2022",
+    "file": "rivieres-du-chef-et-ashuapmushuan-bernard-goutier-2022.pdf",
+    "watershed": "06 - Saguenay et lac Saint-Jean",
+    "river": "Rivières du Chef et Ashuapmushuan Bernard Goutier 2022",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Bernard Goutier",
+    "year": "2022",
+    "meta": "",
+    "map": "Rivières du Chef et Ashuapmushuan",
+    "url": "https://cartespleinair.org/cartes/rivieres-du-chef-et-ashuapmushuan-bernard-goutier-2022",
+    "mb": "11.08",
+    "pages": "18",
+    "pages_with_large_raster": "16",
+    "vector_map_pages": "0",
+    "total_images": "223",
+    "median_raster_ppi": "231.0",
+    "max_raster_px": "1965x2543",
+    "text_chars": "18607",
+    "map_page_text_median": "612",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "40.0",
+    "sample_blue_frac": "0.0785",
+    "datum_mentions": "15",
+    "nad27_mentions": "0",
+    "nad83_mentions": "15",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "32A14;32A15;32H03;32H06;32H11;32H12;32H13;32H14;32I04",
+    "rapid_grade_tokens": "340",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "No dedicated legend page in PDF; symbols observed on map sheets follow standard Cartes Plein Air / Bernard Goutier conventions: green-bordered squares with 1 or 2 red-and-white tents for campsites (coded GB/GC/MB/MC/PB/PC or numeric tent capacity such as 2B/3B/4B/5B/6B with substrate/water-level notes like Sable, Sable et cailloux, Galets, Eau basse, Eau moyenne); green-bordered squares with red portager/canoe-carrier silhouette and red/magenta lines for portages (distances in metres, P1/P2); black double brackets/hatching along channel with black text for rapids/swifts (EV = eau vive, RI, RII, SII = seuil) and red text for harder rapids, chutes, portages, and cordelles (RIII–RV, Chute, Cordelle); purple filled circles with black leader lines for 5 km distance markers (405 km down to 0 km); yellow filled circles for sheet numbers (1–28); thick straight black bars across the river marking sheet-to-sheet overlap/join lines; black square with white floatplane icon for floatplane drop-off points; black house/cabin icons for cabins and outfitters (e.g., Pourvoirie Hipou).",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Lac Natashquan",
+    "Rivière Natashquan",
+    "Rivière Lejamtel",
+    "Rivière Mercereau",
+    "Rivière Kachekaosipou",
+    "Rivière Mistanipisipou",
+    "Rivière Natashquan Est",
+    "Rivière Le Doré",
+    "Rivière Natashquan Ouest",
+    "Pont de la route 138"
+  ],
+  "nts_sheets": [
+    "12K/04",
+    "12K/05",
+    "12K/12",
+    "12K/13",
+    "12M/16",
+    "12N/04",
+    "12N/05",
+    "12N/12",
+    "12N/13",
+    "13D/01",
+    "13D/06",
+    "13D/07"
+  ],
+  "observed_flow_text": "Entre 200 et 300 m³/s station hydrique 074903, date mi-juillet 2012",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "index_overview"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    },
+    {
+      "page": 19,
+      "role": "river_sheet"
+    },
+    {
+      "page": 20,
+      "role": "river_sheet"
+    },
+    {
+      "page": 21,
+      "role": "river_sheet"
+    },
+    {
+      "page": 22,
+      "role": "river_sheet"
+    },
+    {
+      "page": 23,
+      "role": "river_sheet"
+    },
+    {
+      "page": 24,
+      "role": "river_sheet"
+    },
+    {
+      "page": 25,
+      "role": "river_sheet"
+    },
+    {
+      "page": 26,
+      "role": "river_sheet"
+    },
+    {
+      "page": 27,
+      "role": "river_sheet"
+    },
+    {
+      "page": 28,
+      "role": "river_sheet"
+    },
+    {
+      "page": 29,
+      "role": "river_sheet"
+    },
+    {
+      "page": 30,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "All 28 river map sheets are rotated non-north-up so the river flows bottom-to-top on each portrait page, using three distinct rotations across the PDF.",
+    "Pages 3–9 (sheets 1–7): Toporama base raster is rotated 90° CCW (East is UP, North arrow points LEFT); header/NTS/copyright text runs vertically bottom-to-top along the right margin while paddling overlays are upright.",
+    "Pages 10–29 (sheets 8–27): Toporama base raster is rotated 180° (South is UP, North arrow points DOWN); all base-map labels, contour values, and outer-frame UTM/lat-lon margin labels (e.g., 577000 m E, 5701000 m N) are upside-down (UTM Eastings decrease left-to-right; UTM Northings and latitudes increase top-to-bottom), while header text along the top margin and paddling overlays are upright.",
+    "Page 30 (sheet 28, estuary/mouth, km 10–0): Toporama base raster is rotated 90° CW (West is UP, true North is RIGHT; header text runs vertically top-to-bottom along the left margin), BUT the printed North arrow erroneously points LEFT (180° reversed / pointing South).",
+    "Page 2 index map (Localisation des cartes) only plots boxes 1–27 and omits sheet 28 (page 30, estuary/mouth).",
+    "No dedicated legend page is included in the PDF.",
+    "Nine river sheets stitch across two adjacent 1:50,000 NTS topo sheets (p5 13D06-D07, p8 13D01-D07, p11 13D01-12M16, p13 12M16-12N13, p14 12N13-12N12, p16 12N12-12N05, p18 12N04-12N05, p21 12K13-12N04, p28 12K04-12K05); sheet 9 (p11) also crosses the Quebec–Newfoundland & Labrador border.",
+    "Thick straight black sheet-join/overlap bars are drawn across the river channel near the ends of consecutive sheets and must not be mistaken for ledges or dams by automated channel tracers.",
+    "Below km 280 and near the estuary (sheets 27–28), the river becomes wide and braided with extensive sandbars and alternate channels; lower section also includes seven numbered chutes (1ère to 7ème chute) with portages."
+  ],
+  "survey_date": "2010–2012 (Relevé: Christian Hudon 2010 km 405–285; FQCK 2002 km 285–0; mise à jour Bernard Goutier mi-juillet 2012; cartographie septembre 2013)",
+  "catalog_row": {
+    "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+    "file": "riviere-natashquan-bernard-goutier-2013.pdf",
+    "watershed": "07 - Saint-Laurent nord-est",
+    "river": "Natashquan",
+    "section": "du lac Natashquan à l'embouchure (golfe du Saint-Laurent)",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "420 km",
+    "length_km": "420.0",
+    "author": "Bernard Goutier",
+    "year": "2013",
+    "meta": "Rivière Natashquan Bernard Goutier 2013",
+    "map": "Rivière Natashquan",
+    "url": "https://cartespleinair.org/cartes/riviere-natashquan-bernard-goutier-2013",
+    "mb": "16.14",
+    "pages": "30",
+    "pages_with_large_raster": "29",
+    "vector_map_pages": "0",
+    "total_images": "111",
+    "median_raster_ppi": "199.7",
+    "max_raster_px": "1965x2543",
+    "text_chars": "14111",
+    "map_page_text_median": "333",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "32.0",
+    "sample_blue_frac": "0.0544",
+    "datum_mentions": "28",
+    "nad27_mentions": "0",
+    "nad83_mentions": "28",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "12K04;12K05;12K12;12K13;12M16;12N04;12N05;12N12;12N13;13D01;13D06;13D07",
+    "rapid_grade_tokens": "228",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

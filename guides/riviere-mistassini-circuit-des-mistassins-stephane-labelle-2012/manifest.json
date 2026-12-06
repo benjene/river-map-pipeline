@@ -1,0 +1,133 @@
+{
+  "datum_hint": "NAD27",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "riviere-mistassini-circuit-des-mistassins-stephane-labelle-2012",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "two_digit_only",
+  "km_direction": "from_mouth",
+  "legend_summary": "No dedicated legend page; symbols observed on p2 and map sheets (p3–p11): white black-outlined triangles with tent-count/group and quality codes (e.g., 1C, 2B, 3B, 3D, GB, GD) and notes ('Plage', 'Plage île', 'Surélevé 6m') = campsites; black rounded square with white canoe-carrying paddler = river access/launch; black car in white circle (defined on p2) = verified road parking; black house/chalet icons = cottages along river/road; binoculars/person icon ('Belvédère sur route') = road lookout; short cross-channel bars with callout lines labelled 'E.V.' (eau vive), 'R1', 'R4', 'Chute' = swift water, rapids, and falls; white ovals ('55 km'–'165 km') = river distance from mouth every 5 km; blue rounded rectangles ('Panneau 25 km', '30 km', '35 km') = large forestry-road km signs posted along the river; orange-brown line with red dots and red 'XX km' labels = parallel logging road and road km posts; large black vertical 'N' with downward arrow = South-up (180° rotated) north arrow.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Mistassini",
+    "Girardville",
+    "Lac Blondelas",
+    "Lac aux Huards",
+    "Lac des Cygnes",
+    "Rivière Papillon",
+    "Rivière Samaqua",
+    "Lac à la Truite",
+    "Notre-Dame-de-Lorette"
+  ],
+  "nts_sheets": [
+    "32A/15",
+    "32A/16",
+    "32H/01",
+    "32H/02",
+    "32H/07",
+    "32H/10",
+    "32H/15"
+  ],
+  "observed_flow_text": "Niveau : moyen-haut",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "All 9 river map sheets (p3–p11) are rotated 180° (South-up): north arrows point straight down and all underlying NTS topo text, feet contours, and pale-blue two-digit UTM grid labels are upside down so the river flows from bottom to top on each page.",
+    "River sheets are ordered in reverse (downstream-to-upstream) in the PDF: Carte 9 de 9 (p3, km 55–65, Girardville) through Carte 1 de 9 (p11, km 165+).",
+    "Three sheets are unverified or unsurveyed: p3 (Carte 9 de 9) is stamped 'RELEVÉ NON VÉRIFIÉ SUR CETTE PAGE', and p10–p11 (Cartes 2 and 1 de 9) are stamped 'SECTION NON RELEVÉE'.",
+    "Dual km numbering systems appear on the maps: white ovals show river km from mouth (55–165 km, decreasing downstream), while blue 'Panneau XX km' boxes and red road dots ('26 km', '28 km', etc.) show forestry-road mileage (~70 km lower than river km).",
+    "Only the white title/metadata box in the corner of each map sheet (plus one GPS text line on p3) is live PDF text; all paddling annotations, symbols, km markers, and north arrows are burned into the single colour topo raster per map page (misleading automated classification as F2_layered_toporama).",
+    "Each map sheet title box prints 'Grille UTM NAD27 Canada' (matching the NAD27 1:50,000 base map with feet contours and XK/XL 100 km square designators), while also giving an approximate sheet centre labelled 'Coord. Centre (Google Maps)' in WGS84 lat/lon.",
+    "Several pages stitch multiple NTS 1:50k sheets across sheet seams (e.g., p3 spans 32H/02, 32A/15, 32H/01, and 32A/16; p8 also crosses the 100 km UTM grid square boundary).",
+    "Despite 'Circuit des Mistassins' in the title, the route is a single-stem linear ~80 km (km 152–72, mapped km 165–55) semi-wilderness moving-water river descent with very few rapids (E.V./R1) and a parallel logging road, not a multi-branch lake circuit.",
+    "Page 1 embeds a regional location/highway overview map (with Rivière Mistassini highlighted in yellow) in the left column alongside the technical narrative text; 2012 edition updates 2009 survey with parking and forestry-truck notes from Eric Audet."
+  ],
+  "survey_date": "25 juillet au 1er août 2009",
+  "catalog_row": {
+    "guide_slug": "riviere-mistassini-circuit-des-mistassins-stephane-labelle-2012",
+    "file": "riviere-mistassini-circuit-des-mistassins-stephane-labelle-2012.pdf",
+    "watershed": "06 - Saguenay et lac Saint-Jean",
+    "river": "Rivière Mistassini - circuit des Mistassins Stéphane Labelle 2012",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Stéphane Labelle",
+    "year": "2012",
+    "meta": "",
+    "map": "Rivière Mistassini - circuit des Mistassins",
+    "url": "https://cartespleinair.org/cartes/riviere-mistassini-circuit-des-mistassins-stephane-labelle-2012",
+    "mb": "6.29",
+    "pages": "11",
+    "pages_with_large_raster": "9",
+    "vector_map_pages": "0",
+    "total_images": "11",
+    "median_raster_ppi": "141.2",
+    "max_raster_px": "2400x3150",
+    "text_chars": "6622",
+    "map_page_text_median": "141",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "33.0",
+    "sample_blue_frac": "0.0459",
+    "datum_mentions": "9",
+    "nad27_mentions": "9",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "32A/15;32A/16;32H/01;32H/02;32H/07;32H/10;32H/15",
+    "rapid_grade_tokens": "1",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "flatwater_or_circuit",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

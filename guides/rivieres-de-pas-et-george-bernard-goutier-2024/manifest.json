@@ -1,0 +1,307 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Rapids/whitewater marked with transverse channel hatch bars and length in m or km: EV = eau-vive (swifts); RI, RII (black) = rapid class I-II; RIII, RIV, RV, RVI (red) = harder rapids class III-VI typically requiring scouting; SII (black) = ledge class II; SIII-SVI (red) = harder ledges class III-VI; C + red bracket = chute (waterfall); K + red bracket = cascade. Blue square paddler icon = put-in or take-out. Yellow diamond canoe-carrier icon + distance (m/km) = portage. Single green tent + digit (1-5 tents) + quality letter (A excellent, B tres bon, C correct, D passable, E mediocre/depannage) = campsite (e.g., 3C). Double green tent + G + quality letter = group campsite (>5 tents, e.g., GC, GB, GD). Brown log cabin icon = camp or cabin/outfitter. Orange square hiker icon = hiking trail. Yellow numbered circle (1-44) = map sheet number from start of route. Purple circle with leader dot (0 km) = river distance in 5 km increments from km 0 at Riviere George mouth (Ungava Bay). Green compass rose = geographic north orientation. Dashed black arrow = rapid continues onto next sheet. Thick black bar = ~1 km sheet overlap boundary. Maps oriented upstream-to-downstream (bottom-to-top) at 1:50,000 (1 cm = 500 m). Tidal sheets p46-47 also use MH (maree haute) and MB (maree basse).",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Lac Attikamagen",
+    "Lac Frederickson",
+    "Lac des Gentianes",
+    "Rivière De Pas",
+    "Lac de la Hutte Sauvage",
+    "Pointe Wedge",
+    "Rivière Falcoz",
+    "Rivière George",
+    "Chutes Helen",
+    "Kangiqsualujjuaq"
+  ],
+  "nts_sheets": [
+    "23J15",
+    "23J16",
+    "23O01",
+    "23P03",
+    "23P04",
+    "23P05",
+    "23P06",
+    "23P11",
+    "23P14",
+    "23P15",
+    "24A02",
+    "24A07",
+    "24A10",
+    "24A14",
+    "24A15",
+    "24H03",
+    "24H06",
+    "24H11",
+    "24H12",
+    "24H13",
+    "24H14",
+    "24I04",
+    "24I05",
+    "24I12",
+    "24J08",
+    "24J09",
+    "24J16"
+  ],
+  "observed_flow_text": "Niveau estimé bas, entre 720 et 400 m3/s à la station hydrométrique 104803 du centre d'expertise hydrique du Québec située à la fin du lac de la Hutte Sauvage.",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "index_overview"
+    },
+    {
+      "page": 4,
+      "role": "index_overview"
+    },
+    {
+      "page": 5,
+      "role": "legend"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    },
+    {
+      "page": 19,
+      "role": "river_sheet"
+    },
+    {
+      "page": 20,
+      "role": "river_sheet"
+    },
+    {
+      "page": 21,
+      "role": "river_sheet"
+    },
+    {
+      "page": 22,
+      "role": "river_sheet"
+    },
+    {
+      "page": 23,
+      "role": "river_sheet"
+    },
+    {
+      "page": 24,
+      "role": "river_sheet"
+    },
+    {
+      "page": 25,
+      "role": "river_sheet"
+    },
+    {
+      "page": 26,
+      "role": "river_sheet"
+    },
+    {
+      "page": 27,
+      "role": "river_sheet"
+    },
+    {
+      "page": 28,
+      "role": "river_sheet"
+    },
+    {
+      "page": 29,
+      "role": "river_sheet"
+    },
+    {
+      "page": 30,
+      "role": "river_sheet"
+    },
+    {
+      "page": 31,
+      "role": "river_sheet"
+    },
+    {
+      "page": 32,
+      "role": "river_sheet"
+    },
+    {
+      "page": 33,
+      "role": "river_sheet"
+    },
+    {
+      "page": 34,
+      "role": "river_sheet"
+    },
+    {
+      "page": 35,
+      "role": "river_sheet"
+    },
+    {
+      "page": 36,
+      "role": "river_sheet"
+    },
+    {
+      "page": 37,
+      "role": "river_sheet"
+    },
+    {
+      "page": 38,
+      "role": "river_sheet"
+    },
+    {
+      "page": 39,
+      "role": "river_sheet"
+    },
+    {
+      "page": 40,
+      "role": "river_sheet"
+    },
+    {
+      "page": 41,
+      "role": "river_sheet"
+    },
+    {
+      "page": 42,
+      "role": "river_sheet"
+    },
+    {
+      "page": 43,
+      "role": "river_sheet"
+    },
+    {
+      "page": 44,
+      "role": "river_sheet"
+    },
+    {
+      "page": 45,
+      "role": "river_sheet"
+    },
+    {
+      "page": 46,
+      "role": "river_sheet"
+    },
+    {
+      "page": 47,
+      "role": "river_sheet"
+    },
+    {
+      "page": 48,
+      "role": "river_sheet"
+    },
+    {
+      "page": 49,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Rotated Toporama base rasters (all PDF pages have rot=0, oriented bottom-to-top upstream-to-downstream): 7 sheets rotated 90 deg CCW (North left, vertical right-margin footer) on PDF pages 7, 9, 10, 11, 13, 20, 46 (maps 2, 4, 5, 6, 8, 15, 41); 3 sheets rotated 90 deg CW (North right, vertical left-margin footer) on PDF pages 31, 43, 45 (maps 26, 38, 40); remaining 34 river sheets are North-up.",
+    "UTM zone change across 66 deg W: PDF pages 6-9 (maps 1-4, Lac Attikamagen to Lac McNeil) use UTM Zone 19N (eastings ~652000-681000 m E, slightly extended east of 66 deg W on p9); PDF pages 10-49 (maps 5-44) use UTM Zone 20N (eastings ~320000-400000 m E), including westernmost sheets p45-49 (NTS 24J) where Zone 20N is extended west of 66 deg W.",
+    "Multi-river route across watershed divide: starts on Lac Attikamagen (Labrador, km 629 on p6), crosses lake-to-lake portage divide (p7) into Riviere De Pas (p6-p20, maps 1-15), then joins Riviere George at km 400 (p20, map 15) down to Kangiqsualujjuaq at km 15-20 (p49, map 44).",
+    "Duplicate raster and text layer on PDF page 9 (map 4): base raster object is drawn twice with a cropped/offset border visible along the top and left margins, and annotation/footer text strings are duplicated in the PDF text layer.",
+    "PDF page 45 (map 40) uses a slightly different raster size (1278x1652 with smask vs 1275x1650 on all other sheets) and has narrow white margin gaps inside the neatline at top/left.",
+    "PDF page 30 (map 25) includes an extra black 'N' north arrow on the upper left in addition to the standard green compass rose on the upper right.",
+    "Page 2 NTS table lists 25 sheets and omits 24H12 (shown in footers of p38-39) and 24J16 (shown in footer of p49); p32 footer omits 'NAD83' and p39 writes 'NAD 83' with a space.",
+    "Kilometrage starts at km 0 at Riviere George mouth in Ungava Bay (so Kangiqsualujjuaq is at ~km 15-20, differing from Lester Kovac's guide where km 0 is at the village); p48 uses uppercase 'KM' ('30 KM', '35 KM').",
+    "Tidal/saltwater lower reach (p46-p49): tides start at km 52 (Rapide Ulittaniup-Killinga/Sarvallak, p46) and saltwater near km 39 (p47); p46-p47 use 'MH' (maree haute) and 'MB' (maree basse) rapid annotations not listed in the p5 legend.",
+    "Lake-crossing sheets (p6-p8) include black directional track lines across open lakes; all river sheets draw thick solid black overlap boundary bars across the river (~1 km overlap)."
+  ],
+  "survey_date": "1983 (FQCK initial); 1996 (Drouin/Boiteau); 2005, 2016 (Goutier); 2008 (Kovac); updates 2016, 2022, 2023; cartography June 2023, 2024 edition",
+  "catalog_row": {
+    "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+    "file": "rivieres-de-pas-et-george-bernard-goutier-2024.pdf",
+    "watershed": "10 - Baie d'Ungava",
+    "river": "Rivières de Pas et George Bernard Goutier 2024",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Bernard Goutier",
+    "year": "2024",
+    "meta": "",
+    "map": "Rivières de Pas et George",
+    "url": "https://cartespleinair.org/cartes/rivieres-de-pas-et-george-bernard-goutier-2024",
+    "mb": "16.82",
+    "pages": "49",
+    "pages_with_large_raster": "46",
+    "vector_map_pages": "0",
+    "total_images": "462",
+    "median_raster_ppi": "149.9",
+    "max_raster_px": "1278x1652",
+    "text_chars": "28837",
+    "map_page_text_median": "299",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "31.0",
+    "sample_blue_frac": "0.12",
+    "datum_mentions": "44",
+    "nad27_mentions": "0",
+    "nad83_mentions": "44",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "23J15;23J16;23O01;23P03;23P04;23P05;23P06;23P11;23P14;23P15;24A02;24A07",
+    "rapid_grade_tokens": "236",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

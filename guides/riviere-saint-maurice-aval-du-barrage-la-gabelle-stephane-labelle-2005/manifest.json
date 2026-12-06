@@ -1,0 +1,98 @@
+{
+  "datum_hint": "NAD27",
+  "grid_color": "red",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "No dedicated legend page; inline map annotations and Page 1 text define symbols: black flag with dot + 'Départ' / 'Arrivée' = put-in (below Barrage La Gabelle) and take-out (between bridges at Trois-Rivières); boxed 'RI' and 'E.V.' with leader lines to parallel black cross-channel tick bars = Class I rapids (larger waves) and swift water / eau vive respectively; white ovals ('20 km', '15 km', '10 km', '5 km', '0 km') with leader lines = distance upstream from mouth; boxed 'Fontaine du diable' with UTM NAD27 GPS coordinate = point of interest (natural methane spring); 'Petite plage' / 'Plage' with leader lines = beaches; 'Voir page précédente' with 3 black arrows on p4 = overlap reference to p3; red dashed line = 1 km UTM NAD27 Canada grid (Zone 18T). No campsites, portages, ledges, or falls are marked (p1 confirms no camping and no major hazards).",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière Saint-Maurice",
+    "Barrage La Gabelle",
+    "Ruisseau Millette",
+    "Pointe aux Baptêmes",
+    "Lac Saint-Cyr",
+    "Lac Saint-Michel",
+    "Lieu historique national des Forges-du-Saint-Maurice (Les Vieilles-Forges)",
+    "Pointe à la Hache",
+    "Pointe à Poulin",
+    "Trois-Rivières"
+  ],
+  "nts_sheets": [
+    "31I/07"
+  ],
+  "observed_flow_text": "Débit: moyen (relevé du 9 juillet 2005)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "access_map"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Dual UTM grids on river sheets: the labeled 1 km UTM NAD27 Canada grid matching collar coordinates (Zone 18T, 672000 m E..84, 5140000 m N..46) is overlaid in dashed red, while the underlying NRCan 1:50,000 Toporama raster retains its original faint pale-blue 1 km grid (shifted ~200 m south and slightly rotated, typical of NAD83 base vs NAD27 overlay).",
+    "Neatline UTM coordinate numbers and lat/lon ticks (72°45'..37', 46°23'..27') are rasterized into the low-res (~86 ppi) base map image, whereas '18T' and all paddling annotations, km ovals, leader lines, rapid limit ticks, and north arrow are separate PDF text/vector overlays.",
+    "Catalog metadata lists 51 km (Grand-Mère to embouchure), but this PDF explicitly covers only the final 22 km downstream of Barrage La Gabelle to Trois-Rivières (km 22 to km 0).",
+    "Page 3 has a thin blue partial rectangle in its lower-right corner indicating overlap with Page 4; Page 4 overlaps that bend at its top-left with a 'Voir page précédente' callout and 3 arrows to avoid re-annotating features already marked on Page 3.",
+    "Mixed page orientations: pages 1–2 are portrait, pages 3–4 (river map sheets) are landscape (north-up).",
+    "Page 3 includes an explicit printed UTM NAD27 GPS waypoint for Fontaine du diable (18 T 680269 5140662) that aligns accurately with the dashed red NAD27 grid and can serve as a ground-control check.",
+    "Page 2 contains pasted 2005 Yahoo!/GDT street-map screenshots for put-in (Sortie 202) and take-out (Sortie 201) access."
+  ],
+  "survey_date": "2005-07-09",
+  "catalog_row": {
+    "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+    "file": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005.pdf",
+    "watershed": "05 - Saint-Laurent nord-ouest",
+    "river": "Saint-Maurice",
+    "section": "de Grand-Mère à l'embouchure (Saint-Laurent)",
+    "difficulty": "2 - Novice",
+    "environment": "C — Civilised",
+    "length_raw": "51 km",
+    "length_km": "51.0",
+    "author": "Stéphane Labelle",
+    "year": "2005",
+    "meta": "Rivière Saint-Maurice - Aval du barrage La Gabelle Stéphane Labelle 2005",
+    "map": "Rivière Saint-Maurice - Aval du barrage La Gabelle",
+    "url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+    "mb": "3.91",
+    "pages": "4",
+    "pages_with_large_raster": "2",
+    "vector_map_pages": "0",
+    "total_images": "7",
+    "median_raster_ppi": "86.4",
+    "max_raster_px": "1912x735",
+    "text_chars": "4584",
+    "map_page_text_median": "319",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "120.0",
+    "sample_blue_frac": "0.0287",
+    "datum_mentions": "3",
+    "nad27_mentions": "3",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "18T",
+    "scales": "1:50000",
+    "nts_sheets": "31I/07",
+    "rapid_grade_tokens": "3",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Rapids/water (distances in m or km; black perpendicular tick marks along channel for extended rapids): EV = Eau-vive; RI, RII = Rapide classes I-II (black); RIII, RIV, RV, RVI = Rapide classes III-VI (red, reconnaissance recommended); SII = Seuil class II (black); SIII-SVI = Seuil classes III-VI (red); C + red U-bracket = Chute; K + red U-bracket = Cascade. Access/portage: red paddler icon on olive-green square = mise à l'eau / point de sortie; red portager carrying canoe on olive-green square + distance (m/km) = portage. Camps/buildings: single red-and-white tent on olive-green square + [1-5][A-E] (e.g. 3C) = campsite (1-5 tents + quality A excellent to E médiocre/dépannage); double tents + G[A-E] (e.g. GB, GC) = group campsite (>5 tents); black restrooms/tent/picnic icon = camping aménagé (avec réservation, 6$/personne/nuit); black house silhouette = camp ou chalet. Navigation: yellow numbered circle (1-13) = sheet number from upstream start; purple circle (0 km, 5 km increments) with dot-leader = river km from mouth (km 0 = embouchure); black N arrow = geographic North; heavy black line across river = ~1 km inter-sheet overlap boundary. Maps oriented upstream-to-downstream (map-right = river-right), base scale 1:32,000 (1 cm = 320 m).",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Lac Bonaventure",
+    "Petit lac Bonaventure",
+    "Rivière Bonaventure",
+    "Ruisseau Triangle",
+    "Ruisseau Cotton",
+    "Rivière Bonaventure Ouest",
+    "Baie des Chaleurs"
+  ],
+  "nts_sheets": [
+    "22A/03",
+    "22A/04",
+    "22A/05",
+    "22A/06",
+    "22A/11",
+    "22A/12",
+    "22A/13"
+  ],
+  "observed_flow_text": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "legend"
+    },
+    {
+      "page": 3,
+      "role": "index_overview"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "180-degree rotated base rasters on 12 of 13 river sheets (pages 4-11 and 13-16; North arrow points DOWN) so the southward-flowing river reads bottom-to-top (upstream-to-downstream, map-right = river-right); all Toporama text, contour values, and neatline UTM/lat-lon labels are upside down in the base raster while overlaid PDF paddling marks are upright.",
+    "Page 12 (sheet 9) is rotated 90 degrees clockwise relative to North (North arrow points RIGHT) to keep a westward-bending reach flowing upward, and its page header/metadata text runs vertically along the left margin (rotated 90 degrees CCW) while map annotations remain upright portrait.",
+    "Catalog row metadata mismatch: catalog lists only 62 km ('du lac Bonaventure jusqu'à Big Ouest'), whereas the actual 2021 PDF maps the full 127 km of Rivière Bonaventure from Lac Bonaventure (km 127, p4) to the mouth in Baie des Chaleurs (km 0, p16).",
+    "Toporama 1:50,000 federal base rasters (NAD83, UTM Zone 20N, 1 km black grid) are enlarged to 1:32,000; neatlines include full origin UTM coordinates (e.g. 316000 m E, 5369000 m N on p9), 2-digit UTM labels on other lines, and lat/lon ticks on opposite margins.",
+    "Some river sheets span two adjacent NTS sheets (e.g. p9 header reads 22-A06-A11).",
+    "Heavy black bars across the river mark ~1 km overlap limits between consecutive sheets; downstream feature extraction should deduplicate features outside overlap bounds.",
+    "Legend boilerplate on p2 mentions enlargements for major rapids, but all 13 map sheets (p4-p16) are standard 1:32,000 river sheets with no separate inset_detail pages.",
+    "Recurring annual logjam hazards ('embâcles') noted in upper section (km 117 in p1 text; 'Zone d'embâcles possible' on p5)."
+  ],
+  "survey_date": "2021 (édition 2021; relevés: Bernard Goutier 1997 & 2015, Pierre Clermont 2002, Marc Gauthier 2011, Cime Aventure 2021)",
+  "catalog_row": {
+    "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+    "file": "riviere-bonaventure-bernard-goutier-2021.pdf",
+    "watershed": "01 - Baie des Chaleurs et Percé",
+    "river": "Bonaventure",
+    "section": "du lac Bonaventure jusqu'à Big Ouest",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "62 km",
+    "length_km": "62.0",
+    "author": "Bernard Goutier",
+    "year": "2021",
+    "meta": "Rivière Bonaventure Bernard Goutier 2021",
+    "map": "Rivière Bonaventure",
+    "url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+    "mb": "8.33",
+    "pages": "16",
+    "pages_with_large_raster": "14",
+    "vector_map_pages": "0",
+    "total_images": "37",
+    "median_raster_ppi": "231.0",
+    "max_raster_px": "1979x2526",
+    "text_chars": "10204",
+    "map_page_text_median": "346",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "31.0",
+    "sample_blue_frac": "0.043",
+    "datum_mentions": "14",
+    "nad27_mentions": "0",
+    "nad83_mentions": "14",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:32000;1:50000",
+    "nts_sheets": "22A03;22A04;22A05;22A06;22A11;22A12;22A13",
+    "rapid_grade_tokens": "177",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "rivieres-delay-du-gue-aux-melezes-koksoak-bernard-goutier-2013",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "No dedicated legend page in PDF; symbols observed on map sheets: lavender/purple circles with black leader lines to dots on river = 5 km river-distance markers counting down toward the Koksoak mouth (~495 km above Lac Mortier to 50 km below Kuujjuaq); bright yellow numbered circles (1–31) = sheet index numbers matching overview maps on pages 2–3; thick solid black bars across the river channel = sheet overlap/match lines (not dams/ledges); black cross-hatching across channel with black leader lines and black labels = RI and RII rapids with length (e.g., RI 250m, RII 450m); red cross-hatching across channel with red leader lines and red labels = RIII (and two RIV noted on p1) rapids with length (e.g., RIII 150m, RIII 800m); black shoreline hatching or bracketed black leader lines = EV (eau vive / swiftwater) with length; olive-green square with red/white double-tent icon = campsite (labeled GC for grand campement, plus smaller camp codes on early sheets, and Départ/Arrivée markers at p4/p34); solid black house/cabin silhouette = outfitter/cabin (Pourvoirie, Pourvoirie fermée/abandonnée, Campement abandonné, Cabine); black N-arrow = north arrow; no mandatory portages.",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Lac Mortier",
+    "Rivière Delay",
+    "Lac Chanikamisu",
+    "Lac Desbergères",
+    "Rivière Du Gué",
+    "Rivière aux Mélèzes",
+    "Rivière Caniapiscau",
+    "Rivière Koksoak",
+    "Grande Île Elbow",
+    "Kuujjuaq"
+  ],
+  "nts_sheets": [
+    "23M/14",
+    "24D/02",
+    "24D/03",
+    "24D/06",
+    "24D/07",
+    "24D/11",
+    "24D/14",
+    "24E/02",
+    "24E/03",
+    "24E/07",
+    "24E/08",
+    "24E/09",
+    "24F/11",
+    "24F/12",
+    "24F/14",
+    "24F/15",
+    "24F/16",
+    "24K/01",
+    "24K/02"
+  ],
+  "observed_flow_text": "Station hydrique 103605 rivière aux Mélèzes, niveau estimé, moyen-bas.",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "index_overview"
+    },
+    {
+      "page": 3,
+      "role": "index_overview"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    },
+    {
+      "page": 19,
+      "role": "river_sheet"
+    },
+    {
+      "page": 20,
+      "role": "river_sheet"
+    },
+    {
+      "page": 21,
+      "role": "river_sheet"
+    },
+    {
+      "page": 22,
+      "role": "river_sheet"
+    },
+    {
+      "page": 23,
+      "role": "river_sheet"
+    },
+    {
+      "page": 24,
+      "role": "river_sheet"
+    },
+    {
+      "page": 25,
+      "role": "river_sheet"
+    },
+    {
+      "page": 26,
+      "role": "river_sheet"
+    },
+    {
+      "page": 27,
+      "role": "river_sheet"
+    },
+    {
+      "page": 28,
+      "role": "river_sheet"
+    },
+    {
+      "page": 29,
+      "role": "river_sheet"
+    },
+    {
+      "page": 30,
+      "role": "river_sheet"
+    },
+    {
+      "page": 31,
+      "role": "river_sheet"
+    },
+    {
+      "page": 32,
+      "role": "river_sheet"
+    },
+    {
+      "page": 33,
+      "role": "river_sheet"
+    },
+    {
+      "page": 34,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Flattened rasterized map sheets despite F2 Toporama/Goutier style: all 31 river map sheets (p4-p34) are rasterized at ~120 ppi (max_raster_px 1020x1320, vector_map_pages=0, map_page_text_median=0), so marks, labels, and NAD83/NTS footers are burned in and require OCR/vision extraction rather than PDF text/vector parsing.",
+    "12 of 31 river sheets are rotated 90 degrees counter-clockwise (North points LEFT, East points UP): PDF pages 16, 17, 18, 21, 23, 24, 25, 27, 29, 31, 32, and 33 (map sheets 13, 14, 15, 18, 20, 21, 22, 24, 26, 28, 29, 30). Crucially, on these rotated sheets the topo base, UTM grid, collar coordinate labels, and NTS footer are rotated 90 degrees CCW while Bernard Goutier's paddling annotations (km circles, rapid/EV text, camp labels, sheet numbers) are placed upright (0 degrees).",
+    "Printed grid labels include full UTM coordinates (e.g., 381000 m E, 6334000 m N on p18) at the SW map corner plus 2-digit labels on every 1 km grid line and lat/lon degree-minute ticks on the outer neatline; georeference each sheet from its own printed collar because the ~450 km corridor spans 19 NTS sheets across longitudes near the UTM Zone 18/19 boundary (p18 is UTM Zone 19N at 70°46'-70°58' W).",
+    "Multi-river continuous route (450 km DDMK circuit) spanning four consecutive rivers: Rivière Delay (180 km, p4-p15), Rivière Du Gué (80 km, p15-p20), Rivière aux Mélèzes (105 km, p20-p27), and Rivière Koksoak (85 km, p27-p34) ending at Kuujjuaq (spelled 'Kuujjuak' in the guide text and on p34).",
+    "Many individual river sheets mosaic 2 to 4 adjacent NTS 1:50,000 sheets (e.g., 24D06-D07-D11 on p10, 24F15-F16-K01-K02 on p33). Automated text scan missed NAD83 and 7 of 19 NTS sheets (24F/11, 24F/12, 24F/14, 24F/15, 24F/16, 24K/01, 24K/02).",
+    "No printed legend page in PDF; thick solid black sheet-overlap match bars cross the river channel on map sheets and must not be mistaken for ledges, dams, or rapids. Long EV swiftwater brackets frequently overlap multiple RI/RII/RIII rapid marks.",
+    "Very wide braided/island channels, sandbars, and wind exposure on lower Rivière aux Mélèzes and Rivière Koksoak (p1 notes Caniapiscau Reservoir reduced Koksoak flow by ~35%, making wooded campsites scarce). Map footers show 2009 update date while p1 credits November 2013 layout/cartography."
+  ],
+  "survey_date": "2000 (relevé Clément Vigneault); mise à jour 2009 (Bernard Goutier); cartographie novembre 2013",
+  "catalog_row": {
+    "guide_slug": "rivieres-delay-du-gue-aux-melezes-koksoak-bernard-goutier-2013",
+    "file": "rivieres-delay-du-gue-aux-melezes-koksoak-bernard-goutier-2013.pdf",
+    "watershed": "10 - Baie d'Ungava",
+    "river": "Rivières Delay, Du Gué, Aux Mélèzes, Koksoak Bernard Goutier 2013",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Bernard Goutier",
+    "year": "2013",
+    "meta": "",
+    "map": "Rivières Delay, Du Gué, Aux Mélèzes, Koksoak",
+    "url": "https://cartespleinair.org/cartes/rivieres-delay-du-gue-aux-melezes-koksoak-bernard-goutier-2013",
+    "mb": "12.05",
+    "pages": "34",
+    "pages_with_large_raster": "34",
+    "vector_map_pages": "0",
+    "total_images": "1122",
+    "median_raster_ppi": "120.0",
+    "max_raster_px": "1020x1320",
+    "text_chars": "4682",
+    "map_page_text_median": "0",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "33.0",
+    "sample_blue_frac": "0.0831",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "23M14;24D02;24D03;24D06;24D07;24D11;24D14;24E02;24E03;24E07;24E08;24E09",
+    "rapid_grade_tokens": "4",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

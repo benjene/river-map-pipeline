@@ -1,0 +1,160 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Flow tiers (station hydrique 061901): EB 100-200 m3/s (avg 150), EM 200-400 m3/s (avg 300, survey reference), EH 400-800 m3/s (avg 600), Crue 800-1600 m3/s (avg 1200). Hyphenated grades encode flow dependence (e.g. RII-III = RII at EB, RIII at EH; SIII-II = SIII at EB, SII at EH). Rapid lengths in m or km. Symbols: EV = eau vive (black); RI, RII = class I-II rapids (black text & cross-river ticks); RIII, RIV, RV, RVI = class III+ rapids requiring scouting (red text & red cross-river ticks); SII = class II ledge (black); SIII-SVI = class III+ ledges (red); C with vertical arrows = chute/falls (red); K = cascade (red); yellow/orange diamond with canoe-carrier silhouette = portage with distance in m or km (yellow dashed trails on satellite insets; purple/grey dashed line = high-water 'Portage de crue'); single green tent + digit 1-5 + quality letter A-E = campsite (1-5 tents); double green tent + G + letter A-E = group campsite (>5 tents), quality A=excellent, B=très bon, C=correct, D=passable, E=médiocre/dépannage; red/green square canoeist icon = road access / put-in / take-out ('Accès km ...'); brown cabin icon = cabin/refuge/park gatehouse; yellow numbered circle (1-11, 9A) = map sheet number; purple circle with arrow = river km in 5 km increments from mouth (km 0 = embouchure); green/red compass rose = geographic North (red needle = N); thick black bar across river = ~1 km sheet overlap boundary. Maps oriented upstream-to-downstream (bottom-to-top) at 1:50,000 base scale with satellite enlargements for major rapids.",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière Ashuapmushuan",
+    "Lac Ashuapmushuan",
+    "Rivière Normandin",
+    "Rivière Marquette",
+    "Rivière Mazarin",
+    "Rivière du Chef",
+    "Chute de la Chaudière",
+    "Lac Fumel",
+    "Lac en Croissant",
+    "Lac des Gnaphales"
+  ],
+  "nts_sheets": [
+    "32A/14",
+    "32A/15",
+    "32H/03",
+    "32H/04",
+    "32H/05",
+    "32H/06"
+  ],
+  "observed_flow_text": "Le relevé de cette carte a été fait eau moyenne (EM) : 200 à 400 m³/s (valeur moyenne EM 300 m³/s; station hydrique 061901).",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "cover"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "narrative_text"
+    },
+    {
+      "page": 4,
+      "role": "narrative_text"
+    },
+    {
+      "page": 5,
+      "role": "index_overview"
+    },
+    {
+      "page": 6,
+      "role": "legend"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "inset_detail"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Maps are rotated per sheet so the river always flows bottom-to-top (upstream-to-downstream, river-right = page-right): only p8 (sheet 2) is North-up (0°); p7 (sheet 1), p11 (sheet 5), p12 (sheet 6), p14 (sheet 8), p15 (sheet 9), and p16 (sheet 9A inset) are rotated 180° (North points down); p9 (sheet 3), p10 (sheet 4), p13 (sheet 7), p17 (sheet 10), and p18 (sheet 11) are rotated 90° CCW (North points left, East points up).",
+    "Due to sheet rotations, printed neatline UTM coordinate labels (e.g. '5465000 m N', '603000 m E', and 2-digit km ticks) and lat/lon ticks are rotated 90° or upside-down (180°), and the sheet title/NTS/datum header appears vertically on the right margin on 90° CCW sheets, on top on 180° sheets, and on the bottom on p8.",
+    "Large inset enlargement boxes are overlaid on top of the 1:50,000 Toporama base maps—a Toporama inset on p8 (Poste de traite) and DigitalGlobe/Google satellite insets on p9, p10 (Sault Mazarin), p13 (two insets: Rapide du Fer à Cheval and Rapide des Îles), p14 (Rapide des Deux Portages), and p15 (two insets: Chute de la Chaudière and Petites Chutes Chaudière). Features and labels are duplicated between main map and insets—deduplicate during extraction.",
+    "Page 16 (sheet 9A) is a standalone full-page ungridded satellite enlargement ('© 2016 Cnes/Spot Image', rotated 180° / North down) detailing Chute de la Chaudière and Petites Chutes Chaudière already covered on p15 (sheet 9).",
+    "Several river sheets mosaic two adjacent 1:50,000 NTS sheets (e.g. '32H05-H06' on p10). UTM zone is not explicitly printed in text, but p10 longitudes (73°25'W-73°35'W) and eastings (603000-615000 m E) correspond to NAD83 / UTM Zone 18N; Toporama base contours are labeled in feet ('pi').",
+    "Adjacent river sheets overlap by ~1 km (marked by a thick black bar across the river); deduplicate rapids/camps across overlap zones.",
+    "Upstream section on p7 (sheet 1) and start of p8 (sheet 2) begins on tributary Rivière Normandin (km 205-198, Accès km 201) before entering Lac Ashuapmushuan and continuing down Rivière Ashuapmushuan to Accès km 46 (p18).",
+    "Hyphenated flow-dependent rapid ratings (RII-III, SIII-II), split-channel annotations ('A gauche' / 'A droite'), and high-water alternate portages ('Portage de crue' on p15/p16) are present."
+  ],
+  "survey_date": "2021 (relevé Éric Leclair; cartographie mai 2022)",
+  "catalog_row": {
+    "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+    "file": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022.pdf",
+    "watershed": "06 - Saguenay et lac Saint-Jean",
+    "river": "Ashuapmushuan",
+    "section": "du lac Ashuapmushuan au km 46 (sortie de la réserve faunique)",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "149 km",
+    "length_km": "149.0",
+    "author": "Bernard Goutier",
+    "year": "2022",
+    "meta": "Rivière Ashuapmushuan Bernard Goutier et Eric Leclair 2022",
+    "map": "Rivière Ashuapmushuan",
+    "url": "https://cartespleinair.org/cartes/riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+    "mb": "9.44",
+    "pages": "18",
+    "pages_with_large_raster": "13",
+    "vector_map_pages": "0",
+    "total_images": "183",
+    "median_raster_ppi": "231.0",
+    "max_raster_px": "1965x2543",
+    "text_chars": "23039",
+    "map_page_text_median": "932",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "36.0",
+    "sample_blue_frac": "0.0581",
+    "datum_mentions": "11",
+    "nad27_mentions": "0",
+    "nad83_mentions": "11",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "32A14;32A15;32H03;32H04;32H05;32H06",
+    "rapid_grade_tokens": "311",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

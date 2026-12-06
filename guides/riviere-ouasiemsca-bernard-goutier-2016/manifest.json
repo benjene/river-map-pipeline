@@ -1,0 +1,163 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "North arrow (N): geographic north orientation. Water-level modifiers: EB = low water (eau basse), EH = high water (eau haute) for rapids or campsites. Rapids/water features (length in m or km): EV = swifts/eau-vive; RI, RII (black text & river bars) = Class I–II rapids; RIII, RIV, RV, RVI (red text & river bars) = Class III–VI rapids requiring scouting; SII (black) = Class II ledge (seuil); SIII–SVI (red) = Class III–VI ledges; C with red curved mark = waterfall (chute); K (red) = cascade. Olive-green square with red paddler/canoe = put-in or take-out (mise à l'eau / point de sortie). Olive-green square with red figure carrying canoe + distance (m/km) = portage. Olive-green square with single red/white tent + [1–5][A–E] (e.g. 3C) = campsite for 1–5 tents with quality rating (A excellent, B très bon, C correct, D passable, E médiocre/dépannage). Olive-green square with double red/white tent + G[A–E] (e.g. GB) = group campsite (>5 tents) with quality A–E. Black house icon = camp or cabin (camp/chalet). Yellow numbered circle (1–14) = map sheet number starting from put-in. Purple circle with dot leader (0 km–200 km in 5 km increments) = river kilometer measured from river mouth (km 0). Thick black bars across river near sheet edges mark sheet-to-sheet overlap/join lines.",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière Ouasiemsca",
+    "Lac Fleuricourt",
+    "Lac Kapihtukamatsh",
+    "Rapide du moteur",
+    "Girardville",
+    "Rivière Mistassini",
+    "Rivière Nestaocano",
+    "Rivière Samaqua",
+    "Lac Saint-Jean"
+  ],
+  "nts_sheets": [
+    "32A/15",
+    "32A/16",
+    "32H/01",
+    "32H/02",
+    "32H/06",
+    "32H/07",
+    "32H/10",
+    "32H/11",
+    "32H/14",
+    "32H/15",
+    "32I/02",
+    "32I/03",
+    "32I/06"
+  ],
+  "observed_flow_text": "Pas de station hydrique sur la Ouasiemsca; référence station rivière Mistassini 062102: ~300 m³/s en 2015 (niveau moyen-haut, utilisé pour la cotation des rapides); 110–130 m³/s en 2012 (niveau bas, faisable).",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "index_overview"
+    },
+    {
+      "page": 3,
+      "role": "legend"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Pages 4–16 (map sheets 1–13) are rotated 180° (South-up, North arrow pointing down) so the southbound river flows bottom-to-top; base Toporama raster toponymy, contours, and UTM/lat-lon neatline labels are upside down while PDF overlay annotations and selected re-typed lake names are right-side-up.",
+    "Page 17 (map sheet 14) is rotated 90° counter-clockwise (East-up, North arrow pointing left, sheet header printed vertically along the right margin) to keep the eastward-turning lower river flowing bottom-to-top.",
+    "Pages 7 (map 4) and 11 (map 8) contain embedded zoomed inset boxes over complex rapid/ledge/portage sections (with callout leaders and text boxes) obscuring parts of the underlying 1:50,000 map grid.",
+    "Individual river sheets mosaic 2–4 adjacent 1:50,000 NTS sheets (e.g., p9 uses 32H10-H11-H14-H15; p17 uses 32A15-32A16-32H01-32H02); page 1 lists 13 NTS sheets total including 32I/06 (written 32I6 on p4), which the automated regex missed.",
+    "Base 1:50,000 raster plates on northern sheets (e.g., p9) display imperial contour elevations in feet (pi) despite the NAD83 UTM grid and headers.",
+    "Thick black horizontal match bars cross the river near top and bottom margins of consecutive sheets to indicate sheet-to-sheet overlap/join boundaries.",
+    "Paddled take-out is ~7.5 km upstream of the Rivière Mistassini confluence near Girardville (marked on p17 with Google decimal-degree GPS coordinates), while km markers continue downstream to 5 km and 0 km at the confluence.",
+    "Several access and campsite callouts (e.g., p12, p15, p17) include decimal-degree 'Point GPS dans Google' coordinates; extensive forest-fire burn zones ('Brulé', km 172/179–119) are annotated along sheet margins (p6–p9).",
+    "Pages 1 and 3 carry 'édition 2016' (cartography January 2016), while river sheet headers carry 'Ouasiemsca 2015'."
+  ],
+  "survey_date": "1998–2015 (FQCK 1998; Bernard Goutier 1999, 2015; Suzie Roy 2002; Gilles Granal 2009; Stéphane Labelle & Sylvain Fauvel 2012; André Mainville & Frédéric Ménagé 2013; cartography janvier 2016)",
+  "catalog_row": {
+    "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+    "file": "riviere-ouasiemsca-bernard-goutier-2016.pdf",
+    "watershed": "06 - Saguenay et lac Saint-Jean",
+    "river": "Ouasiemsca",
+    "section": "Ouasiemsca Lac Fleuricour km 200 au km 80",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "202 km",
+    "length_km": "202.0",
+    "author": "Bernard Goutier",
+    "year": "2016",
+    "meta": "Rivière Ouasiemsca Bernard Goutier 2016",
+    "map": "Rivière Ouasiemsca",
+    "url": "https://cartespleinair.org/cartes/riviere-ouasiemsca-bernard-goutier-2016",
+    "mb": "9.82",
+    "pages": "17",
+    "pages_with_large_raster": "15",
+    "vector_map_pages": "0",
+    "total_images": "63",
+    "median_raster_ppi": "231.0",
+    "max_raster_px": "1965x2543",
+    "text_chars": "13061",
+    "map_page_text_median": "408",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "31.0",
+    "sample_blue_frac": "0.0446",
+    "datum_mentions": "14",
+    "nad27_mentions": "0",
+    "nad83_mentions": "14",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "32A15;32A16;32H01;32H02;32H06;32H07;32H10;32H11;32H14;32H15;32I02;32I03",
+    "rapid_grade_tokens": "178",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

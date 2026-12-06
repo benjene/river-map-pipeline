@@ -1,0 +1,142 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-petawawa-bernard-goutier-2021",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_put_in",
+  "legend_summary": "EV = eau-vive (swifts); RI, RII (black text + black channel bars, length in m/km) = Class I–II rapids; RIII–RVI (red text + red channel bars, length in m/km) = Class III+ rapids requiring scouting; SII (black) and SIII–SVI (red) = Class II and Class III+ ledges (seuils); C with red bracket = chute (waterfall, sometimes with drop height); K with red bracket = cascade; red paddler-in-canoe icon on olive-green square = put-in or take-out; red canoe-carrier icon on olive-green square with distance (m/km) + black dashed line = portage; red/white tent icon on olive-green square = campsite; yellow numbered circle (1–11) = map sheet number from upstream start; purple circle with dot pointer (0 km, 5 km, ...) = river distance in 5 km increments measured downstream from put-in; black arrow with N = geographic north; thick black bar across river = ~1 km sheet overlap boundary. Base maps at 1:32,000 (1 cm = 320 m) with red-bordered aerial/satellite photo enlargements for major rapids.",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière Petawawa",
+    "Lac Cedar",
+    "Lake Travers",
+    "Eustache Lake",
+    "Ruisseau Eustache",
+    "Devil's Cellar Rapids",
+    "Rapides Poplar",
+    "Rapide Macdonald",
+    "Lac McManus"
+  ],
+  "nts_sheets": [
+    "31E/16",
+    "31F/13",
+    "31K/04",
+    "31L/01"
+  ],
+  "observed_flow_text": null,
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "legend"
+    },
+    {
+      "page": 3,
+      "role": "index_overview"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Variable non-north-up sheet rotation: maps are oriented upstream-at-bottom to downstream-at-top (river-right = map-right). Sheets 1–5 and 7–11 (pages 4–8, 10–14) are rotated 90° counter-clockwise (North pointing left, East up), while sheet 6 (page 9) is oriented North-up. Base-map labels and neatline UTM/lat-lon ticks rotate with the raster.",
+    "Erroneous NTS sheet list on page 1: page 1 mistakenly lists seven Gaspé NTS sheets (22A03, 22A04, 22A05, 22A06, 22A11, 22A12, 22A13) due to a copy-paste error from another guide; the actual Ontario NTS sheets printed in the map margins (pages 4–14) are 31E/16, 31L/01, 31K/04, and 31F/13.",
+    "UTM zone boundary crossing: the mapped 89 km corridor crosses 78°W from UTM Zone 17N (31E/16, 31L/01, e.g. 723000 m E / 5091000 m N on p8) into UTM Zone 18N (31K/04, 31F/13); sheet 7 (page 10, labeled 31K04-L01) spans the zone seam directly.",
+    "Pasted aerial/satellite photo inset enlargements: red-bordered satellite insets overlay the topo base on page 5 (sheet 2, island channels), page 8 (sheet 5, Rapides Poplar), and page 10 (sheet 7, Rapide Little Thompson / Rapide Big Thompson), duplicating rapid/km/portage labels that also appear on the main 1:32,000 map layer.",
+    "Sheet overlap duplication: adjacent 1:32,000 sheets overlap by ~1 km (delimited by thick black bars across the river), so rapids and km markers near sheet edges appear on two consecutive sheets.",
+    "Reverse km numbering convention: unlike Quebec Cartes Plein Air guides, km 0 is at the upstream put-in (Lac Cedar) and increases downstream in 5 km increments to km 89 (Lac McManus).",
+    "Split/alternate island channels with distinct rapid ratings (e.g. sheet 2 left/right island channels and sheet 5 Rapides Poplar split channel).",
+    "Military base boundary restriction at take-out: page 14 (sheet 11) shows a red boundary line and warning box near Lac McManus prohibiting continuation onto CFB Petawawa military land.",
+    "Bilingual toponymy: Ontario Toporama base map labels are in English while Bernard Goutier's PDF overlay uses French text alongside English rapid names; Environment Canada hydrometric gauge 02KB001 is cited on page 1 without a survey-day discharge observation."
+  ],
+  "survey_date": "1988, 2005, 2007 (Bernard Goutier); 1993 (George Drought); edition 2021",
+  "catalog_row": {
+    "guide_slug": "riviere-petawawa-bernard-goutier-2021",
+    "file": "riviere-petawawa-bernard-goutier-2021.pdf",
+    "watershed": "—",
+    "river": "Rivière Petawawa Bernard Goutier 2021",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Bernard Goutier",
+    "year": "2021",
+    "meta": "",
+    "map": "Rivière Petawawa",
+    "url": "https://cartespleinair.org/cartes/riviere-petawawa-bernard-goutier-2021",
+    "mb": "6.12",
+    "pages": "14",
+    "pages_with_large_raster": "12",
+    "vector_map_pages": "0",
+    "total_images": "95",
+    "median_raster_ppi": "231.0",
+    "max_raster_px": "1965x2543",
+    "text_chars": "9360",
+    "map_page_text_median": "376",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "35.0",
+    "sample_blue_frac": "0.0933",
+    "datum_mentions": "11",
+    "nad27_mentions": "0",
+    "nad83_mentions": "11",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:32000;1:50000",
+    "nts_sheets": "22A03;22A04;22A05;22A06;22A11;22A12;22A13;31E16;31F13;31K04;31L01",
+    "rapid_grade_tokens": "122",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

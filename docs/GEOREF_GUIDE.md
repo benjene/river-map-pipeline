@@ -12,7 +12,7 @@ Built from the 34-sheet Moisie pilot (Goutier 2023) and expanded for all 389 gui
 4. **A wrong integer-km label moves the sheet by 1,000 m while leaving crossing RMS perfect.** Fit residuals prove line regularity, *not* ground truth. An independent ground witness (GRHQ/Toporama water match + sheet overlaps) is mandatory.
 5. **Always check NAD27 vs. NAD83.** A NAD27 grid read as NAD83 is ~220 m too far south and ~40–50 m off in easting. Always ensure `ca_nrc_ntv2_0.tif` is installed (`projsync --file ca_nrc_ntv2_0.tif`) so PROJ/GDAL apply the true NTv2 shift instead of a silent ballpark fallback.
 6. **Never assume across sheets.** A single guide can contain 0°, 90°, 180°, and 270° rotations, scale changes, paste seams, and two UTM zones (e.g., zone 19 and zone 20 on the Moisie).
-7. **Keep the exact transform from PDF page points (`pt2utm`) as well as image pixels (`px2utm`).** Layered vector annotations live in page coordinates (1 pt ≈ 18 m at 1:50,000).
+7. **Keep the exact transform from PDF page points (`pt2utm`) as well as image pixels (`px2utm`) — and ALWAYS apply the PDF image placement CTM (`pdf_image.py`).** Some PDFs (e.g. Goutier Bonaventure) store embedded base rasters vertically mirrored inside the PDF stream and flip them upright via a negative-Y PDF matrix (`td < 0`); LibreOffice/OpenOffice PDFs (Leduc, Faubert, Gagnon) wrap images inside Form XObjects. Always extract via `page.get_image_info(xrefs=True)` and orient the bitmap to page-reading orientation before grid detection or water matching!
 8. **Extract the clean embedded raster when available; do not rasterize layered pages unnecessarily.** On Goutier/layered PDFs, the clean base raster has zero labels occluding the grid.
 9. **Stop refining georeferencing around 5–10 m.** Base maps are 10–30 m off the real river in narrow reaches and guide marks are 30–110 m loose along the river. Spend precision budget on satellite + LiDAR channel/rapid placement, not chasing 0.5 m paper distortion.
 10. **Always visually inspect over satellite + GRHQ shorelines before calling a sheet done.**
@@ -49,10 +49,12 @@ For each georeferenced sheet, store lightweight metadata in `guides/<slug>/geore
 This unified pipeline handles **~80%+ of all map pages** across the entire corpus:
 
 #### Step 1: Generalized Grid-Line & Tilt Detection (`src/rivermaps/georef/grid_detector.py`)
-1. **Channel Scoring (by map family):**
-   - *Neutral black grid (`F2`, `F4` — Goutier, Gagnon, Kovac, MRC):* Continuous neutral darkness (`max(0, 220 - lum) * exp(-sat/30)`), never a hard binary threshold (JPEG ringing smears thin lines to luminance 90–110).
-   - *Pale blue grid (`F3` — Leduc, Faubert, Clermont, Boisclair, Rousseau):* Normalize paper white background, then score narrow high-frequency blue excess (`B - 0.5*(R + G)` bandpass-filtered across 1–4 px width so broad lake fills don't drown out thin 1–2 px grid lines!).
-   - *Faint grey / dotted grid (`F5` — Nunavik Parks):* High-pass vertical/horizontal line filter on luminance.
+1. **Channel Scoring (by map family — `grid_detector.py`):**
+   - *Neutral black grid (`F2`, `F4` — Goutier, Gagnon, Kovac, MRC):* Continuous neutral darkness (`max(0, 215 - lum) * exp(-sat/35)`), never a hard binary threshold (JPEG ringing smears thin lines to luminance 90–110).
+   - *Pale blue grid (`F3` — Leduc, Faubert, Clermont, Boisclair, Rousseau):* High-pass blue chroma (`B - 0.55*R - 0.45*G` minus 15×15 local blur) so broad pale-blue lake fills do not drown out thin 1–3 px grid lines.
+   - *Faint grey / dotted grid (`F5` — Nunavik Parks Ford/Koroc):* High-pass neutral luminance filter.
+   - *Red grid (discovered in Wave 1 triage on Stéphane Labelle's Saint-Maurice NAD27 sheets):* High-pass red chroma (`R - 0.55*G - 0.45*B` minus local blur).
+   - *Empirical Wave 0 benchmark:* 10/10 diverse test sheets passed on first run (`auto` mode) with 0.05–0.90 px RMS across all 5 grid styles and tilts up to ±1.8°.
 2. **Tilt Estimation via Radon / Projection Variance:**
    - Sweep angles $\theta \in [-10^\circ, +10^\circ]$ (coarse 0.25°, refined to 0.02°) maximizing the sharp-peak energy of row/column median projections. This solves skewed paper scans that broke Moisie's ~1° band limit.
 3. **Auto-Spacing & Sub-Pixel Band Fitting:**

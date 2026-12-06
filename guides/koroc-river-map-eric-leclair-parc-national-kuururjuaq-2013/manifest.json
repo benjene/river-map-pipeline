@@ -1,0 +1,163 @@
+{
+  "datum_hint": "NAD83",
+  "grid_color": "grey",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "koroc-river-map-eric-leclair-parc-national-kuururjuaq-2013",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Purple circle ('00 KM') with leader line to dot: km remaining to Koroc mouth at Ungava Bay (5 km intervals, 165 to 0 KM). Rapid ratings: R I–R V (intermediate R II-III = 2.5, R II+III = 50% RII/50% RIII; red text highlights Class III–V), black cross-ticks mark rapid extents; EV = swift water (eau vive); S IV / S IV-V = ledge drop (seuil); FALLS 10 m = Korluktok Falls; M = shallow rock garden (maigre); RR/RL = river right/left; MB = low tide (marée basse); EB/EM/EH = low/intermediate/high water. Icons: solid black house = Full Service Camp; black house with arched door = Park Shelter; hollow house outline = Private Inuit Camp (bear warning); black tent = Campsite; brown shaded sand/gravel bar = possible campsite at EB/EM; airplane in black square = Twin Otter airstrip (km 165, km 93); red square with white cross = Emergency Box (km 165, km 134, km 50); black flag = Boat pick-up (km 2); dotted/dashed black line labeled 'Portage' = portage trail; wide grey bar across river = exact sheet-overlap match line (~1 km overlap); yellow circle = sheet number (1–13, 5A).",
+  "map_family": "F5_custom_gis_raster",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Koroc",
+    "Ungava Bay",
+    "Lac Qarliik",
+    "Mont d'Iberville",
+    "Nachvak Fjord",
+    "Korluktok Falls",
+    "Alumni Outfitting Camp"
+  ],
+  "nts_sheets": [
+    "14L/13",
+    "14L/12",
+    "24I/09",
+    "24I/10",
+    "24I/11",
+    "24I/12",
+    "24I/13"
+  ],
+  "observed_flow_text": "km 165–132 surveyed and mapped at low water level (EB: vegetation 4 vertical feet above water); km 132–0 mapped at intermediate water level (EM: vegetation 2 vertical feet above water), with km 80–50 surveyed at high water (EH) after rain and adjusted to EM on the maps",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "cover"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "narrative_text"
+    },
+    {
+      "page": 4,
+      "role": "legend"
+    },
+    {
+      "page": 5,
+      "role": "legend"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "inset_detail"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    },
+    {
+      "page": 18,
+      "role": "river_sheet"
+    },
+    {
+      "page": 19,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "All 14 map pages (p6–p19, including enlargement 5A) are rotated 90 degrees clockwise: North points RIGHT on the compass rose, West is UP, and East is DOWN. Horizontal top/bottom margins carry 7-digit UTM Northings (increasing left-to-right) and vertical left/right margins carry sideways 6-digit UTM Eastings (increasing top-to-bottom).",
+    "Downstream flow runs bottom-to-top on every sheet so river-right stays on the right side of the page (page 5 text contains a typo stating 'from top to bottom' while describing river-right alignment).",
+    "UTM zone is not printed on the maps, but coordinate ranges (E 330000–467000, N 6493000–6531000) and NTS sheets unambiguously correspond to UTM Zone 20N (EPSG:26920, NAD83 / WGS84). Page 5 explicitly warns paper 1:50,000 topo maps are NAD27 (shift: -225 m N, -57 m E).",
+    "Overrides auto-triage F2_layered_toporama guess: all map pages (p6–p19) are single flat 150 ppi raster images (1275x1650 px, 0 text chars, 0 vector drawings) with all annotations burned in; interior UTM grid lines are light grey inside a black neatline with dark-red full coordinate labels.",
+    "Page 11 (sheet '5A') is a larger-scale (~1:18,000–1:20,000) inset enlargement of the dashed box straddling the top of Sheet 5 (p10) and bottom of Sheet 6 (p12) around km 94–90 (airstrip, Korluktok Falls 10 m, portages); it keeps the same 90° clockwise rotation and 1000 m UTM grid spacing.",
+    "Consecutive river sheets overlap by ~1 km, aligned by a wide grey horizontal bar across the river; Sheet 13 (p19) overlaps Sheet 12 (p18) at Alumni Outfitting Camp / km 0 and extends into tidal Ungava Bay (rapids annotated MB for low tide).",
+    "Braided/multi-channel reaches are common; page 4 notes unannotated channels were not scouted and should not be assumed obstacle-free.",
+    "Base-map contour labels are in imperial feet ('pi', and 'ft' on parts of Sheet 3) and rotated sideways/upside-down relative to upright rapid annotations; NTS 24I codes are printed with hyphens ('24-I/9'..'24-I/13'), and Sheet 11 (p17) spans two sheets ('24-I/12' and '24-I/13').",
+    "Designed to be used alongside the companion 'Koroc River Safety Protocol' PDF; map reflects mixed water levels (EB km 165–132, EM km 132–0)."
+  ],
+  "survey_date": "2012-07-04 to 2012-07-22",
+  "catalog_row": {
+    "guide_slug": "koroc-river-map-eric-leclair-parc-national-kuururjuaq-2013",
+    "file": "koroc-river-map-eric-leclair-parc-national-kuururjuaq-2013.pdf",
+    "watershed": "10 - Baie d'Ungava",
+    "river": "Koroc",
+    "section": "du kilomètre 165 à l'embouchure (baie d'Ungava)",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "172 km",
+    "length_km": "172.0",
+    "author": "Leclair",
+    "year": "2013",
+    "meta": "Koroc River Map Eric Leclair / Parc national Kuururjuaq 2013",
+    "map": "Koroc River Map",
+    "url": "https://cartespleinair.org/cartes/koroc-river-map-eric-leclair-parc-national-kuururjuaq-2013",
+    "mb": "3.84",
+    "pages": "19",
+    "pages_with_large_raster": "15",
+    "vector_map_pages": "0",
+    "total_images": "25",
+    "median_raster_ppi": "150.0",
+    "max_raster_px": "1275x1650",
+    "text_chars": "10537",
+    "map_page_text_median": "0",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "32.0",
+    "sample_blue_frac": "0.0258",
+    "datum_mentions": "8",
+    "nad27_mentions": "2",
+    "nad83_mentions": "3",
+    "wgs84_mentions": "3",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "",
+    "rapid_grade_tokens": "14",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "expedition_river",
+    "wave": "wave_1_layered_geopdf"
+  }
+}

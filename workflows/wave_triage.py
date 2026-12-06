@@ -4,12 +4,12 @@ Usage (via Antigravity `run_workflow` tool):
   Args:
     {
       "guide_slugs": ["riviere-bonaventure-bernard-goutier-2021", ...],
-      "batch_size": 5
+      "batch_size": 8
     }
 
-Renders lightweight page thumbnails for each guide into data_cache/triage/<slug>/,
-then fans out parallel triage agents (using prompts/triage_agent.md) to emit
-verified guides/<slug>/manifest.json files.
+Renders numbered all-pages contact sheets + sample pages via `.venv/bin/python -m rivermaps.triage_prep`,
+then fans out parallel Neon XHigh triage agents (prompts/triage_agent.md) to emit verified
+`guides/<slug>/manifest.json` files.
 """
 import csv
 import json
@@ -17,6 +17,7 @@ import subprocess
 from pathlib import Path
 
 REPO = Path("/home/psari/Documents/river-map-pipeline")
+VENV_PY = REPO / ".venv" / "bin" / "python"
 ALLMAPS = Path("/home/psari/Documents/MoisieMaps/AllMaps")
 CACHE_TRIAGE = REPO / "data_cache" / "triage"
 PROMPT_BASE = (REPO / "prompts" / "triage_agent.md").read_text(encoding="utf-8")
@@ -66,40 +67,26 @@ MANIFEST_SCHEMA = {
     },
 }
 
-phase("Prepare thumbnails and metadata")
+phase("Prepare contact sheets and sample pages")
 with open(REPO / "catalog" / "corpus_scan.csv", encoding="utf-8") as f:
     scan_rows = {r["guide_slug"]: r for r in csv.DictReader(f)}
 
 slugs = args.get("guide_slugs") or []
-batch_size = int(args.get("batch_size", 6))
+batch_size = int(args.get("batch_size", 8))
 log(f"Triaging {len(slugs)} guides in batches of {batch_size}")
 
 prepared = []
 for slug in slugs:
     row = scan_rows[slug]
     pdf = ALLMAPS / row["file"]
-    tdir = CACHE_TRIAGE / slug
-    tdir.mkdir(parents=True, exist_ok=True)
-    pages = int(row["pages"])
-    # Pick representative pages: p1, p2, p3, mid, last-1, last (deduped)
-    sample_pages = sorted({p for p in [1, 2, 3, max(1, pages // 2), max(1, pages - 1), pages] if 1 <= p <= pages})
-    img_paths = []
-    for p in sample_pages:
-        out_png = tdir / f"p{p:03d}.png"
-        if not out_png.exists():
-            subprocess.run(
-                ["pdftocairo", "-png", "-r", "85", "-f", str(p), "-l", str(p), "-singlefile", str(pdf), str(tdir / f"p{p:03d}")],
-                check=False,
-                capture_output=True,
-            )
-        if out_png.exists():
-            img_paths.append(str(out_png))
-    txt_excerpt = subprocess.run(
-        ["pdftotext", "-f", "1", "-l", str(min(3, pages)), str(pdf), "-"],
+    proc = subprocess.run(
+        [str(VENV_PY), "-m", "rivermaps.triage_prep", "--pdf", str(pdf), "--out-dir", str(CACHE_TRIAGE / slug)],
         capture_output=True,
         text=True,
-    ).stdout[:4000]
-    prepared.append((slug, row, img_paths, txt_excerpt))
+        check=True,
+    )
+    prep = json.loads(proc.stdout)
+    prepared.append((slug, row, prep["images"], prep["text_excerpt"]))
 
 phase("Run parallel Neon XHigh triage agents")
 results = []
@@ -113,10 +100,10 @@ for i in range(0, len(prepared), batch_size):
             f"{PROMPT_BASE}\n\n"
             f"## Guide Under Triage: `{slug}`\n"
             f"Catalog & technical scan row:\n```json\n{json.dumps(row, ensure_ascii=False, indent=2)}\n```\n\n"
-            f"Read these rendered sample page images using `read_file`:\n"
+            f"Use `read_file` to inspect EVERY image below (`contact_sheet.jpg` shows all {row['pages']} pages numbered p1..p{row['pages']}; the others are high-res sample pages):\n"
             + "\n".join(f"- `{p}`" for p in img_paths)
-            + f"\n\nExtracted text from pages 1-3:\n```\n{txt_excerpt}\n```\n\n"
-            f"Inspect the sample images carefully and call `finish` with the strict JSON manifest."
+            + f"\n\nExtracted text from pages 1-4:\n```\n{txt_excerpt}\n```\n\n"
+            f"Assign a page_roles entry for EVERY page 1..{row['pages']}, then call `finish` with the strict JSON manifest."
         )
 
     batch_out = await parallel(
@@ -125,16 +112,32 @@ for i in range(0, len(prepared), batch_size):
             make_prompt(item),
             schema=MANIFEST_SCHEMA,
             role=f"Triage {item[0][:28]}",
-            type_name="research",
+            type_name="self",
         ),
     )
     for (slug, row, _, _), manifest in zip(chunk, batch_out):
         gdir = REPO / "guides" / slug
         gdir.mkdir(parents=True, exist_ok=True)
         manifest["catalog_row"] = row
-        (gdir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        results.append({"guide_slug": slug, "map_family": manifest["map_family"], "guide_kind": manifest["guide_kind"]})
-        log(f"  {slug}: {manifest['map_family']} | {manifest['guide_kind']} | grid={manifest['grid_color']} | burned_in={manifest['marks_burned_in']}")
+        (gdir / "manifest.json").write_text(
+            json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+        n_sheets = sum(1 for pr in manifest["page_roles"] if pr["role"] == "river_sheet")
+        results.append(
+            {
+                "guide_slug": slug,
+                "map_family": manifest["map_family"],
+                "guide_kind": manifest["guide_kind"],
+                "river_sheets": n_sheets,
+                "datum": manifest["datum_hint"],
+                "grid": f"{manifest['grid_color']}/{manifest['grid_spacing_m']}m",
+                "burned_in": manifest["marks_burned_in"],
+            }
+        )
+        log(
+            f"  {slug}: {manifest['map_family']} | {manifest['guide_kind']} | "
+            f"sheets={n_sheets} | datum={manifest['datum_hint']} | grid={manifest['grid_color']}/{manifest['grid_spacing_m']}m | burned_in={manifest['marks_burned_in']}"
+        )
 
 phase("Complete")
 print(json.dumps(results, indent=2))

@@ -1,0 +1,98 @@
+{
+  "datum_hint": "NAD27",
+  "grid_color": "red",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "No formal legend box; standard Cartes Plein Air / FQCK symbols overlaid as PDF vector/text on page 4: black pennant flags with base dots labeled 'Départ' (put-in) and 'Arrivée' (take-out); white black-bordered ovals ('0 km', '5 km', '10 km', '14 km') for river km measured upstream from mouth; white boxed 'RI' labels (plus stacked double-wave chevrons across channel at km 6.5) for Class I rapids; boxed 'E.V.' for Eau vive (swifts); solid-outline triangle containing '2D' for lunch stop / potential 2-3 tent camp at rocky point (~km 13); dashed-outline triangle for 'Camping public projeté (2005)'; boxed 'Non relevé' with dual leader lines for unsurveyed lower 5 km; text callouts 'Chalet' and 'Chemin vu de la rivière'; bottom-left red dashed line keyed as 'Grille cartographique en UTM NAD27 Canada.'",
+  "map_family": "F2_layered_toporama",
+  "marks_burned_in": false,
+  "named_landmarks": [
+    "Rivière Joseph",
+    "Lac Joseph",
+    "Lac Saint-Joseph",
+    "Sainte-Famille-d'Aumond",
+    "Lac Valiquette",
+    "Lac Israël",
+    "Lac Écarté",
+    "Lac Gendron",
+    "Crique des Cèdres",
+    "Montagne à Narcisse"
+  ],
+  "nts_sheets": [
+    "31J/05"
+  ],
+  "observed_flow_text": "Débit: moyen",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "access_map"
+    },
+    {
+      "page": 3,
+      "role": "access_map"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "CRITICAL DUAL UTM GRIDS ON PAGE 4: Base 1:50,000 NTS raster (31J/05 Maniwaki, digital NRCan/SoftMap export) shows TWO overlapping 1 km UTM grids — a primary overlaid RED DASHED 1 km UTM NAD27 Canada grid (matching black exterior neatline labels 427000 m E, 28..36 and 5139000 m N, 40..49, zone 18T, and legend note 'Grille cartographique en UTM NAD27 Canada') over the original faded PALE BLUE 1 km UTM NAD83 NTS grid (with pale blue two-digit labels 40..49 inside the right edge), which is shifted ~218 m south in northing relative to the red dashed NAD27 grid. Automated georeferencing must use the red dashed lines (or exterior neatline ticks) for NAD27 and must NOT pair pale blue NAD83 lines with the NAD27 border labels.",
+    "Page 4 top and right neatlines also include geographic latitude/longitude ticks (75°57' to 75°51' W, 46°25' to 46°30' N) and a printed 1:50,000 graphic scale bar (0 m / 1250 m / 2500 m).",
+    "All paddling annotations on page 4 (km ovals, Départ/Arrivée flags, RI, E.V., 2D triangle, camp triangle, callouts, leader lines, north arrow, 18T) are separate PDF vector/text objects over a clean base raster (1353x1713 px); note that all 4 PDF image XObjects are referenced in every page's resource dictionary even though pages 1/2/3/4 actually render 0/1/2/1 images respectively.",
+    "Downstream section from km 5 (Route 107 bridge in Sainte-Famille-d'Aumond) to km 0 (Rivière Gatineau mouth) is marked 'Non relevé' on page 4; page 1 warns of at least one waterfall requiring a portage visible from Route 107 and rougher water (topo labels 'Les Portes de l'Enfer' just north of Aumond).",
+    "River flows south-to-north from Lac Joseph (~km 15) to Rivière Gatineau (0 km), with km markers increasing upstream from the mouth.",
+    "Page 3 provides three explicit UTM NAD27 Canada GPS waypoints: Put-in (18T 433800 5141350), Take-out at Route 107 (18T 431390 5146329), and Route 107 / Chemin De la Ferme Joseph junction (18T 429325 5137424).",
+    "Page 2 ('Carte régionale') includes an unlabeled black rectangle showing the bounding-box footprint of page 4's river map sheet alongside highway driving distances."
+  ],
+  "survey_date": "2 juillet 2005",
+  "catalog_row": {
+    "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+    "file": "riviere-joseph-stephane-labelle-2005-2.pdf",
+    "watershed": "04 - Outaouais et Montréal",
+    "river": "Joseph",
+    "section": "du lac Joseph à l'embouchure (Gatineau)",
+    "difficulty": "1 - Beginner",
+    "environment": "B — Mixte",
+    "length_raw": "16 km",
+    "length_km": "16.0",
+    "author": "Stéphane Labelle",
+    "year": "2005",
+    "meta": "Rivière Joseph Stéphane Labelle 2005",
+    "map": "Rivière Joseph",
+    "url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+    "mb": "1.31",
+    "pages": "4",
+    "pages_with_large_raster": "4",
+    "vector_map_pages": "0",
+    "total_images": "16",
+    "median_raster_ppi": "155.7",
+    "max_raster_px": "1353x1713",
+    "text_chars": "4500",
+    "map_page_text_median": "277",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "42.0",
+    "sample_blue_frac": "0.0057",
+    "datum_mentions": "3",
+    "nad27_mentions": "3",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "18T",
+    "scales": "1:50000",
+    "nts_sheets": "31J/05",
+    "rapid_grade_tokens": "2",
+    "auto_family": "F2_layered_toporama",
+    "guide_kind": "flatwater_or_circuit",
+    "wave": "wave_1_layered_geopdf"
+  }
+}
