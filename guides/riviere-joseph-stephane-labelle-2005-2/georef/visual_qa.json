@@ -1,0 +1,9 @@
+[
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5-10 m, <=1 px) across all four corners and center between the warped 1:50k NAD27 topo sheet, ESRI satellite imagery, and cyan Toporama hydrography. NW (Gatineau River, Lac Biel, Lac Saint-Joseph), NE (Lac des Vases, Lac Bradley, Pont-de-C\u00e8dre and Val-\u00c9mard roads), center (Sainte-Famille-d'Aumond, Route 107, Lac Valiquette, Petit Lac, Lac Carail, Rivi\u00e8re Joseph meanders), SW (Gatineau River, Lac \u00c9cart\u00e9, Lac Gendron, Lac Lannezon, continuous lake across south neatline), and SE (Lac Joseph, Lac Hogan, Rivi\u00e8re Joseph outlet meanders, south road) all align tightly with no NAD27 datum shift, no rotation/scale drift, and no paste seams.",
+    "sheet": 1,
+    "status": "pass"
+  }
+]

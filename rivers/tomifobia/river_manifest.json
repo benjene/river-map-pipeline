@@ -1,0 +1,17 @@
+{
+  "river": "Tomifobia",
+  "river_slug": "tomifobia",
+  "guides": [
+    "riviere-tomifobia-nicolas-boisclair-2009"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 18,
+    "portages": 0,
+    "camps": 3,
+    "access_points": 3,
+    "km_markers": 9,
+    "pois": 7
+  }
+}

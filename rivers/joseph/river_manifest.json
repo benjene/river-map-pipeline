@@ -1,0 +1,17 @@
+{
+  "river": "Joseph",
+  "river_slug": "joseph",
+  "guides": [
+    "riviere-joseph-stephane-labelle-2005-2"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 3,
+    "portages": 0,
+    "camps": 2,
+    "access_points": 3,
+    "km_markers": 4,
+    "pois": 3
+  }
+}

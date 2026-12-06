@@ -1,0 +1,203 @@
+{
+  "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+  "epsg": 26918,
+  "counts": {
+    "rapids": 3,
+    "km_markers": 3,
+    "camps": 0,
+    "portages": 0,
+    "access_points": 1,
+    "pois_hazards": 3,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: CRITICAL GEOREFERENCING & CLIPPING BUG ON SHEET 01 TILES: Both tile_01.jpg and tile_02.jpg were raster-warped with a 90-degree clockwise rotation error (true North points RIGHT along +E_tile and true East points DOWN along -N_tile; all map text, longitude ticks 42'-39'W, and NTS red NAD27 grid labels 76-80 / 40-46 are rotated 90 deg CW). Because of this rotation error and the resulting mismatched tile crop window (N_tile 5138648..5143472), the tiles ONLY cover true Easting ~675,750..680,600 (tile_01 west of E_tile=676500 is blank margin). ALL coordinates reported in this JSON have been corrected to TRUE EPSG:26918 (NAD83 UTM 18N) using the map's printed red NAD27 UTM grid (verified to 10-21 m against the printed GPS coordinate for Fontaine du diable and all 4 visible PDF text-layer hints: E_26918 = 678000 + (5141240 - N_tile)*1.007 + (E_tile - 679295)*0.005; N_26918 = 5142214 + (E_tile - 679295)*1.006). FEATURES CROPPED OFF THE MIS-ROTATED TILES (anchor points outside visible area, NOT fabricated here—sheet 01 needs re-georeferencing/re-tiling): (1) Upstream/west of E_26918 ~675,750 (above tile top edge): 'Départ' put-in (only 'art' visible at top-right of tile_02), '20 km' marker anchor (oval visible at [676540, 5145940] but leader exits top edge at [675765, 5145700]), 'RI' near 20 km, two 'E.V.' rapids (hints at E=673104 & E=673914), and North arrow; (2) Downstream/east of E_26918 ~680,600 (below tile bottom edge): remainder of clipped 'E.V.' box & its downstream leader, '10 km' marker, 'RI' (hint at E=681201, N=5141790), 'E.V.' (hint at E=681612, N=5141454), and 'Petite plage' beach. Note: two small black tent symbols along roads near Lac Marchand / Lac Saint-Michel are Canadian NTS 1:50k base-map campground icons, not river paddling campsites (guide p1 confirms no camping).",
+    "s02: CRITICAL TILE ROTATION & CROP ISSUE ON SHEET 02: Both tile_01.jpg and tile_02.jpg are rendered rotated 90° clockwise relative to north-up (the printed North arrow 'N' points right/+X, printed NAD27 UTM Eastings 83..87 and longitude ticks 37'W..34'W increase downwards/-Y, and map text reads vertically). Cross-checking all 5 visible PDF text-layer hints ('5 km', 'Plage Plage', 'Voir page', 'précédente', 'N') against tile_01/tile_02 proves an exact rigid 90° CW tile rotation: E_true = 5821342 - Y_tile, N_true = X_tile + 4451278 (verified to <10 m residual across all 5 hints and consistent with the printed NAD27 1 km grid + Trois-Rivières geography). All coordinates output here have been de-rotated into TRUE north-up EPSG:26918 (for '5 km', rotated tile leader tip (686725, 5135245) -> true (686097, 5138003)). Because the rotated tile Y-extent (5133613..5138473) only spans true Easting 682869..687729 (while tile_01 X < 683120 is blank page margin), the eastern/downstream end of Sheet 02 (E_true > 687729, including the bridges at Trois-Rivières, 'Arrivée' take-out, and '0 km' mouth oval) is clipped off below tile_02.jpg. Therefore '0 km' (688979, 5134766) and 'Arrivée' (689355, 5138380) are included from the Sheet 02 PDF text-layer hints (approximate text-box centers; leader/flag tips could not be visually traced due to clipping — regenerating north-up Sheet 02 tiles is recommended to verify E_true > 687729). The heavy black inter-sheet overlap bar crossing the river near Pointe à Poulin / Pointe à Forsyth (true EPSG:26918 ~(683242, 5139068) to (684212, 5139708)) with 3 upstream arrows pointing to 'Voir page précédente' (partially clipped at top of tile_02.jpg) was ignored as instructed. No rapids, swifts, campsites, portages, or hazards appear on this lower flatwater reach."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Boxed 'E.V.' on right (W) bank with two leaders to parallel cross-channel tick bars (~110 m stretch) at the bend east of Lac Marchand. True EPSG:26918 coordinates calibrated from printed red NAD27 UTM grid (+214 m N NAD27->NAD83 shift).",
+      "center_utm": [
+        677565,
+        5143435
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          677515,
+          5143455
+        ],
+        [
+          677615,
+          5143415
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          677490,
+          5143375
+        ],
+        [
+          677580,
+          5143315
+        ]
+      ],
+      "raw_label": "E.V.",
+      "sheet": 1,
+      "anchor_utm": [
+        677565.0,
+        5143435.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Boxed 'E.V.' on left (SE) bank with two leaders to cross-channel tick bars (~380 m stretch) straddling the 15 km marker opposite Lac Saint-Michel. True EPSG:26918 coordinates calibrated from printed red NAD27 UTM grid (+214 m N NAD27->NAD83 shift).",
+      "center_utm": [
+        678335,
+        5142372
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          678215,
+          5142520
+        ],
+        [
+          678455,
+          5142225
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          678295,
+          5142590
+        ],
+        [
+          678530,
+          5142295
+        ]
+      ],
+      "raw_label": "E.V.",
+      "sheet": 1,
+      "anchor_utm": [
+        678335.0,
+        5142372.5
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Boxed 'E.V.' partially clipped at bottom edge of tile_02 (only 'E' and top border visible; corresponds to 'E.V.' in text hint 'E.V. 10 km'). Upstream leader clearly hits cross-channel tick bar at NE corner of Forges-du-Saint-Maurice Historic Site; no other tick bar occurs between there and the next visible cross-channel tick bar just downstream of Fontaine du diable (SE bank end and downstream leader clipped below tile edge at E_26918 > 680600). Uncertain whether downstream tick bar closes this E.V. or starts the cropped-off RI—verify after re-tiling with fixed 90-deg orientation.",
+      "center_utm": [
+        679705,
+        5141352
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          678865,
+          5141900
+        ],
+        [
+          680545,
+          5140805
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          678950,
+          5142035
+        ]
+      ],
+      "raw_label": "E.V.",
+      "sheet": 1,
+      "anchor_utm": [
+        679705.0,
+        5141352.5
+      ],
+      "id": "R01-003"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 15,
+      "pt_utm": [
+        678315,
+        5142370
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 5,
+      "pt_utm": [
+        686097,
+        5138003
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        688979,
+        5134766
+      ],
+      "sheet": 2
+    }
+  ],
+  "camps": [],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "take-out",
+      "name": "Arrivée (Trois-Rivières, between bridges)",
+      "notes": "Uncertain exact river/flag dot location: 'Arrivée' was clipped off the bottom of tile_02.jpg because Sheet 02 tiles were rendered rotated 90° clockwise and cropped to E_true 682869..687729 (Arrivée falls at rotated tile Y ≈ 5131987, below tile min Y 5133613). Coordinate is the Sheet 02 PDF text-layer center in true EPSG:26918; guide legend states take-out is between bridges at Trois-Rivières.",
+      "pt_utm": [
+        689355,
+        5138380
+      ],
+      "sheet": 2,
+      "id": "A02-001"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "poi",
+      "label": "Fontaine du diable",
+      "notes": "Natural methane spring on right (NW) bank near Les Vieilles-Forges; boxed map annotation gives '*GPS : 18 T 680269 5140662' (UTM NAD27 Canada). Coordinates converted to EPSG:26918 NAD83 (~+2 m E, +218 m N), verified within ~35 m against leader tip on the map's printed red NAD27 UTM grid.",
+      "pt_utm": [
+        680271,
+        5140880
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "poi",
+      "label": "Lieu historique national des Forges-du-Saint-Maurice",
+      "notes": "Historic site on right (NW) bank at Les Vieilles-Forges, bounded by blue polygon on base map and highlighted in guide narrative as a worthwhile paddling stop; pt_utm placed on adjacent riverfront.",
+      "pt_utm": [
+        679295,
+        5141665
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "beach",
+      "label": "Plage",
+      "notes": "Downstream of two 'Plage' beach annotations on river-left (NE/east) bank, ~420 m downstream of the 5 km marker (near small side creek/point). Leader tip read on tile_02.jpg at rotated tile (686710, 5134830) and de-rotated 90° CCW into true EPSG:26918 (686512, 5137988); text label sits at true ~(686992, 5138718).",
+      "pt_utm": [
+        686512,
+        5137988
+      ],
+      "sheet": 2,
+      "id": "O02-003"
+    }
+  ],
+  "route_arrows": []
+}

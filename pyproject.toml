@@ -27,6 +27,7 @@ dependencies = [
 dev = ["pytest"]
 
 [project.scripts]
+rivermaps = "rivermaps.cli:main"
 rivermaps-scan = "rivermaps.catalog:main"
 
 [tool.setuptools.packages.find]

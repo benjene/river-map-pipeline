@@ -1,0 +1,105 @@
+{
+  "datum_hint": "NAD27",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-assemetquagan-andre-faubert-2022",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "two_digit_only",
+  "km_direction": "from_mouth",
+  "legend_summary": "Legend on p2 (bottom-left): Access icon = black square with white figure carrying a canoe overhead (Point d'accès par véhicule ou par train). Rapids (printed on maps in black-bordered white rectangular callout boxes with black leader lines): EV = Eau-vive (swift water); R1..R6 = Rapide with difficulty class (e.g., EV-R1, R1, R2, R3); R2-3 = rapid between two classes; R2+3 = rapid with uneven difficulty; S2..S6 = Seuil (ledge/drop) with difficulty class (e.g., S3); C/Chute = waterfall; K/Cascade = cascade; P 250m à G = portage with distance and left/right bank (G/D). Unlisted map annotations also used on river sheets: white black-bordered ovals with km numbers (every 2 km from 0 km at mouth up to 26 km) and white directional road labels (e.g., STE-MARGUERITE 20 KM). No dedicated camp or general hazard symbols in legend.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Assemetquagan",
+    "Ruisseau du Castor",
+    "Ruisseau Albert-Gendron",
+    "Réserve provinciale de Causapscal",
+    "Rivière Matapédia",
+    "Pont de la rivière Assemetquagan (Route 132)",
+    "Chemin Kempt",
+    "Comté de Bonaventure / Comté de Matapédia boundary",
+    "Sainte-Marguerite",
+    "Routhierville"
+  ],
+  "nts_sheets": [
+    "22B/02",
+    "22B/07"
+  ],
+  "observed_flow_text": "19 août 2004, débit estimé : 28 m3/s (débit de la rivière Matapédia : 112 m³/s; station CEHQ #011509; niveau haut pour le mois d'août)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Stale hidden PDF text on p3 reads 'Rivière Bras St-Nicolas / Nord-Est / Carte 1 de 3' underneath the raster map whose visible title is 'ASSEMETQUAGAN / CARTE 1 DE 3'; downstream pipelines must ignore PDF text layers on map sheets.",
+    "Datum is not printed on the cropped map collars, but 50-ft imperial contours (1050–1700 ft, spot height 1766), pale blue 1 km UTM grid, and pre-1979 'Réserve provinciale de Causapscal' label indicate pre-metric NAD27 NTS 1:50,000 base sheets.",
+    "Map collars are cropped off; only sparse internal two-digit blue UTM easting labels appear (partially cropped 49, 51, 52 along the bottom edge of p3 and an internal horizontal row of two-digit blue easting labels across the upper part of p5).",
+    "Page 2 lists NTS sheets 22/B/02 (Oak Bay) and 22/B/07 (Ruisseau Jérôme), but the take-out on p5 (48.0787, -67.0971) lies west of 67°00'W on adjacent sheet 22B/03 (Milnikek); do not restrict georeferencing bounding box strictly to 22B/02 and 22B/07.",
+    "Page 1 provides explicit WGS84 Google Maps coordinates for take-out (48.0787, -67.0971, Route 132 bridge) and put-in (48.2195, -66.9726, Chemin Kempt), useful as georeferencing anchors (accounting for NAD27 vs WGS84 offset).",
+    "Fiche Technique states 30.4 km (catalog 32 km), while river-sheet km ovals count upstream from 0 km at the mouth/Route 132 to 26 km roughly 1–1.5 km below the put-in on p3.",
+    "On p3 (Carte 1 de 3), the paddled section below the put-in occupies only the upper-left corner before exiting the left edge onto p4 (upper-right), while a long unpaddled upstream reach of Rivière Assemetquagan spans the upper-right of p3.",
+    "EV-R1 callout boxes use pairs of long straight leader lines bracketing multi-kilometer continuous whitewater stretches rather than point hazards.",
+    "Page 1 embeds a small regional road/access map within the narrative text, and Page 2 embeds the legend block at bottom-left alongside the rapid-by-rapid description and credits."
+  ],
+  "survey_date": "2004-08-19",
+  "catalog_row": {
+    "guide_slug": "riviere-assemetquagan-andre-faubert-2022",
+    "file": "riviere-assemetquagan-andre-faubert-2022.pdf",
+    "watershed": "01 - Baie des Chaleurs et Percé",
+    "river": "Assemetquagan",
+    "section": "du ruisseau Castor à l'embouchure",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "32 km",
+    "length_km": "32.0",
+    "author": "André Faubert",
+    "year": "2022",
+    "meta": "Rivière Assemetquagan André Faubert 2022",
+    "map": "Rivière Assemetquagan",
+    "url": "https://cartespleinair.org/cartes/riviere-assemetquagan-andre-faubert-2022",
+    "mb": "1.26",
+    "pages": "5",
+    "pages_with_large_raster": "5",
+    "vector_map_pages": "0",
+    "total_images": "25",
+    "median_raster_ppi": "141.2",
+    "max_raster_px": "1200x1575",
+    "text_chars": "8290",
+    "map_page_text_median": "46",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "21.0",
+    "sample_blue_frac": "0.0018",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "",
+    "rapid_grade_tokens": "25",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_3_leduc_faubert"
+  }
+}

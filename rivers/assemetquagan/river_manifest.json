@@ -1,0 +1,17 @@
+{
+  "river": "Assemetquagan",
+  "river_slug": "assemetquagan",
+  "guides": [
+    "riviere-assemetquagan-andre-faubert-2022"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 11,
+    "portages": 0,
+    "camps": 0,
+    "access_points": 3,
+    "km_markers": 14,
+    "pois": 4
+  }
+}

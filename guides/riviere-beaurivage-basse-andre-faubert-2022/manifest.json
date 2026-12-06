@@ -1,0 +1,93 @@
+{
+  "datum_hint": "unknown",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "none",
+  "km_direction": "from_mouth",
+  "legend_summary": "Legend on p. 1 (LÉGENDE): Black square with white canoe/paddler silhouette = vehicle or train access point (Point d'accès par véhicule ou par train); EV = Eau-vive (swift water); R1, R2, ..., R6 = Rapide avec classe de difficulté; R2-3 = Rapide entre deux classes de difficulté; R2+3 = Rapide avec classe de difficulté inégale; S2, S3, ..., S6 = Seuil avec classe de difficulté (ledge); C / Chute = Chute (falls); K / Cascade = Cascade; P 250m à G = Portage with distance and river left/right (gauche/droite); B.C. / BC = Barrage de castor (beaver dam). Map sheet p. 3 also uses white ovals for km markers (0 km to 8 km) and highway numbers (20, 73), plus boxed black-outline callouts with pointer lines for landmarks, rapids/hazards, and unmapped reaches (e.g., Moulin Gosselin, Danger cordelle à gauche, plage à eau basse, Vagues à surf, Chute Chaudière, NON RELEVÉ).",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Beaurivage",
+    "Rivière Chaudière",
+    "Chute Chaudière",
+    "Ruisseau Boucher",
+    "Ruisseau Saint-Denis",
+    "Ruisseau de la Savane",
+    "Décharge Michel",
+    "Lac à Wagner",
+    "Pont Larochelle",
+    "Île aux Sucres"
+  ],
+  "nts_sheets": [
+    "21L/11"
+  ],
+  "observed_flow_text": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Descent spans two rivers on a single map sheet: ~7.5 km on Rivière Beaurivage (from Parc Ludger Bastien put-in near km 7.5 down to the 0 km confluence at Pointe Saint-Grégoire) plus ~1.7 km downstream on Rivière Chaudière (annotated R2, R1, R2 without km markers) to the river-left takeout just upstream of the railway bridge.",
+    "Unmapped reaches of Rivière Chaudière (upstream southeast of the Beaurivage confluence and downstream north of the takeout / Chute Chaudière) are shown on the same sheet and marked 'NON RELEVÉ' with long pointer lines; upstream of the put-in past 8 km is noted 'VOIR PARCOURS CANOTABLE VILLE DE LÉVIS / Longeur 7 km en amont du Parc Ludger bastien'.",
+    "Page 3 is a single low-resolution (~100 ppi, 802x1050 px) cropped colour raster of NTS 21L/11 with all rapid grades, km ovals, text boxes, white-out patches, and long vertical section-bracket lines burned into the image and zero PDF text or vector layers.",
+    "No UTM grid labels or datum statement appear on the cropped map sheet or in the text, though page 1 provides explicit Google Maps WGS84 coordinates for the takeout (46.7022, -71.2821) and put-in (46.6504, -71.2996).",
+    "Minor internal discrepancies between page 1 text and page 3 burned-in annotations: total length 9.2 km / slope 0.5% / cascade K-5m (fiche) or 6 m (description) on p. 1 versus 'Longueur 8.5 km / Pente 0.47 %' and 'K-4m' on p. 3.",
+    "Page 1 combines intro narrative, fiche technique, flow/access/shuttle details, a small regional Google-Maps location inset, and the legend; page 2 contains only credits, NTS 21L/11 attribution, distribution terms, and disclaimer."
+  ],
+  "survey_date": "9 mai 2014",
+  "catalog_row": {
+    "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+    "file": "riviere-beaurivage-basse-andre-faubert-2022.pdf",
+    "watershed": "02 - Saint-Laurent sud-est",
+    "river": "Beaurivage",
+    "section": "Basse: du Parc Ludger-Bastien (Saint-Étienne-de-Lauzon) à la voie ferrée de Saint-Rédempteur",
+    "difficulty": "3 - Intermediate",
+    "environment": "C — Civilised",
+    "length_raw": "9 km",
+    "length_km": "9.0",
+    "author": "André Faubert",
+    "year": "2022",
+    "meta": "Rivière Beaurivage - Basse André Faubert 2022",
+    "map": "Rivière Beaurivage - Basse",
+    "url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+    "mb": "0.53",
+    "pages": "3",
+    "pages_with_large_raster": "3",
+    "vector_map_pages": "0",
+    "total_images": "9",
+    "median_raster_ppi": "94.4",
+    "max_raster_px": "802x1050",
+    "text_chars": "4521",
+    "map_page_text_median": "894",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "105.0",
+    "sample_blue_frac": "0.0701",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "21L/11",
+    "rapid_grade_tokens": "18",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_3_leduc_faubert"
+  }
+}

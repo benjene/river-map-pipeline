@@ -24,7 +24,7 @@ This document defines the end-to-end engineering, multi-agent, QA, and machine-l
 
 ## 2. Corpus Taxonomy (7 Map Families)
 
-Every PDF in `catalog/index.csv` (389 guides, 3,531 pages, ~336 unique rivers, ~18,331+ mapped km across 12 watersheds) falls into one of seven cartographic families:
+Every PDF in `catalog/index.csv` (389 catalog rows / 386 unique PDFs after MD5 deduplication, 3,531 pages, ~336 unique rivers, ~18,331+ mapped km across 12 watersheds) falls into one of seven cartographic families:
 
 | ID | Family | Examples | Georeferencing Method | Annotation Extraction Method |
 |---|---|---|---|---|

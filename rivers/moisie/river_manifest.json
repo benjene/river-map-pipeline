@@ -1,0 +1,17 @@
+{
+  "river": "Moisie",
+  "river_slug": "moisie",
+  "guides": [
+    "moisie-via-lac-de-mille-bernard-goutier-2023"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 127,
+    "portages": 15,
+    "camps": 46,
+    "access_points": 0,
+    "km_markers": 75,
+    "pois": 113
+  }
+}

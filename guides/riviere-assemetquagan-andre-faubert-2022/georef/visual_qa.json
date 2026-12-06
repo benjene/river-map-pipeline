@@ -1,0 +1,23 @@
+[
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10 m, ~0-1 px) across all four corners and center. NW main Rivi\u00e8re Assemetquagan meanders (24-26 km, S3/R1-R3) and Ruis. Albert Gendron/Castor, NE upper Assemetquagan gorge branches (R\u00e9serve Provinciale de Causapscal), center logging roads/valleys (1450/1766), SW east-west valley confluence and cabins, and SE tributaries (1250/1500) all track cyan Toporama hydrography, contour V-notches, and satellite roads/terrain with no datum shift, 1 km offset, seam, or corner skew.",
+    "sheet": 1,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean alignment across all four corners and center (~5-10 m, <=1 px). Riviere Assemetquagan meanders (10-22 km, SE/E), tributaries and contour valleys across NW (Ruisseau McCormick), NE (Ruisseau Albert-Gendron and orange gravel road continuing seamlessly onto satellite), center (Reserve Provinciale de Causapscal), and SW (left-edge river bend and red road continuing onto satellite) all align tightly with Toporama cyan hydrography and satellite imagery with no datum shift, seam, or corner distortion.",
+    "sheet": 2,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10 m) across all four corners and center. NW: Matap\u00e9dia River banks/railway, upper creek, and Rivi\u00e8re Assemetquagan 4\u20138 km meanders match cyan Toporama lines and satellite river channel. NE: 10 km bends, small pond near grid 47\u201348, and tributaries track contours and hydrography accurately. Center: Assemetquagan\u2013Matap\u00e9dia confluence (0\u20132 km) and surrounding creeks align tightly. SW: Matap\u00e9dia River, both islands near Millstream, Route 132 corridor, and SW valley tributaries match cleanly. SE: Ruisseau Clark, the sharp Matap\u00e9dia River bend at Route 132, Ruisseau MacDougall, and Ruisseau Kaine align accurately. No NAD27 shift, 1 km offset, paste seam, or corner skew detected.",
+    "sheet": 3,
+    "status": "pass"
+  }
+]

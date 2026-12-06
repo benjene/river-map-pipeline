@@ -1,0 +1,93 @@
+[
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5-15 m, ~1 px at ~7.2 m/px) across center and all four corners. Lac Bonaventure and Petit lac Bonaventure shorelines match Toporama cyan outlines within ~0-1 px (~0-8 m). Riviere Bonaventure mainstem and major/minor tributaries align cleanly with cyan hydrography and contour valley notches in TL, TR, BL, and BR quadrants (only minor local ~10-15 m cartographic/channel-generalization differences on a couple of small stream bends). Satellite forestry roads follow topo contours consistently. No NAD27 shift, 1-km shift, paste seam, or corner scale/rotation error observed.",
+    "sheet": 1,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "All four corners and center align cleanly (~0-15 m, ~0-2 px at 7.25 m/px) between the warped topo hydrography, satellite imagery, and bright cyan Toporama hydrography. Riviere Bonaventure Ouest main stem, confluence, and tributaries match across the sheet (only minor local ~15-25 m meander/generalization variation at one central bend and a small NW headwater gully). Both sides of the original imperial-to-metric NTS base seam near the northern grid rows align continuously with no datum shift, seam jump, or corner skew.",
+    "sheet": 2,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5-10 m, <=1 px at 7.25 m/px) across all four corners and center. Main river channel, Ruisseau Triangle and its tributaries, the two small SW headwater ponds, SE stream forks, and forestry roads/clearcuts match both the satellite imagery and cyan Toporama hydrography with no datum shift, skew, rotation error, or seam.",
+    "sheet": 3,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10 m, ~0-1 px at 7.25 m/px) across all four corners and center. Main river channel, braided island (upper-center-right), sharp lower meanders and confluences (bottom-right/bottom-center), small central pond, western tributaries, and logging roads align accurately with both ESRI satellite imagery and cyan Toporama hydrography; no datum shift, seam, or corner skew detected.",
+    "sheet": 4,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment across all four corners and center (within ~5-10 m). Main stem of Rivi\u00e8re Bonaventure (including bends, islands, and south hairpin loop), the meandering eastern tributary in the SE, and minor dendritic creeks across NW, NE, SW, SE, and center closely match both the cyan Toporama hydrography and satellite river channel/contour valleys. Only a tiny localized meander-channel difference appears at the SE tributary confluence on the floodplain while adjacent tributaries align tightly. No NAD27 shift, 1-km shift, seam, or corner scale/rotation distortion observed.",
+    "sheet": 5,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10 m) across all four corners and center. The main Rivi\u00e8re Bonaventure channel (including the top horseshoe meander, center bends/confluences, and bottom S-bend), Ruisseau Cotton in the NE, the N-S tributary in the SW, and contour V-notches/shadowed satellite ravines across the NW and SE align tightly with the cyan Toporama hydrography and ESRI satellite imagery. No datum shift, 1-km offset, paste seam, or corner skew detected (only minor cartographic path differences on a couple of small west-bank intermittent streams).",
+    "sheet": 6,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5 m, <1-1.5 px at ~7.2 m/px; header RMS 3.13 m) across center and all four corners. Main river meanders, small mid-channel island (NW), tiny pond/oxbow (NE), tributary valleys/contour V-notches (NW, NE, SW, SE), and valley logging roads align tightly between the warped topo sheet, satellite imagery, and cyan Toporama hydrography. No datum shift, seam, skew, or rotation errors detected.",
+    "sheet": 7,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5-10 m, <=1-2 px at ~7.25 m/px) across all four corners and center. Main Riviere Bonaventure channel, sharp S-bends, satellite gravel bars, and Rapide Noir (bottom-center) align dead-on with bright cyan Toporama banks. NE corner river bend, Lac Huard, Lac Fourchu, and Lacs Banane (east/SE) match cyan shorelines within ~1 px, and the dashed topo trail in SE tracks the faint satellite track. NW and SW tributaries follow contour valleys and meet confluences cleanly (minor 1-3 px deviations on small headwater creeks are normal 1:50k vs Toporama generalization). No datum shift, seam, skew, or 1 km offset detected.",
+    "sheet": 8,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment across all four corners and center (~5 m residual). Main Rivi\u00e8re Bonaventure channel, Rapide Noir and Les Trois Chenaux bends (NE), Ruisseau MacPherson (NW), Coul\u00e9e Sec and southern pond/lake shorelines (SW/S), eastern confluence and tributaries (SE), and dashed roads match both ESRI satellite imagery and cyan Toporama hydrography with no datum shift, seam, or corner skew.",
+    "sheet": 9,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 7,
+    "issue_code": "none",
+    "notes": "Clean ~5-10 m alignment across all four corners and center. Main Riviere Bonaventure channel, braids, and islands align tightly with satellite imagery and cyan Toporama shorelines from the NE bend around Mont Chauve down to Ile de l'Epinette in the SE. Small lakes/ponds (Mont Chauve oxbow, center-south 340m pond, SW teardrop pond, NW top pond), tributaries (Branche du Nord, Ruisseau McInnis, Ruisseau a la Pipe), and gravel roads match cleanly with no datum shift, paste seam, or corner scale/rotation error.",
+    "sheet": 10,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment across all four corners and center (within ~5-10 m). NW: Rivi\u00e8re Bonaventure and \u00cele de l'\u00c9pinette match cyan shorelines and satellite channel. Center/N: Lac \u00e0 l'Orignal, adjacent small lakes, and main river past Montagne des Trois Fr\u00e8res align accurately. NE: Upper Ruisseau Creux tributaries track cyan hydrography cleanly. SW: Lac \u00e0 L\u00e9once-Dugas, western lakes, bottom-left pond (102m), and the diagonal transmission line right-of-way align closely with satellite imagery and cyan overlays. SE: \u00cele du Ruisseau Creux, pond near 136m, Ruisseau Murphy, and the lower river bend to the bottom-right edge all align cleanly with no datum shift, seam, or corner skew.",
+    "sheet": 11,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10 m) across all four corners and center. Main Rivi\u00e8re Bonaventure channel matches both satellite imagery and cyan Toporama banks from top-left entry through center to bottom-right exit. Small lakes/ponds in top-left (near 117m and upper-left corner), bottom-left (col 2 row 6 and tiny pond near 96m), and top-right (near 99m) match cyan outlines tightly, and logging roads/clearcuts in bottom-left and bottom-right align cleanly with satellite features. No datum shift, seam, or corner skew detected.",
+    "sheet": 12,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment (~0-1 px, <=10 m at ~7.25 m/px) across center and all four corners: Rivi\u00e8re Bonaventure channel/banks, cyan Toporama hydrography, and satellite imagery lock tightly throughout. Verified TL (Thivierge crossroads, power line, Ruisseau Jaune, upper river), TR (\u00cele de la Rivi\u00e8re Hall bridge, north-south road, gravel pits, meandering eastern tributaries), center (Bonaventure Airport runway/apron, \u00cele de la Fourche, \u00cele Fermente), BL (Bonaventure town street grid, Route 132, railway, Ruisseau Gauvreau, Baie des Chaleurs shoreline; minor expected estuarine sandspit/bar migration at Havre Beaubassin and \u00cele des Fr\u00e8res), and BR (Cullens Brook railway bridge, east-bank roads, pit, pond, tributaries). No datum shift, seam, or corner skew.",
+    "sheet": 13,
+    "status": "pass"
+  }
+]

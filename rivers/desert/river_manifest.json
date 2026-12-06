@@ -1,0 +1,17 @@
+{
+  "river": "D\u00e9sert",
+  "river_slug": "desert",
+  "guides": [
+    "aigle-desert-leduc-2022"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 31,
+    "portages": 1,
+    "camps": 56,
+    "access_points": 16,
+    "km_markers": 24,
+    "pois": 18
+  }
+}

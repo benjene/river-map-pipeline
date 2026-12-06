@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "km_markers",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","sheet":1,"km":85.0,"dist_km":0.117,"offset_from_channel_m":26.5},"geometry":{"type":"Point","coordinates":[-72.386258036438932,45.510635183886876]}},
+{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","sheet":1,"km":80.0,"dist_km":5.179,"offset_from_channel_m":61.1},"geometry":{"type":"Point","coordinates":[-72.425273336373309,45.507538328602756]}},
+{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","sheet":1,"km":75.0,"dist_km":10.265,"offset_from_channel_m":21.2},"geometry":{"type":"Point","coordinates":[-72.468248166656281,45.531184782004978]}},
+{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","sheet":1,"km":70.0,"dist_km":15.416,"offset_from_channel_m":46.6},"geometry":{"type":"Point","coordinates":[-72.502249136214189,45.554944926881703]}}
+]
+}

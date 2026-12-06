@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "access_points",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","survey_flow":"Débit: moyen (relevé du 9 juillet 2005)","id":"A02-001","sheet":2,"kind":"take-out","name":"Arrivée (Trois-Rivières, between bridges)","river_side":"left","dist_km":13.507,"notes":"Uncertain exact river/flag dot location: 'Arrivée' was clipped off the bottom of tile_02.jpg because Sheet 02 tiles were rendered rotated 90° clockwise and cropped to E_true 682869..687729 (Arrivée falls at rotated tile Y ≈ 5131987, below tile min Y 5133613). Coordinate is the Sheet 02 PDF text-layer center in true EPSG:26918; guide legend states take-out is between bridges at Trois-Rivières."},"geometry":{"type":"Point","coordinates":[-72.537965732505384,46.372483105038263]}}
+]
+}

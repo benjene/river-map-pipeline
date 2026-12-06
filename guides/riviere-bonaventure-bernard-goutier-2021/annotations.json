@@ -1,0 +1,5449 @@
+{
+  "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+  "epsg": 26920,
+  "counts": {
+    "rapids": 129,
+    "km_markers": 27,
+    "camps": 36,
+    "portages": 0,
+    "access_points": 14,
+    "pois_hazards": 39,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: Sheet 01 (PDF page 4, EPSG:26920 / UTM Zone 20N) covers the headwaters of Rivière Bonaventure from Lac Bonaventure (boxed label ~[311568, 5409190]) through Petit lac Bonaventure (boxed label ~[310346, 5407556]) south to N 5403542. Original sheet was printed South-up (upstream-to-downstream) and rotated 180 deg North-up in the tiles, so burned-in text appears upside down while the North arrow ('N' at ~[313518, 5404495]) points straight North. Yellow sheet circle '1' sits at ~[308522, 5404467]. Heavy black inter-sheet overlap bar crosses the river at ~[311510, 5404380] (spanning E 311240..311855) and is intentionally excluded; no paddling annotations appear downstream of the overlap bar on this sheet. No islands, alternate arms, portages, or route/current arrows appear on Sheet 01. Two unlabelled black house silhouettes ('camp ou chalet') are present: one leader-linked to the Lac Bonaventure put-in dot and one unlinked on the NW ridge at [308934, 5410648].",
+    "s02: Sheet 02 (PDF page 5, EPSG:26920 / UTM Zone 20N, NAD83 NTS 22A13–22A12, 1:32,000) of riviere-bonaventure-bernard-goutier-2021. Original map is south-up (upstream-to-downstream), so all burned-in text appears upside-down in these north-up tiles; the river flows north-to-south (river-right = west, river-left = east). Non-feature navigation elements excluded: yellow sheet number circle '2' at [309545, 5397438], black geographic North arrow 'N' centered around [310502, 5397480], heavy black inter-sheet overlap bars across the river at N≈5403482 (Sheet 01/02) and N≈5397515 (Sheet 02/03), and the faint NTS 22A13/22A12 base-map seam near N≈5401150 (imperial contours north, metric south). No portages, bridges, cabins/chalets, camping aménagé, alternate island arms, or route/current arrows appear on Sheet 02. Key cartographic notes: (1) southern GB campsite and Mise à l’eau – Cime Aventure terminate on the exact same black river dot [312227, 5399738]; (2) upstream and downstream RII callouts each point to distinct longer cross-river hatch ticks bounding the 12 regular hatch ticks of RI-II 745 m; (3) 'Suite de RI-EV 1,2 km' leaders bracket ~2.6 km of river despite the printed '1,2 km' text, and both 'Suite de RI-EV 1,2 km' and 'Suite de RI-II 2 km' use lowercase 'l' in the PDF text layer; (4) the downstream leader of 'Suite de EV-R1 500 m' exits the bottom edge of tiles 3/4 (N=5396408) at E≈313695 and continues onto Sheet 03.",
+    "s03: Sheet 03 (PDF page 6, EPSG:26920 / UTM Zone 20N) is oriented South-up in the original guide (river flows North-to-South; all printed text labels appear rotated 180 deg in the north-up tiles). Two heavy black horizontal inter-sheet overlap bars cross the river at N ~5396370 (E 313310..313930, Sheet 02/03 overlap) and N ~5390440 (E 315280..315910, Sheet 03/04 overlap) and were excluded as non-rapid boundaries. Non-paddling map elements present: yellow sheet-number circle '3' in SW corner (~E 312448, N 5390471) and black North arrow 'N' in SE corner (~E 317460, N 5390500). No cross-river rapid hatch ticks, portages, access points, bridges, red Class III-VI rapids, chalets/cabins, or separately annotated alternate island arms occur on this sheet. Small unannotated base-map gravel/island splits appear around N 5390650 and right at the southern edge (~E 316000, N 5389600). PDF text-layer hints encode Roman 'I' as lowercase 'l' in 'Suite de Rl-ll 2 km' and 'Suite de Rl-ll 12,5 km', while 'Suite de EV-R1 500 m' visibly uses digit '1'.",
+    "s04: Sheet 04 (PDF page 7, EPSG:26920 / UTM Zone 20N) of Rivière Bonaventure (Bernard Goutier 2021). Original map is oriented south-up (upstream-to-downstream, map-right = river-right), rotated 180 degrees to North-Up in tiles so printed labels appear upside-down; river flows generally north-to-south (river-left = east bank, river-right = west bank). Ignored non-rapid cartographic elements: northern Sheet 3/4 inter-sheet overlap bar across river at N ~5389595 (E ~315700..316320), southern Sheet 4/5 inter-sheet overlap bar across river at N ~5383625 (E ~315960..316560), yellow sheet-number circle '4' at E ~313473 N ~5383489, and black geographic North arrow around E ~317500 N ~5383500. PDF text layer OCR rendered sans-serif 'RI-II' as 'Rl-ll' on the two 'Suite de RI-II' labels; normalized cleanly to 'RI-II'. Two red-text lining advisories ('cordelle à gauche' and 'Cordelle à droite') are attached to their respective SIII ledges rather than portages. No portages, access points, bridges, cabins, route arrows, or alternate-arm rapids appear on this sheet. All UTM coordinates calibrated against the printed 1000 m grid lines and visually QA-verified to <5 m accuracy.",
+    "s05: Sheet 05 (yellow circle '5' at [314493, 5376511]; EPSG:26920 / NAD83 UTM Zone 20N; original map oriented upstream-to-downstream so map labels appear rotated 180 deg on north-up tiles; North arrow decoration at E~315520 N~5376500). Two heavy black inter-sheet overlap bars cross the river at N~5382450 (Sheet 04/05 overlap, E 314580..315210) and N~5376450 (Sheet 05/06 overlap, E 317640..317980) and are excluded per instructions. Braided channels / gravel-bar islands exist near E 317800..317960, N 5376550..5377450 (within 'Plusieurs sites de camping possible' reach) with no separate rapid ratings on alternate arms. No portages, cabins/chalets, camping aménagé icons, bridges, embâcles, or route arrows appear on Sheet 05. 'Suite de RI-EV 2,1 km' starts near the south edge of Sheet 05 and continues onto Sheet 06.",
+    "s06: Sheet 06 (PDF page 9, EPSG:26920 / UTM Zone 20N) rotated north-up in tiles (original guide text upside-down; river flows generally north-to-south, so river-right = west bank and river-left = east bank). Two heavy black inter-sheet overlap bars cross the river at ~N 5375605 (Sheet 05/06 boundary, inside 'Suite de RI-EV 2,1 km') and ~N 5369485 (Sheet 06/07 boundary, inside 'RI 600 m'); both are overlap indicators and excluded from rapids/hazards. Map collar symbols (yellow sheet circle '6' near E 315526, N 5369471 in tile 3; geographic North arrow 'N' near E 320500, N 5369500 in tile 4) are excluded from route_arrows/POIs. All 13 rapids are black class I/II or EV features on the main channel (no red class III-VI rapids, ledges, chutes, cascades, portages, access points, bridges, cabins, or route arrows on this sheet). A small unannotated island/slough split occurs around E 318250, N 5372880-5373020, and a sharp gooseneck meander occurs at the top edge (~N 5375790-5376464) upstream of the Suite de RI-EV 2,1 km bracket. PDF text hint 'RI 235 m RII 195 m' corresponds to two distinct adjacent hatched rapids at the bottom meander bend, both extracted individually.",
+    "s07: Sheet 07 (yellow sheet circle '7' at E 314482, N 5362529; large black geographic North arrow 'N' at E 318580, N 5362520) covers ~11 km of Rivière Bonaventure from ~km 71.5 to km 60.0 (EPSG:26920 / UTM 20N). Original PDF sheet is oriented upstream-to-downstream (south-up) and rotated 180 deg to north-up in these tiles. Ignored two heavy black horizontal inter-sheet overlap bars across the river: upstream Sheet 06/07 overlap at N 5368516 (E 317200..317770, crossing RI 2 km) and downstream Sheet 07/08 overlap at N 5362622 (E 315835..316420). Noted: (1) two unlabelled cross-river hatch ticks at the very north edge (E 318620..318612, N 5369445..5369380) whose label is clipped off onto Sheet 06; (2) 'RI 1,2 km' hatched extent between its leaders measures ~520 m along the channel (verbatim label preserved); (3) mid-river island at RII 225 m (E 314980..315145, N 5367265..5367410) has ticks only on the NW (river-right) arm and an unmarked narrower SE arm; a second small unhatched island sits around E 316015, N 5364200 between RI and RII; (4) no portages, cabins, or Class III-VI (red) rapids appear on Sheet 07; (5) a tiny stray black drafting mark appears off-river on a hillside at E 318440, N 5368110 (not a paddling feature); (6) the 60 km marker dot sits directly on the south tile boundary at E 316142, N 5361568.",
+    "s08: Sheet 08 (PDF page 11, EPSG:26920 / UTM Zone 20N). Original PDF is oriented south-up (river flows north-to-south from km 60 to below km 55), georeferenced north-up on the 4 tiles so map text appears inverted. Heavy black inter-sheet overlap bars across the river at N 5361488 (Sheet 07/08) and N 5355605 (Sheet 08/09) were ignored as non-features, as were the yellow sheet-number circle '8' at [314485, 5355498] and geographic North arrow at [318576, 5355525]. Extracted 14 rapids (9 EV, 4 RI, 2 RI-II — wait: 8 EV, 4 RI, 2 RI-II = 14 total; all single-tick point rapids except RI-II 55 m Rapide Noir at southern tile border N 5354586 whose V-leader is partially clipped and continues into Sheet 09), 2 km markers (60 km and 55 km), 1 camping aménagé (L'Arlequin), and 3 author-labeled off-river lakes east of the river (Lac à Huard, Lac Bouteille, Lac Banane). No red RIII+ rapids, no wilderness tent icons, no portages, no river access points, no alternate-arm rapids, and no route arrows appear on this sheet. A dashed forestry road in the SE corner stays >700 m east of the river with no access connection.",
+    "s09: Sheet 09 (EPSG:26920 / UTM Zone 20N) of Rivière Bonaventure (2021) runs generally NE-to-SW/W from upstream of km 50 (Rapide Noir / Les Trois Chenaux) through a hairpin bend at RI-II 50 M, past La Mésange, GC, Rivière Garin, and the 1ère Est bridge/access sector inside RI 1,8 KM, past km 45, and exits west past RI 315 m. All leader_pts_utm and hatch_pts_utm arrays are ordered upstream-to-downstream (note: at RI-II 50 M, the hairpin bend flows WNW-to-ESE so upstream is the western end). Two heavy black inter-sheet overlap bars are present and excluded as rapids/dams: upstream horizontal bar at N ~5354550 (E 315915..316420, crossing RII 130 m, Sheet 08/09 overlap) and downstream vertical bar at E ~310890 (N 5351850..5352475, between RI 250 m and RI 315 m, Sheet 09/10 overlap); all visible features inside both overlap zones are extracted for downstream deduplication. No portages, no route/current arrows, and no separate alternate-arm rapid ratings appear on this sheet (small mid-river island in RI 250 m is spanned by full-width hatch ticks; narrow gravel bars near Les Trois Chenaux have no separate annotations). Yellow sheet badge '9' (~[310515, 5354498]), SW cartographic North arrow, and off-river footer copyright text are omitted as non-paddling map chrome.",
+    "s10: Sheet 10 (PDF p. 13, EPSG:26920 / UTM 20N) of Rivière Bonaventure (Bernard Goutier 2021). Original map is oriented upstream-to-downstream (south-up), so labels appear inverted in north-up tiles. Large black N geographic North arrow at E 307500, N 5346000..5347000 and yellow sheet-number circle '10' at E 305545, N 5345572. Two heavy black inter-sheet overlap bars across the river were ignored as rapids/dams: vertical bar at E 309875, N 5351900..5352550 (Sheet 9/10 overlap, straddled by RI 80 m) and horizontal bar at N 5345880, E 309060..309675 (Sheet 10/11 overlap, between RI 75 m and EV). Note that the PDF text-layer hint 'EV RI-II 220 m' actually combines two distinct rapids: EV on the east bank at (309408, 5345635) and RI-II 220 m on the north (river-right) arm of Île de l’Épinette at (309011, 5345332)..(308871, 5345240). Multi-channel notes: EV at (309420, 5347525) is ticked on the west (river-right) island arm; RI-II 220 m is ticked on the north (river-right) arm of Île de l’Épinette; RI 50 m is on the main (east) channel parallel to a long west-side slough fed by Ruisseau McInnis. Verified zero red rapids (RIII+), portages, marked access points, bridges across the Bonaventure, or route arrows on this sheet. Purple dash-dot line running NW-SE is a base-topo administrative/canton/ZEC boundary, not a hydro line. Forestry road tracks appear west/north of the river without marked put-in/take-out icons. Clipped base-topo letters 'C'/'S' appear at far east margin (E 310860, N 5350250).",
+    "s11: Sheet 11 (PDF page 14, EPSG:26920 / UTM Zone 20N) of Rivière Bonaventure (Bernard Goutier, 2021). Original sheet is oriented upstream-to-downstream (south-up), rotated 180° to north-up in these tiles (hence map labels appear inverted). All coordinates calibrated directly against the printed 500 m UTM grid and margin ticks (~5–10 m accuracy) and visually verified via overlay. Two heavy black inter-sheet overlap bars cross the river at N ~5345120 (Sheet 10/11 boundary, E 308570..309175) and N ~5338932 (Sheet 11/12 boundary, E 311850..312385); both were ignored as features, while all visible paddling features in both overlap zones were extracted (including upstream EV, RI-II 220 m, and downstream RI 180 m, Suite de R1 km, Ruisseau Murphy, and L'Aigle). No red RIII–RVI rapids, portages, bridges, route arrows, or burned-in cabin silhouettes appear on Sheet 11. Four tiny blurred black squares on a clearing on river-right just SE of La Populaire (E 309575..309735, N 5340310..5340455) and along the magenta road in the SW are standard CanTopo base-map buildings rather than burned-in 'camp ou chalet' guide icons; faded grey '+' marks in the water are likewise base-map topo rock symbols. Yellow sheet number circle '11' sits at (308515, 5338610) and black geographic North arrow sits at (310500, 5338500). Off-river white-boxed toponyms (Montagne des Trois Frères, Lac à l'Original, Lac à Coté, Lac à Pied, Lac d'en Haut, Lac à Hector, Lac à Léonce Dugas, Lac à Titi) are base-map landscape labels. Note verbatim typo 'Suite de R1 km' (normalized grade='RI', length=1000 m) whose downstream leader clips the south edge of tile 4 at [312770, 5337913].",
+    "s12: Sheet 12 of riviere-bonaventure-bernard-goutier-2021 (PDF page 15, EPSG:26920 / UTM Zone 20N, 1:32,000, NAD83 22A03-A04). Original sheet is oriented South-up (map-right = river-right / West), so text labels appear inverted on North-up tiles. Yellow sheet badge '12' at (312508, 5331547); large cartographic North arrow at (314500, 5331500). Two heavy black inter-sheet overlap bars ignored as rapids/dams: upstream Sheet 11/12 overlap bar at N 5337855 (E 312595..313210) and downstream Sheet 12/13 overlap bar at N 5331792 (E 315710..316330). Single river channel throughout with no islands, alternate arms, portages, bridges, hydro crossings, or route arrows. 'RI 180 m' starts at/above the northern tile edge (N 5338938); 'RI 563 m' and 'RII 950 m (Rapide Duval)' share continuous cross-river hatch ticks split at the Rivière Duval confluence; 'Suite de R1 km' (printed typo for 'Suite de RI 1 km') and 'Suite de RI 1,4 km' have leader brackets without hatch ticks. Six small black squares near (312615, 5337830), (312655, 5337830), (316065, 5332085), (316492, 5331249), (316574, 5331157), and (316870, 5331032) are raster Toporama/CanVec base-map building footprints rather than burned-in guide cabin icons.",
+    "s13: Sheet 13 (PDF page 16, EPSG:26920 / UTM Zone 20N) covers the final ~13 km of Rivière Bonaventure from above Rapide du Malin down to Havre de Beaubassin / Baie-des-Chaleurs (0 km). The original map is oriented South-up (upstream-to-downstream), so map text is inverted on these North-up tiles. The heavy black inter-sheet overlap bar crossing the river at N ≈ 5330975 (E 316330..316950), between RI and Rapide du Malin, was ignored. Yellow sheet circle '13' is at (318447, 5324495) and geographic North arrow is near (319370, 5324500). No portages, no wild [1-5][A-E]/G[A-E] camp icons, no camp/chalet house icons, no Class III-VI rapids, and no route arrows appear on Sheet 13; all rapids/swifts lie upstream of km 10 and all braided/island arms downstream are unrated flatwater. At the southern tile edge (N = 5323839), Point de sortie's black dot is centered right inside the edge at (314716, 5323846), while the 0 km black dot is clipped by the bottom border with its top arc visible up to N ≈ 5323850 (reconstructed dot center at 314874, 5323824)."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Printed verbatim as 'EV–R1,15 km' (evident typographical contraction of 'EV–RI 1,15 km'). Continuous cross-river black hatch ticks (18 ticks) run from the outlet of Lac Bonaventure down to the inlet of Petit lac Bonaventure; the first two ticks extend ~110 m upstream of the upper leader tip.",
+      "center_utm": [
+        311056,
+        5408185
+      ],
+      "grade": "EV-RI",
+      "hatch_pts_utm": [
+        [
+          310825,
+          5408606
+        ],
+        [
+          310999,
+          5407713
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1150,
+      "leader_pts_utm": [
+        [
+          310854,
+          5408496
+        ],
+        [
+          311020,
+          5407715
+        ]
+      ],
+      "raw_label": "EV–R1,15 km",
+      "sheet": 1,
+      "anchor_utm": [
+        310912.0,
+        5408159.5
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Continuous cross-river black hatch ticks (9 ticks) downstream of Petit lac Bonaventure. The 125 km marker dot at [311303, 5406876] sits directly over the 9th (downstream-most) hatch tick; the lower leader tip terminates ~85 m further downstream at [311283, 5406771].",
+      "center_utm": [
+        311330,
+        5407052
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          311200,
+          5407233
+        ],
+        [
+          311322,
+          5406854
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 620,
+      "leader_pts_utm": [
+        [
+          311230,
+          5407254
+        ],
+        [
+          311283,
+          5406771
+        ]
+      ],
+      "raw_label": "RI 620 m",
+      "sheet": 1,
+      "anchor_utm": [
+        311261.0,
+        5407043.5
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Short 50 m RII drop marked by two diagonal cross-river black hatch ticks immediately upstream of RI 670 m.",
+      "center_utm": [
+        311561,
+        5406530
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          311555,
+          5406540
+        ],
+        [
+          311567,
+          5406519
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          311522,
+          5406529
+        ],
+        [
+          311532,
+          5406497
+        ]
+      ],
+      "raw_label": "RII 50 m",
+      "sheet": 1,
+      "anchor_utm": [
+        311561.0,
+        5406529.5
+      ],
+      "id": "R01-003"
+    },
+    {
+      "bank_notes": "Continuous cross-river black hatch ticks (16 ticks) immediately downstream of RII 50 m; a small tributary enters from river-left (NE) mid-rapid near N 5406288.",
+      "center_utm": [
+        311672,
+        5406120
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          311569,
+          5406476
+        ],
+        [
+          311761,
+          5405665
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 670,
+      "leader_pts_utm": [
+        [
+          311608,
+          5406478
+        ],
+        [
+          311811,
+          5405672
+        ]
+      ],
+      "raw_label": "RI 670 m",
+      "sheet": 1,
+      "anchor_utm": [
+        311665.0,
+        5406070.5
+      ],
+      "id": "R01-004"
+    },
+    {
+      "bank_notes": "Printed verbatim as 'Suite de Rl–EV 1,15 km' (lowercase 'l' for Roman numeral I). No cross-river hatch ticks drawn; intermittent rapid/swift sequence bracketed by two black leader lines from just below RI 670 m down to the RII drop.",
+      "center_utm": [
+        311765,
+        5405200
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1150,
+      "leader_pts_utm": [
+        [
+          311804,
+          5405634
+        ],
+        [
+          311661,
+          5404718
+        ]
+      ],
+      "raw_label": "Suite de Rl–EV 1,15 km",
+      "sheet": 1,
+      "anchor_utm": [
+        311732.5,
+        5405176.0
+      ],
+      "id": "R01-005"
+    },
+    {
+      "bank_notes": "Single NW-SE cross-river black hatch tick at the river bend immediately downstream of 'Suite de Rl–EV 1,15 km', with no labelled distance; ~360 m upstream of the heavy black Sheet 01/02 overlap bar.",
+      "center_utm": [
+        311620,
+        5404739
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          311620,
+          5404739
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          311661,
+          5404683
+        ]
+      ],
+      "raw_label": "RII",
+      "sheet": 1,
+      "anchor_utm": [
+        311620.0,
+        5404739.0
+      ],
+      "id": "R01-006"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-right (west) side without cross-channel hatch ticks; PDF text layer encodes 'Rl' with lowercase 'l' ('Suite de Rl-EV 1,2 km'). Upstream leader ends just beside the 120 km dot and downstream leader ends just upstream of RI 325 m (geometric river span ~2.6 km despite the printed '1,2 km' label).",
+      "center_utm": [
+        311400,
+        5401600
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1200,
+      "leader_pts_utm": [
+        [
+          311398,
+          5402718
+        ],
+        [
+          311800,
+          5400444
+        ]
+      ],
+      "raw_label": "Suite de RI-EV 1,2 km",
+      "sheet": 2,
+      "anchor_utm": [
+        311599.0,
+        5401581.0
+      ],
+      "id": "R02-007"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (east) side with 6 perpendicular black cross-river hatch ticks terminating right at the confluence with Ruisseau Minor (base topo 'Rivière Bonaventure Ouest').",
+      "center_utm": [
+        311946,
+        5400174
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          311937,
+          5400308
+        ],
+        [
+          311960,
+          5400033
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 325,
+      "leader_pts_utm": [
+        [
+          311969,
+          5400293
+        ],
+        [
+          311997,
+          5400059
+        ]
+      ],
+      "raw_label": "RI 325 m",
+      "sheet": 2,
+      "anchor_utm": [
+        311948.5,
+        5400170.5
+      ],
+      "id": "R02-008"
+    },
+    {
+      "bank_notes": "Single black leader on river-right (west) bank pointing directly to a distinct, slightly longer cross-river black hatch tick right at the upstream head of the RI-II 745 m hatched stretch.",
+      "center_utm": [
+        312149,
+        5399995
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          312149,
+          5399995
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          312115,
+          5399956
+        ]
+      ],
+      "raw_label": "RII",
+      "sheet": 2,
+      "anchor_utm": [
+        312149.0,
+        5399995.0
+      ],
+      "id": "R02-009"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (east) side with 12 regular perpendicular black cross-river hatch ticks along the curve (bounded immediately upstream by the longer RII tick at [312149, 5399995] and immediately downstream by the longer RII tick at [312191, 5399371]; GB / Mise à l’eau – Cime Aventure dot sits mid-rapid at [312227, 5399738]).",
+      "center_utm": [
+        312275,
+        5399710
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          312198,
+          5399958
+        ],
+        [
+          312217,
+          5399422
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 745,
+      "leader_pts_utm": [
+        [
+          312218,
+          5399996
+        ],
+        [
+          312257,
+          5399415
+        ]
+      ],
+      "raw_label": "RI-II 745 m",
+      "sheet": 2,
+      "anchor_utm": [
+        312207.5,
+        5399690.0
+      ],
+      "id": "R02-010"
+    },
+    {
+      "bank_notes": "Single horizontal black leader on river-left (east) bank pointing directly to a distinct, longer horizontal cross-river black hatch tick right at the downstream foot of the RI-II 745 m hatched stretch.",
+      "center_utm": [
+        312191,
+        5399371
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          312191,
+          5399371
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          312242,
+          5399365
+        ]
+      ],
+      "raw_label": "RII",
+      "sheet": 2,
+      "anchor_utm": [
+        312191.0,
+        5399371.0
+      ],
+      "id": "R02-011"
+    },
+    {
+      "bank_notes": "Mixed-color label ('RII-' and '50 m' in black, 'III' in red — reconnaissance recommended for Class III). Upstream leader and cross-river hatch tick are black; downstream leader and cross-river hatch tick are red (~47 m apart along river), ~220 m downstream of the 115 km marker.",
+      "center_utm": [
+        312465,
+        5399168
+      ],
+      "grade": "RII-III",
+      "hatch_pts_utm": [
+        [
+          312465,
+          5399191
+        ],
+        [
+          312464,
+          5399144
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          312500,
+          5399192
+        ],
+        [
+          312504,
+          5399145
+        ]
+      ],
+      "raw_label": "RII-III 50 m",
+      "sheet": 2,
+      "anchor_utm": [
+        312464.5,
+        5399167.5
+      ],
+      "id": "R02-012"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (east) side without cross-channel hatch ticks; PDF text layer encodes 'Rl-ll' with lowercase 'l' ('Suite de Rl-ll 2 km'). Crosses the Sheet 02/03 inter-sheet overlap bar (~N 5397515) and terminates ~140 m upstream of campsite GC.",
+      "center_utm": [
+        312925,
+        5398020
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 2000,
+      "leader_pts_utm": [
+        [
+          312583,
+          5398758
+        ],
+        [
+          313345,
+          5397335
+        ]
+      ],
+      "raw_label": "Suite de RI-II 2 km",
+      "sheet": 2,
+      "anchor_utm": [
+        312964.0,
+        5398046.5
+      ],
+      "id": "R02-013"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (east) side without cross-channel hatch ticks; verbatim map text prints Arabic digit '1' ('R1'). Downstream leader exits the southern tile boundary (N=5396408) at E≈313695 (~90 m east of the river channel at E≈313600), continuing slightly south into the Sheet 02/03 margin onto Sheet 03.",
+      "center_utm": [
+        313448,
+        5396860
+      ],
+      "grade": "EV-RI",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 500,
+      "leader_pts_utm": [
+        [
+          313380,
+          5397305
+        ],
+        [
+          313695,
+          5396408
+        ]
+      ],
+      "raw_label": "Suite de EV-R1 500 m",
+      "sheet": 2,
+      "anchor_utm": [
+        313537.5,
+        5396856.5
+      ],
+      "id": "R02-014"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (East bank); upper leader ends near top edge of Sheet 03 (rapid suite continues upstream onto Sheet 02, inside upper overlap zone). Lower leader points to river-left bank opposite upstream GC campsite (~E 313336, N 5397217). No cross-river hatch ticks drawn. PDF text layer encodes 'RI-II' as 'Rl-ll'.",
+      "center_utm": [
+        313212,
+        5397385
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 2000,
+      "leader_pts_utm": [
+        [
+          313417,
+          5397497
+        ],
+        [
+          313396,
+          5397217
+        ]
+      ],
+      "raw_label": "Suite de RI-II 2 km",
+      "sheet": 3,
+      "anchor_utm": [
+        313406.5,
+        5397357.0
+      ],
+      "id": "R03-015"
+    },
+    {
+      "bank_notes": "Black V-bracket leader on river-left (East bank); upper leader points to river-left bank just downstream of 'Suite de EV-R1 500 m' near a small East-bank tributary mouth; lower leader runs SSW to the bottom edge of Sheet 03 (near river at E 316005, N 5389611) as this 12.5 km rapid suite continues downstream past the Sheet 03/04 overlap bar (N ~5390440) onto Sheet 04+. No cross-river hatch ticks drawn. PDF text layer encodes 'RI-II' as 'Rl-ll'.",
+      "center_utm": [
+        314195,
+        5393355
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 12500,
+      "leader_pts_utm": [
+        [
+          313787,
+          5396265
+        ],
+        [
+          316101,
+          5389611
+        ]
+      ],
+      "raw_label": "Suite de RI-II 12,5 km",
+      "sheet": 3,
+      "anchor_utm": [
+        314944.0,
+        5392938.0
+      ],
+      "id": "R03-016"
+    },
+    {
+      "bank_notes": "Continues upstream off the northern edge of Sheet 04 onto Sheet 03 (open-ended upstream leader terminates at [315447, 5390405]); no cross-river hatch ticks drawn along this intermittent rapid series.",
+      "center_utm": [
+        316507,
+        5388820
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 12500,
+      "leader_pts_utm": [
+        [
+          315447,
+          5390405
+        ],
+        [
+          317340,
+          5387195
+        ]
+      ],
+      "raw_label": "Suite de RI-II 12,5 km",
+      "sheet": 4,
+      "anchor_utm": [
+        316393.5,
+        5388800.0
+      ],
+      "id": "R04-017"
+    },
+    {
+      "bank_notes": "Two black cross-river hatch ticks directly on channel.",
+      "center_utm": [
+        317360,
+        5387136
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          317360,
+          5387162
+        ],
+        [
+          317360,
+          5387110
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          317330,
+          5387158
+        ],
+        [
+          317325,
+          5387098
+        ]
+      ],
+      "raw_label": "RII 50 m",
+      "sheet": 4,
+      "anchor_utm": [
+        317360.0,
+        5387136.0
+      ],
+      "id": "R04-018"
+    },
+    {
+      "bank_notes": "No cross-river hatch ticks drawn along this intermittent rapid series between RII 50 m and RI-II 1,4 km.",
+      "center_utm": [
+        317600,
+        5386640
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1200,
+      "leader_pts_utm": [
+        [
+          317342,
+          5387078
+        ],
+        [
+          317230,
+          5386240
+        ]
+      ],
+      "raw_label": "Suite de RI-II 1,2 km",
+      "sheet": 4,
+      "anchor_utm": [
+        317286.0,
+        5386659.0
+      ],
+      "id": "R04-019"
+    },
+    {
+      "bank_notes": "Continuous black cross-river hatch ticks along S-bend; immediately followed by SII ledge at downstream end.",
+      "center_utm": [
+        317040,
+        5385715
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          317252,
+          5386212
+        ],
+        [
+          316850,
+          5385280
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1400,
+      "leader_pts_utm": [
+        [
+          317205,
+          5386228
+        ],
+        [
+          316835,
+          5385250
+        ]
+      ],
+      "raw_label": "RI-II 1,4 km",
+      "sheet": 4,
+      "anchor_utm": [
+        317051.0,
+        5385746.0
+      ],
+      "id": "R04-020"
+    },
+    {
+      "bank_notes": "Single black cross-river hatch tick directly at the foot of RI-II 1,4 km.",
+      "center_utm": [
+        316888,
+        5385263
+      ],
+      "grade": "SII",
+      "hatch_pts_utm": [
+        [
+          316888,
+          5385263
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316915,
+          5385293
+        ]
+      ],
+      "raw_label": "SII",
+      "sheet": 4,
+      "anchor_utm": [
+        316888.0,
+        5385263.0
+      ],
+      "id": "R04-021"
+    },
+    {
+      "bank_notes": "cordelle à gauche (red text in white bordered box on east/river-left bank; single red cross-river hatch tick and red leader).",
+      "center_utm": [
+        316972,
+        5385175
+      ],
+      "grade": "SIII",
+      "hatch_pts_utm": [
+        [
+          316972,
+          5385175
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          317025,
+          5385190
+        ]
+      ],
+      "raw_label": "SIII cordelle à gauche",
+      "sheet": 4,
+      "anchor_utm": [
+        316972.0,
+        5385175.0
+      ],
+      "id": "R04-022"
+    },
+    {
+      "bank_notes": "Single red cross-river hatch tick and red leader on east/river-left side, immediately upstream of campsite GB [316972, 5384914].",
+      "center_utm": [
+        316967,
+        5385000
+      ],
+      "grade": "SIII",
+      "hatch_pts_utm": [
+        [
+          316967,
+          5385000
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          317002,
+          5384983
+        ]
+      ],
+      "raw_label": "SIII",
+      "sheet": 4,
+      "anchor_utm": [
+        316967.0,
+        5385000.0
+      ],
+      "id": "R04-023"
+    },
+    {
+      "bank_notes": "3 cross-river hatch ticks (red-black-red, middle black tick at [316797, 5384915]); red upstream leader and black downstream leader.",
+      "center_utm": [
+        316797,
+        5384915
+      ],
+      "grade": "RII-III",
+      "hatch_pts_utm": [
+        [
+          316832,
+          5384920
+        ],
+        [
+          316763,
+          5384905
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316833,
+          5384960
+        ],
+        [
+          316742,
+          5384942
+        ]
+      ],
+      "raw_label": "RII-III",
+      "sheet": 4,
+      "anchor_utm": [
+        316797.5,
+        5384912.5
+      ],
+      "id": "R04-024"
+    },
+    {
+      "bank_notes": "Cordelle à droite (red text in white bordered box on west/river-right bank; two adjacent red cross-river hatch ticks with double red leader).",
+      "center_utm": [
+        316612,
+        5384812
+      ],
+      "grade": "SIII",
+      "hatch_pts_utm": [
+        [
+          316615,
+          5384828
+        ],
+        [
+          316608,
+          5384795
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316582,
+          5384846
+        ],
+        [
+          316575,
+          5384805
+        ]
+      ],
+      "raw_label": "SIII Cordelle à droite",
+      "sheet": 4,
+      "anchor_utm": [
+        316611.5,
+        5384811.5
+      ],
+      "id": "R04-025"
+    },
+    {
+      "bank_notes": "Single black cross-river hatch tick on bend downstream of RII 25 m.",
+      "center_utm": [
+        316202,
+        5384605
+      ],
+      "grade": "SII",
+      "hatch_pts_utm": [
+        [
+          316202,
+          5384605
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316210,
+          5384560
+        ]
+      ],
+      "raw_label": "SII",
+      "sheet": 4,
+      "anchor_utm": [
+        316202.0,
+        5384605.0
+      ],
+      "id": "R04-026"
+    },
+    {
+      "bank_notes": "4 alternating cross-river hatch ticks (black-red-black-red); black upstream leader and red downstream leader.",
+      "center_utm": [
+        316099,
+        5384326
+      ],
+      "grade": "RII-III",
+      "hatch_pts_utm": [
+        [
+          316095,
+          5384402
+        ],
+        [
+          316095,
+          5384255
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 100,
+      "leader_pts_utm": [
+        [
+          316053,
+          5384402
+        ],
+        [
+          316062,
+          5384270
+        ]
+      ],
+      "raw_label": "RII-III 100m",
+      "sheet": 4,
+      "anchor_utm": [
+        316095.0,
+        5384328.5
+      ],
+      "id": "R04-027"
+    },
+    {
+      "bank_notes": "Continuous black cross-river hatch ticks immediately downstream of RII-III 100m; ends at SII ledge [315982, 5384008].",
+      "center_utm": [
+        316042,
+        5384135
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316092,
+          5384218
+        ],
+        [
+          315982,
+          5384008
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 450,
+      "leader_pts_utm": [
+        [
+          316052,
+          5384225
+        ],
+        [
+          315935,
+          5383992
+        ]
+      ],
+      "raw_label": "RI-II 450 m",
+      "sheet": 4,
+      "anchor_utm": [
+        316037.0,
+        5384113.0
+      ],
+      "id": "R04-028"
+    },
+    {
+      "bank_notes": "Continuous black cross-river hatch ticks beginning immediately downstream of SII [315982, 5384008], crossing the southern Sheet 4/5 overlap bar (N ~5383625), and continuing off the southern edge of Sheet 04 onto Sheet 05 (last visible hatch tick at [314878, 5382495], southern leader clips bottom tile border at [314774, 5382483]).",
+      "center_utm": [
+        316100,
+        5383200
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316000,
+          5383965
+        ],
+        [
+          314878,
+          5382495
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 5300,
+      "leader_pts_utm": [
+        [
+          316045,
+          5383918
+        ],
+        [
+          314774,
+          5382483
+        ]
+      ],
+      "raw_label": "RI-II 5,3 km",
+      "sheet": 4,
+      "anchor_utm": [
+        315439.0,
+        5383230.0
+      ],
+      "id": "R04-029"
+    },
+    {
+      "bank_notes": "Continuous black cross-river hatch ticks from top map neatline [316260, 5383590] (in Sheet 04/05 overlap zone above heavy black overlap bar at N~5382450) down to [315296, 5380070].",
+      "center_utm": [
+        314655,
+        5382070
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316260,
+          5383590
+        ],
+        [
+          315296,
+          5380070
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 5300,
+      "leader_pts_utm": [
+        [
+          316301,
+          5383583
+        ],
+        [
+          315373,
+          5380090
+        ]
+      ],
+      "raw_label": "RI-II 5,3 km",
+      "sheet": 5,
+      "anchor_utm": [
+        315778.0,
+        5381830.0
+      ],
+      "id": "R05-030"
+    },
+    {
+      "bank_notes": "Series of RI and EV bracketed by two-pronged black leader lines on river-left (east) bank from just below RI-II 5,3 km down into Sheet 05/06 overlap zone past heavy black overlap bar (N~5376450). No cross-river hatch ticks drawn.",
+      "center_utm": [
+        317300,
+        5377960
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 6200,
+      "leader_pts_utm": [
+        [
+          315436,
+          5380050
+        ],
+        [
+          317984,
+          5376122
+        ]
+      ],
+      "raw_label": "Suite de RI-EV 6,2 km",
+      "sheet": 5,
+      "anchor_utm": [
+        316710.0,
+        5378086.0
+      ],
+      "id": "R05-031"
+    },
+    {
+      "bank_notes": "Begins on river-left (east) bank just downstream of the horseshoe bend at [318235, 5375995] (in Sheet 05/06 overlap zone). Downstream leader exits the southern edge of Sheet 05 at [318421, 5375652] (river exits at [318215, 5375648]) and continues onto Sheet 06. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        318205,
+        5375830
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 2100,
+      "leader_pts_utm": [
+        [
+          318235,
+          5375995
+        ]
+      ],
+      "raw_label": "Suite de RI-EV 2,1 km",
+      "sheet": 5,
+      "anchor_utm": [
+        318235.0,
+        5375995.0
+      ],
+      "id": "R05-032"
+    },
+    {
+      "bank_notes": "Continuous/intermittent sequence of RI and EV spanning 2.1 km; bracketed by two leader lines without cross-river hatch ticks. Spans across the Sheet 05/06 overlap bar (~N 5375605), km 80 dot, and Ruisseau Cotton confluence.",
+      "center_utm": [
+        318229,
+        5374903
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 2100,
+      "leader_pts_utm": [
+        [
+          318265,
+          5376014
+        ],
+        [
+          318036,
+          5373831
+        ]
+      ],
+      "raw_label": "Suite de RI-EV 2,1 km",
+      "sheet": 6,
+      "anchor_utm": [
+        318150.5,
+        5374922.5
+      ],
+      "id": "R06-033"
+    },
+    {
+      "bank_notes": "Single cross-river black tick just upstream of a small river-left tributary confluence.",
+      "center_utm": [
+        318128,
+        5373154
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318128,
+          5373154
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318152,
+          5373174
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 6,
+      "anchor_utm": [
+        318128.0,
+        5373154.0
+      ],
+      "id": "R06-034"
+    },
+    {
+      "bank_notes": "Single cross-river black tick immediately downstream of a tiny unannotated island/slough split (~N 5372880-5373020).",
+      "center_utm": [
+        318338,
+        5372824
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318338,
+          5372824
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318395,
+          5372837
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 6,
+      "anchor_utm": [
+        318338.0,
+        5372824.0
+      ],
+      "id": "R06-035"
+    },
+    {
+      "bank_notes": "Single cross-river black tick.",
+      "center_utm": [
+        318366,
+        5372624
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          318366,
+          5372624
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318401,
+          5372634
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 6,
+      "anchor_utm": [
+        318366.0,
+        5372624.0
+      ],
+      "id": "R06-036"
+    },
+    {
+      "bank_notes": "Single cross-river black tick.",
+      "center_utm": [
+        318534,
+        5371754
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          318534,
+          5371754
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318567,
+          5371753
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 6,
+      "anchor_utm": [
+        318534.0,
+        5371754.0
+      ],
+      "id": "R06-037"
+    },
+    {
+      "bank_notes": "Single cross-river black tick immediately upstream of camp GC dot (river-right, west bank) and km 75 dot (river-left, east bank).",
+      "center_utm": [
+        318105,
+        5370794
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318105,
+          5370794
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318142,
+          5370812
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 6,
+      "anchor_utm": [
+        318105.0,
+        5370794.0
+      ],
+      "id": "R06-038"
+    },
+    {
+      "bank_notes": "Single cross-river black tick.",
+      "center_utm": [
+        318220,
+        5370499
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318220,
+          5370499
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318262,
+          5370515
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 6,
+      "anchor_utm": [
+        318220.0,
+        5370499.0
+      ],
+      "id": "R06-039"
+    },
+    {
+      "bank_notes": "Single cross-river black tick immediately upstream of RI 600 m.",
+      "center_utm": [
+        318188,
+        5370099
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          318188,
+          5370099
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318232,
+          5370120
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 6,
+      "anchor_utm": [
+        318188.0,
+        5370099.0
+      ],
+      "id": "R06-040"
+    },
+    {
+      "bank_notes": "Extended hatched rapid (12 cross-river ticks) curving SE then S; crosses the heavy black Sheet 06/07 inter-sheet overlap bar (~N 5369485), with two hatch ticks continuing south of the bar.",
+      "center_utm": [
+        318523,
+        5369730
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318325,
+          5369975
+        ],
+        [
+          318607,
+          5369394
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 600,
+      "leader_pts_utm": [
+        [
+          318351,
+          5370010
+        ],
+        [
+          318663,
+          5369388
+        ]
+      ],
+      "raw_label": "RI 600 m",
+      "sheet": 6,
+      "anchor_utm": [
+        318466.0,
+        5369684.5
+      ],
+      "id": "R06-041"
+    },
+    {
+      "bank_notes": "Single cross-river black tick.",
+      "center_utm": [
+        318465,
+        5369098
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          318465,
+          5369098
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          318521,
+          5369086
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 6,
+      "anchor_utm": [
+        318465.0,
+        5369098.0
+      ],
+      "id": "R06-042"
+    },
+    {
+      "bank_notes": "Extended hatched rapid (8 cross-river ticks) curving SW then W around river bend; downstream end sits just east of the E 318000 grid line.",
+      "center_utm": [
+        318258,
+        5368646
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          318375,
+          5368800
+        ],
+        [
+          318011,
+          5368613
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 430,
+      "leader_pts_utm": [
+        [
+          318411,
+          5368788
+        ],
+        [
+          318023,
+          5368574
+        ]
+      ],
+      "raw_label": "RI-II 430 m",
+      "sheet": 6,
+      "anchor_utm": [
+        318193.0,
+        5368706.5
+      ],
+      "id": "R06-043"
+    },
+    {
+      "bank_notes": "Extended hatched rapid (6 cross-river ticks) heading WNW up to the apex of the meander bend; separate feature from adjacent downstream RII 195 m (merged in PDF text hint).",
+      "center_utm": [
+        317740,
+        5368693
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          317891,
+          5368637
+        ],
+        [
+          317578,
+          5368771
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 235,
+      "leader_pts_utm": [
+        [
+          317897,
+          5368674
+        ],
+        [
+          317591,
+          5368800
+        ]
+      ],
+      "raw_label": "RI 235 m",
+      "sheet": 6,
+      "anchor_utm": [
+        317734.5,
+        5368704.0
+      ],
+      "id": "R06-044"
+    },
+    {
+      "bank_notes": "Extended hatched rapid (3 cross-river ticks) curving SW down the west side of the meander bend near the south edge of Sheet 06; separate feature immediately downstream of RI 235 m.",
+      "center_utm": [
+        317487,
+        5368712
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          317522,
+          5368744
+        ],
+        [
+          317454,
+          5368671
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 195,
+      "leader_pts_utm": [
+        [
+          317501,
+          5368774
+        ],
+        [
+          317420,
+          5368674
+        ]
+      ],
+      "raw_label": "RII 195 m",
+      "sheet": 6,
+      "anchor_utm": [
+        317488.0,
+        5368707.5
+      ],
+      "id": "R06-045"
+    },
+    {
+      "bank_notes": "Two unlabelled cross-river hatch ticks at the upstream north edge of Sheet 07 (north of the Sheet 06/07 overlap bar at N 5368516); rapid label clipped off north edge onto Sheet 06.",
+      "center_utm": [
+        318616,
+        5369412
+      ],
+      "grade": "unknown",
+      "hatch_pts_utm": [
+        [
+          318620,
+          5369445
+        ],
+        [
+          318612,
+          5369380
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [],
+      "raw_label": "unlabelled (clipped at upstream edge)",
+      "sheet": 7,
+      "anchor_utm": [
+        318616.0,
+        5369412.5
+      ],
+      "id": "R07-046"
+    },
+    {
+      "bank_notes": "Long continuous Class I rapid (~2 km) running from downstream end of RII 195 m across the Sheet 06/07 overlap bar (N 5368516) and past the 70 km marker to the sharp bend at E 316100.",
+      "center_utm": [
+        316870,
+        5367710
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          317465,
+          5368615
+        ],
+        [
+          316100,
+          5367952
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 2000,
+      "leader_pts_utm": [
+        [
+          317542,
+          5368635
+        ],
+        [
+          316110,
+          5367896
+        ]
+      ],
+      "raw_label": "RI 2 km",
+      "sheet": 7,
+      "anchor_utm": [
+        316782.5,
+        5368283.5
+      ],
+      "id": "R07-047"
+    },
+    {
+      "bank_notes": "Extended rapid curving SW-S-SE immediately downstream of RI 2 km; leaders from river-right (west) bank.",
+      "center_utm": [
+        315918,
+        5367680
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316035,
+          5367930
+        ],
+        [
+          316022,
+          5367472
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 480,
+      "leader_pts_utm": [
+        [
+          315985,
+          5367960
+        ],
+        [
+          315980,
+          5367432
+        ]
+      ],
+      "raw_label": "RI-II 480 m",
+      "sheet": 7,
+      "anchor_utm": [
+        316028.5,
+        5367701.0
+      ],
+      "id": "R07-048"
+    },
+    {
+      "bank_notes": "Labelled 'RI 1,2 km' on map; hatched arc between its two leaders (9 ticks curving around bend) measures ~520 m along the river and terminates immediately upstream of SII.",
+      "center_utm": [
+        316228,
+        5367212
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316218,
+          5367390
+        ],
+        [
+          316003,
+          5367078
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1200,
+      "leader_pts_utm": [
+        [
+          316278,
+          5367428
+        ],
+        [
+          316010,
+          5367048
+        ]
+      ],
+      "raw_label": "RI 1,2 km",
+      "sheet": 7,
+      "anchor_utm": [
+        316110.5,
+        5367234.0
+      ],
+      "id": "R07-049"
+    },
+    {
+      "bank_notes": "Single-tick Class II ledge (seuil, black) immediately downstream of RI 1,2 km; leader from river-left (south) bank.",
+      "center_utm": [
+        315954,
+        5367078
+      ],
+      "grade": "SII",
+      "hatch_pts_utm": [
+        [
+          315954,
+          5367078
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          315954,
+          5367035
+        ]
+      ],
+      "raw_label": "SII",
+      "sheet": 7,
+      "anchor_utm": [
+        315954.0,
+        5367078.0
+      ],
+      "id": "R07-050"
+    },
+    {
+      "bank_notes": "Extended rapid with 12 cross-river hatch ticks flowing W then NW; leaders from river-left (SW) bank.",
+      "center_utm": [
+        315442,
+        5367242
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315742,
+          5367128
+        ],
+        [
+          315198,
+          5367432
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 685,
+      "leader_pts_utm": [
+        [
+          315738,
+          5367078
+        ],
+        [
+          315192,
+          5367392
+        ]
+      ],
+      "raw_label": "RI-II 685 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315470.0,
+        5367280.0
+      ],
+      "id": "R07-051"
+    },
+    {
+      "bank_notes": "Extended rapid with 4 cross-river hatch ticks drawn along the NW (river-right) channel around a ~210 m mid-river island; unmarked narrower SE (river-left) side channel bypasses the island.",
+      "center_utm": [
+        315025,
+        5367350
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          315095,
+          5367402
+        ],
+        [
+          314980,
+          5367284
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 225,
+      "leader_pts_utm": [
+        [
+          315075,
+          5367430
+        ],
+        [
+          314950,
+          5367325
+        ]
+      ],
+      "raw_label": "RII 225 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315037.5,
+        5367343.0
+      ],
+      "id": "R07-052"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick with leader from river-right (west) bank.",
+      "center_utm": [
+        314750,
+        5366968
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          314750,
+          5366968
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          314692,
+          5366970
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 7,
+      "anchor_utm": [
+        314750.0,
+        5366968.0
+      ],
+      "id": "R07-053"
+    },
+    {
+      "bank_notes": "Extended rapid starting immediately downstream of Rivière Bonaventure Ouest confluence; hatch ticks continue directly into RI 950 m near N 5365995.",
+      "center_utm": [
+        314895,
+        5366040
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          314836,
+          5366085
+        ],
+        [
+          314940,
+          5365995
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 125,
+      "leader_pts_utm": [
+        [
+          314875,
+          5366120
+        ],
+        [
+          314975,
+          5366022
+        ]
+      ],
+      "raw_label": "RII 125 m",
+      "sheet": 7,
+      "anchor_utm": [
+        314888.0,
+        5366040.0
+      ],
+      "id": "R07-054"
+    },
+    {
+      "bank_notes": "Long straight N-to-S Class I rapid contiguous with downstream end of RII 125 m; passes 65 km marker.",
+      "center_utm": [
+        315015,
+        5365490
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          314955,
+          5365950
+        ],
+        [
+          315035,
+          5365018
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 950,
+      "leader_pts_utm": [
+        [
+          315035,
+          5365985
+        ],
+        [
+          315100,
+          5365025
+        ]
+      ],
+      "raw_label": "RI 950 m",
+      "sheet": 7,
+      "anchor_utm": [
+        314995.0,
+        5365484.0
+      ],
+      "id": "R07-055"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick (Eau-vive) with leader from river-left (north) bank.",
+      "center_utm": [
+        315560,
+        5364762
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          315560,
+          5364762
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          315552,
+          5364815
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 7,
+      "anchor_utm": [
+        315560.0,
+        5364762.0
+      ],
+      "id": "R07-056"
+    },
+    {
+      "bank_notes": "Extended rapid with 3 cross-river hatch ticks; leaders from river-left (NE) bank.",
+      "center_utm": [
+        315788,
+        5364760
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315730,
+          5364775
+        ],
+        [
+          315845,
+          5364724
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 130,
+      "leader_pts_utm": [
+        [
+          315738,
+          5364816
+        ],
+        [
+          315868,
+          5364752
+        ]
+      ],
+      "raw_label": "RI-II 130 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315787.5,
+        5364749.5
+      ],
+      "id": "R07-057"
+    },
+    {
+      "bank_notes": "Short extended rapid with 2 cross-river hatch ticks; leaders from river-left (east) bank.",
+      "center_utm": [
+        315952,
+        5364584
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315942,
+          5364608
+        ],
+        [
+          315967,
+          5364560
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 80,
+      "leader_pts_utm": [
+        [
+          315965,
+          5364625
+        ],
+        [
+          316012,
+          5364572
+        ]
+      ],
+      "raw_label": "RI-II 80 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315954.5,
+        5364584.0
+      ],
+      "id": "R07-058"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick with horizontal leader from river-left (east) bank.",
+      "center_utm": [
+        315985,
+        5364388
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          315985,
+          5364388
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316045,
+          5364388
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 7,
+      "anchor_utm": [
+        315985.0,
+        5364388.0
+      ],
+      "id": "R07-059"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick just downstream of a small unhatched mid-channel island (around E 316015, N 5364200); horizontal leader from river-left (east) bank.",
+      "center_utm": [
+        316025,
+        5364072
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          316025,
+          5364072
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316085,
+          5364072
+        ]
+      ],
+      "raw_label": "RII",
+      "sheet": 7,
+      "anchor_utm": [
+        316025.0,
+        5364072.0
+      ],
+      "id": "R07-060"
+    },
+    {
+      "bank_notes": "Extended rapid with 5 cross-river hatch ticks curving SW then S; leaders from river-right (west) bank.",
+      "center_utm": [
+        315548,
+        5363552
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          315632,
+          5363648
+        ],
+        [
+          315542,
+          5363418
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 145,
+      "leader_pts_utm": [
+        [
+          315602,
+          5363682
+        ],
+        [
+          315500,
+          5363408
+        ]
+      ],
+      "raw_label": "RI 145 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315587.0,
+        5363533.0
+      ],
+      "id": "R07-061"
+    },
+    {
+      "bank_notes": "Extended rapid with 3 cross-river hatch ticks flowing SE immediately into Rivière Reboul confluence; leaders from river-right (west) bank.",
+      "center_utm": [
+        315615,
+        5363315
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315584,
+          5363350
+        ],
+        [
+          315650,
+          5363274
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 105,
+      "leader_pts_utm": [
+        [
+          315528,
+          5363335
+        ],
+        [
+          315592,
+          5363235
+        ]
+      ],
+      "raw_label": "RI-II 105 m",
+      "sheet": 7,
+      "anchor_utm": [
+        315617.0,
+        5363312.0
+      ],
+      "id": "R07-062"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick downstream of Rivière Reboul confluence and camp GA; leader from river-left (NE) bank.",
+      "center_utm": [
+        316038,
+        5362886
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316038,
+          5362886
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316100,
+          5362912
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 7,
+      "anchor_utm": [
+        316038.0,
+        5362886.0
+      ],
+      "id": "R07-063"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick near south edge of Sheet 07, ~60 m upstream of the 60 km marker; leader from river-right (west) bank.",
+      "center_utm": [
+        316142,
+        5361626
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316142,
+          5361626
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316072,
+          5361635
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 7,
+      "anchor_utm": [
+        316142.0,
+        5361626.0
+      ],
+      "id": "R07-064"
+    },
+    {
+      "bank_notes": "Label on east bank (river-left); single black cross-river tick.",
+      "center_utm": [
+        316200,
+        5361117
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316200,
+          5361117
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316255,
+          5361123
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 8,
+      "anchor_utm": [
+        316200.0,
+        5361117.0
+      ],
+      "id": "R08-065"
+    },
+    {
+      "bank_notes": "Label on east/southeast bank (river-left); single black cross-river tick immediately downstream of western tributary confluence.",
+      "center_utm": [
+        316040,
+        5360900
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316040,
+          5360900
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316082,
+          5360884
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 8,
+      "anchor_utm": [
+        316040.0,
+        5360900.0
+      ],
+      "id": "R08-066"
+    },
+    {
+      "bank_notes": "Label on west/northwest bank (river-right); single black cross-river tick.",
+      "center_utm": [
+        315897,
+        5360754
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          315897,
+          5360754
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          315863,
+          5360761
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 8,
+      "anchor_utm": [
+        315897.0,
+        5360754.0
+      ],
+      "id": "R08-067"
+    },
+    {
+      "bank_notes": "Label on west bank (river-right); single black cross-river tick.",
+      "center_utm": [
+        315810,
+        5360651
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          315810,
+          5360651
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          315744,
+          5360655
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        315810.0,
+        5360651.0
+      ],
+      "id": "R08-068"
+    },
+    {
+      "bank_notes": "Label on west/southwest bank (river-right) at bend turning southeast; single black cross-river tick.",
+      "center_utm": [
+        315842,
+        5360533
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          315842,
+          5360533
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          315787,
+          5360516
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        315842.0,
+        5360533.0
+      ],
+      "id": "R08-069"
+    },
+    {
+      "bank_notes": "Label on north/northeast bank (river-left); single black cross-river tick immediately downstream of left-bank gravel bar.",
+      "center_utm": [
+        316656,
+        5360234
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316656,
+          5360234
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316670,
+          5360273
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 8,
+      "anchor_utm": [
+        316656.0,
+        5360234.0
+      ],
+      "id": "R08-070"
+    },
+    {
+      "bank_notes": "Label on southwest bank (river-right); single black cross-river tick just upstream of eastern tributary confluence.",
+      "center_utm": [
+        316894,
+        5359962
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          316894,
+          5359962
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316853,
+          5359938
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        316894.0,
+        5359962.0
+      ],
+      "id": "R08-071"
+    },
+    {
+      "bank_notes": "Label on west bank (river-right); single black cross-river tick.",
+      "center_utm": [
+        317285,
+        5359562
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          317285,
+          5359562
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          317251,
+          5359549
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        317285.0,
+        5359562.0
+      ],
+      "id": "R08-072"
+    },
+    {
+      "bank_notes": "Label on northwest bank (river-right); single black cross-river tick.",
+      "center_utm": [
+        317009,
+        5358844
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          317009,
+          5358844
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316989,
+          5358872
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        317009.0,
+        5358844.0
+      ],
+      "id": "R08-073"
+    },
+    {
+      "bank_notes": "Label on north/northwest bank (river-right); single black cross-river tick just upstream of L'Arlequin hairpin bend.",
+      "center_utm": [
+        316559,
+        5358702
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          316559,
+          5358702
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316541,
+          5358753
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        316559.0,
+        5358702.0
+      ],
+      "id": "R08-074"
+    },
+    {
+      "bank_notes": "Label on west bank (river-right); single black cross-river tick ~500 m downstream of 55 km marker.",
+      "center_utm": [
+        316696,
+        5357766
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316696,
+          5357766
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316650,
+          5357760
+        ]
+      ],
+      "raw_label": "RI-II",
+      "sheet": 8,
+      "anchor_utm": [
+        316696.0,
+        5357766.0
+      ],
+      "id": "R08-075"
+    },
+    {
+      "bank_notes": "Label on west bank (river-right); single black cross-river tick.",
+      "center_utm": [
+        316634,
+        5357024
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          316634,
+          5357024
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316597,
+          5357030
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 8,
+      "anchor_utm": [
+        316634.0,
+        5357024.0
+      ],
+      "id": "R08-076"
+    },
+    {
+      "bank_notes": "Immediately downstream of the sharp bend at Rapide Noir (base-map blue rapid bar at [316773, 5354637]); 2 black cross-river hatch ticks; in Sheet 08/09 upstream overlap zone.",
+      "center_utm": [
+        316698,
+        5354559
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316717,
+          5354560
+        ],
+        [
+          316680,
+          5354557
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 55,
+      "leader_pts_utm": [
+        [
+          316727,
+          5354520
+        ],
+        [
+          316680,
+          5354518
+        ]
+      ],
+      "raw_label": "RI-II 55 m",
+      "sheet": 9,
+      "anchor_utm": [
+        316698.5,
+        5354558.5
+      ],
+      "id": "R09-077"
+    },
+    {
+      "bank_notes": "2 black cross-river hatch ticks along westbound reach downstream of RI-II 55 m; leaders point from north (river-right); in Sheet 08/09 upstream overlap zone.",
+      "center_utm": [
+        316480,
+        5354605
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316512,
+          5354600
+        ],
+        [
+          316447,
+          5354607
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 80,
+      "leader_pts_utm": [
+        [
+          316518,
+          5354638
+        ],
+        [
+          316444,
+          5354642
+        ]
+      ],
+      "raw_label": "RI-II 80 m",
+      "sheet": 9,
+      "anchor_utm": [
+        316479.5,
+        5354603.5
+      ],
+      "id": "R09-078"
+    },
+    {
+      "bank_notes": "3 black cross-river hatch ticks curving SW toward Les Trois Chenaux; partially crossed by the heavy horizontal black Sheet 08/09 overlap bar at N ~5354550 (bar is not a rapid/dam).",
+      "center_utm": [
+        316142,
+        5354518
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          316180,
+          5354544
+        ],
+        [
+          316105,
+          5354490
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 130,
+      "leader_pts_utm": [
+        [
+          316190,
+          5354490
+        ],
+        [
+          316127,
+          5354460
+        ]
+      ],
+      "raw_label": "RII 130 m",
+      "sheet": 9,
+      "anchor_utm": [
+        316142.5,
+        5354517.0
+      ],
+      "id": "R09-079"
+    },
+    {
+      "bank_notes": "2 black cross-river hatch ticks just exiting the sharp hairpin bend; river flows WNW-to-ESE (left-to-right) here, so upstream end is the western tick.",
+      "center_utm": [
+        315308,
+        5353274
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315290,
+          5353280
+        ],
+        [
+          315325,
+          5353267
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          315283,
+          5353240
+        ],
+        [
+          315320,
+          5353230
+        ]
+      ],
+      "raw_label": "RI-II 50 M",
+      "sheet": 9,
+      "anchor_utm": [
+        315307.5,
+        5353273.5
+      ],
+      "id": "R09-080"
+    },
+    {
+      "bank_notes": "Long continuous RI (~24 black cross-river hatch ticks) spanning past GC campsite (river-right), Rivière Garin confluence (river-left), 1ère Est bridge, Mise à l'eau (1 ère Est, river-right), and Point de sortie / ambulance #11 (river-left). center_utm is placed on the river centerline midpoint.",
+      "center_utm": [
+        315050,
+        5352130
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          315650,
+          5352556
+        ],
+        [
+          314340,
+          5351868
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1800,
+      "leader_pts_utm": [
+        [
+          315685,
+          5352530
+        ],
+        [
+          314343,
+          5351817
+        ]
+      ],
+      "raw_label": "RI 1,8 KM",
+      "sheet": 9,
+      "anchor_utm": [
+        314995.0,
+        5352212.0
+      ],
+      "id": "R09-081"
+    },
+    {
+      "bank_notes": "4 black cross-river hatch ticks just upstream of km 45; PDF text layer spells 'RI-ll 155 M' with lowercase L's, visually rendered as Roman numeral 'RI-II 155 M'.",
+      "center_utm": [
+        313467,
+        5352252
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          313560,
+          5352230
+        ],
+        [
+          313378,
+          5352258
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 155,
+      "leader_pts_utm": [
+        [
+          313568,
+          5352278
+        ],
+        [
+          313378,
+          5352307
+        ]
+      ],
+      "raw_label": "RI-II 155 M",
+      "sheet": 9,
+      "anchor_utm": [
+        313469.0,
+        5352244.0
+      ],
+      "id": "R09-082"
+    },
+    {
+      "bank_notes": "5 black cross-river hatch ticks along straight westbound reach downstream of km 45.",
+      "center_utm": [
+        312443,
+        5352353
+      ],
+      "grade": "RI-EV",
+      "hatch_pts_utm": [
+        [
+          312597,
+          5352340
+        ],
+        [
+          312292,
+          5352353
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 300,
+      "leader_pts_utm": [
+        [
+          312598,
+          5352393
+        ],
+        [
+          312300,
+          5352410
+        ]
+      ],
+      "raw_label": "RI-EV 300m",
+      "sheet": 9,
+      "anchor_utm": [
+        312444.5,
+        5352346.5
+      ],
+      "id": "R09-083"
+    },
+    {
+      "bank_notes": "4 black cross-river hatch ticks spanning full river width across a small mid-channel island (~100 m long); no separate alternate-arm rating.",
+      "center_utm": [
+        311622,
+        5352207
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          311704,
+          5352235
+        ],
+        [
+          311548,
+          5352182
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 250,
+      "leader_pts_utm": [
+        [
+          311682,
+          5352285
+        ],
+        [
+          311530,
+          5352248
+        ]
+      ],
+      "raw_label": "RI 250 m",
+      "sheet": 9,
+      "anchor_utm": [
+        311626.0,
+        5352208.5
+      ],
+      "id": "R09-084"
+    },
+    {
+      "bank_notes": "6 cross-river hatch ticks around bend just upstream of cabin/chalet on river-right (north) bank; ordered upstream (east) to downstream (west).",
+      "center_utm": [
+        310262,
+        5352615
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          310392,
+          5352571
+        ],
+        [
+          310348,
+          5352594
+        ],
+        [
+          310293,
+          5352616
+        ],
+        [
+          310232,
+          5352614
+        ],
+        [
+          310176,
+          5352609
+        ],
+        [
+          310119,
+          5352594
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 315,
+      "leader_pts_utm": [
+        [
+          310420,
+          5352620
+        ],
+        [
+          310102,
+          5352652
+        ]
+      ],
+      "raw_label": "RI 315 m",
+      "sheet": 10,
+      "anchor_utm": [
+        310260.0,
+        5352599.7
+      ],
+      "id": "R10-085"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks straddling heavy vertical black Sheet 9/10 inter-sheet overlap bar; ordered upstream (NE) to downstream (SW).",
+      "center_utm": [
+        309852,
+        5352210
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309875,
+          5352242
+        ],
+        [
+          309828,
+          5352178
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 80,
+      "leader_pts_utm": [
+        [
+          309825,
+          5352280
+        ],
+        [
+          309785,
+          5352215
+        ]
+      ],
+      "raw_label": "RI 80 m",
+      "sheet": 10,
+      "anchor_utm": [
+        309851.5,
+        5352210.0
+      ],
+      "id": "R10-086"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick upstream of campsite GC.",
+      "center_utm": [
+        309454,
+        5351905
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          309454,
+          5351905
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309412,
+          5351942
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 10,
+      "anchor_utm": [
+        309454.0,
+        5351905.0
+      ],
+      "id": "R10-087"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks on main (east/river-left) channel east of long river-right side channel/slough; ordered upstream (N) to downstream (S).",
+      "center_utm": [
+        309095,
+        5350786
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309108,
+          5350818
+        ],
+        [
+          309082,
+          5350754
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          309152,
+          5350806
+        ],
+        [
+          309130,
+          5350741
+        ]
+      ],
+      "raw_label": "RI 50 m",
+      "sheet": 10,
+      "anchor_utm": [
+        309095.0,
+        5350786.0
+      ],
+      "id": "R10-088"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick ~200 m downstream of where river-right side channel rejoins main channel.",
+      "center_utm": [
+        308941,
+        5350380
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          308941,
+          5350380
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          308980,
+          5350408
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 10,
+      "anchor_utm": [
+        308941.0,
+        5350380.0
+      ],
+      "id": "R10-089"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick drawn on west (river-right) arm of island downstream of Ruisseau de la Pipe; east arm is unticked.",
+      "center_utm": [
+        309420,
+        5347525
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          309420,
+          5347525
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309345,
+          5347525
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 10,
+      "anchor_utm": [
+        309420.0,
+        5347525.0
+      ],
+      "id": "R10-090"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick downstream of 35 km marker, right at small unnamed east-bank tributary.",
+      "center_utm": [
+        309778,
+        5346643
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309778,
+          5346643
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309718,
+          5346642
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 10,
+      "anchor_utm": [
+        309778.0,
+        5346643.0
+      ],
+      "id": "R10-091"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks upstream of Sheet 10/11 overlap bar; ordered upstream (NE) to downstream (SW).",
+      "center_utm": [
+        309436,
+        5346177
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309467,
+          5346220
+        ],
+        [
+          309405,
+          5346134
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 75,
+      "leader_pts_utm": [
+        [
+          309432,
+          5346262
+        ],
+        [
+          309362,
+          5346158
+        ]
+      ],
+      "raw_label": "RI 75 m",
+      "sheet": 10,
+      "anchor_utm": [
+        309436.0,
+        5346177.0
+      ],
+      "id": "R10-092"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick with label on river-left (east) bank, downstream of Sheet 10/11 overlap bar. Merged with RI-II 220 m in PDF text layer but visually a separate rapid.",
+      "center_utm": [
+        309408,
+        5345635
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          309408,
+          5345635
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309475,
+          5345638
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 10,
+      "anchor_utm": [
+        309408.0,
+        5345635.0
+      ],
+      "id": "R10-093"
+    },
+    {
+      "bank_notes": "4 cross-river hatch ticks on north (river-right) arm of Île de l’Épinette; south arm is unticked. Ordered upstream (east) to downstream (SW). Merged with EV in PDF text layer but visually distinct.",
+      "center_utm": [
+        308935,
+        5345312
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          309011,
+          5345332
+        ],
+        [
+          308944,
+          5345323
+        ],
+        [
+          308902,
+          5345289
+        ],
+        [
+          308871,
+          5345240
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 220,
+      "leader_pts_utm": [
+        [
+          308998,
+          5345385
+        ],
+        [
+          308838,
+          5345265
+        ]
+      ],
+      "raw_label": "RI-II 220 m",
+      "sheet": 10,
+      "anchor_utm": [
+        308932.0,
+        5345296.0
+      ],
+      "id": "R10-094"
+    },
+    {
+      "bank_notes": "Single tick immediately downstream of Sheet 10/11 overlap bar.",
+      "center_utm": [
+        308828,
+        5345088
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          308828,
+          5345088
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          308885,
+          5345067
+        ]
+      ],
+      "raw_label": "RI-II",
+      "sheet": 11,
+      "anchor_utm": [
+        308828.0,
+        5345088.0
+      ],
+      "id": "R11-095"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        308845,
+        5344705
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          308845,
+          5344705
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          308895,
+          5344732
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        308845.0,
+        5344705.0
+      ],
+      "id": "R11-096"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309105,
+        5344188
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309105,
+          5344188
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309142,
+          5344188
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309105.0,
+        5344188.0
+      ],
+      "id": "R11-097"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309006,
+        5344005
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309006,
+          5344005
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309042,
+          5343970
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309006.0,
+        5344005.0
+      ],
+      "id": "R11-098"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        308780,
+        5343855
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          308780,
+          5343855
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          308822,
+          5343825
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        308780.0,
+        5343855.0
+      ],
+      "id": "R11-099"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        308548,
+        5343722
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          308548,
+          5343722
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          308505,
+          5343765
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 11,
+      "anchor_utm": [
+        308548.0,
+        5343722.0
+      ],
+      "id": "R11-100"
+    },
+    {
+      "bank_notes": "4 cross-river hatch ticks along Île des Trois Frères; PDF text layer encodes 'Rl-ll 300 M' (visually 'RI-II 300 M'). GC campsite dot sits on river-left bank between ticks 1 and 2.",
+      "center_utm": [
+        308108,
+        5343123
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          308105,
+          5343225
+        ],
+        [
+          308105,
+          5343158
+        ],
+        [
+          308110,
+          5343088
+        ],
+        [
+          308148,
+          5342994
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 300,
+      "leader_pts_utm": [
+        [
+          308018,
+          5343235
+        ],
+        [
+          308068,
+          5342978
+        ]
+      ],
+      "raw_label": "RI-II 300 M",
+      "sheet": 11,
+      "anchor_utm": [
+        308117.0,
+        5343116.2
+      ],
+      "id": "R11-101"
+    },
+    {
+      "bank_notes": "2 vertical cross-river hatch ticks bracketed by leaders from south.",
+      "center_utm": [
+        309022,
+        5343085
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          308985,
+          5343082
+        ],
+        [
+          309060,
+          5343088
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 50,
+      "leader_pts_utm": [
+        [
+          308982,
+          5343025
+        ],
+        [
+          309065,
+          5343040
+        ]
+      ],
+      "raw_label": "RI 50 M",
+      "sheet": 11,
+      "anchor_utm": [
+        309022.5,
+        5343085.0
+      ],
+      "id": "R11-102"
+    },
+    {
+      "bank_notes": "PDF text layer encodes 'RI-ll' (visually 'RI-II').",
+      "center_utm": [
+        309368,
+        5342872
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          309368,
+          5342872
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309425,
+          5342885
+        ]
+      ],
+      "raw_label": "RI-II",
+      "sheet": 11,
+      "anchor_utm": [
+        309368.0,
+        5342872.0
+      ],
+      "id": "R11-103"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309402,
+        5342415
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309402,
+          5342415
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309475,
+          5342415
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309402.0,
+        5342415.0
+      ],
+      "id": "R11-104"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309388,
+        5342025
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309388,
+          5342025
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309448,
+          5342025
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309388.0,
+        5342025.0
+      ],
+      "id": "R11-105"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309360,
+        5341870
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309360,
+          5341870
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309415,
+          5341870
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309360.0,
+        5341870.0
+      ],
+      "id": "R11-106"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309430,
+        5341295
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          309430,
+          5341295
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309475,
+          5341295
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 11,
+      "anchor_utm": [
+        309430.0,
+        5341295.0
+      ],
+      "id": "R11-107"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309475,
+        5341015
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          309475,
+          5341015
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309525,
+          5341018
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 11,
+      "anchor_utm": [
+        309475.0,
+        5341015.0
+      ],
+      "id": "R11-108"
+    },
+    {
+      "bank_notes": "Just downstream of Mise à l'eau (La Populaire) / Le Pic-Bois; PDF text layer encodes 'RI-ll'.",
+      "center_utm": [
+        309630,
+        5340533
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          309630,
+          5340533
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309648,
+          5340572
+        ]
+      ],
+      "raw_label": "RI-II",
+      "sheet": 11,
+      "anchor_utm": [
+        309630.0,
+        5340533.0
+      ],
+      "id": "R11-109"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        309752,
+        5340415
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          309752,
+          5340415
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          309778,
+          5340438
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 11,
+      "anchor_utm": [
+        309752.0,
+        5340415.0
+      ],
+      "id": "R11-110"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks bracketed by 2 EV leaders from north, immediately downstream of km 25 and contiguous with RI-II 100 M downstream.",
+      "center_utm": [
+        310456,
+        5340185
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          310425,
+          5340182
+        ],
+        [
+          310488,
+          5340188
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          310422,
+          5340242
+        ],
+        [
+          310489,
+          5340243
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 11,
+      "anchor_utm": [
+        310456.5,
+        5340185.0
+      ],
+      "id": "R11-111"
+    },
+    {
+      "bank_notes": "3 cross-river hatch ticks bracketed by 2 leaders from south, immediately downstream of 2-tick EV; PDF text layer encodes 'RI-ll 100 M'.",
+      "center_utm": [
+        310614,
+        5340193
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          310546,
+          5340191
+        ],
+        [
+          310614,
+          5340193
+        ],
+        [
+          310677,
+          5340195
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 100,
+      "leader_pts_utm": [
+        [
+          310520,
+          5340128
+        ],
+        [
+          310679,
+          5340143
+        ]
+      ],
+      "raw_label": "RI-II 100 M",
+      "sheet": 11,
+      "anchor_utm": [
+        310612.3,
+        5340193.0
+      ],
+      "id": "R11-112"
+    },
+    {
+      "bank_notes": "PDF text layer encodes 'RI-ll'.",
+      "center_utm": [
+        311343,
+        5340292
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          311343,
+          5340292
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          311342,
+          5340337
+        ]
+      ],
+      "raw_label": "RI-II",
+      "sheet": 11,
+      "anchor_utm": [
+        311343.0,
+        5340292.0
+      ],
+      "id": "R11-113"
+    },
+    {
+      "bank_notes": "Boxed name 'Rapide Cheval Blanc' adjacent to 'RII170 m' at L'Île du Ruisseau Creux; upstream hatch tick spans both island arms across head of island, downstream tick spans reunited channel.",
+      "center_utm": [
+        311554,
+        5339624
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          311576,
+          5339680
+        ],
+        [
+          311531,
+          5339568
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 170,
+      "leader_pts_utm": [
+        [
+          311652,
+          5339667
+        ],
+        [
+          311592,
+          5339557
+        ]
+      ],
+      "raw_label": "Rapide Cheval Blanc / RII170 m",
+      "sheet": 11,
+      "anchor_utm": [
+        311553.5,
+        5339624.0
+      ],
+      "id": "R11-114"
+    },
+    {
+      "bank_notes": "3 cross-river hatch ticks curving around bend immediately downstream of Rapide Cheval Blanc / RII170 m, opposite GB campsite.",
+      "center_utm": [
+        311489,
+        5339443
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          311492,
+          5339507
+        ],
+        [
+          311489,
+          5339443
+        ],
+        [
+          311500,
+          5339390
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 145,
+      "leader_pts_utm": [
+        [
+          311442,
+          5339534
+        ],
+        [
+          311442,
+          5339365
+        ]
+      ],
+      "raw_label": "RI 145 m",
+      "sheet": 11,
+      "anchor_utm": [
+        311493.7,
+        5339446.7
+      ],
+      "id": "R11-115"
+    },
+    {
+      "bank_notes": "3 cross-river hatch ticks straddling the heavy black Sheet 11/12 overlap bar (at N ~5338932).",
+      "center_utm": [
+        312125,
+        5338897
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          312065,
+          5338950
+        ],
+        [
+          312125,
+          5338897
+        ],
+        [
+          312180,
+          5338863
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 180,
+      "leader_pts_utm": [
+        [
+          312035,
+          5338932
+        ],
+        [
+          312132,
+          5338823
+        ]
+      ],
+      "raw_label": "RI 180 m",
+      "sheet": 11,
+      "anchor_utm": [
+        312123.3,
+        5338903.3
+      ],
+      "id": "R11-116"
+    },
+    {
+      "bank_notes": "Printed verbatim as 'Suite de R1 km' (likely typo for 'Suite de RI 1 km'); no individual cross-river hatch ticks drawn; downstream leader exits south border of Sheet 11 tile at [312770, 5337913] continuing onto Sheet 12 (river exits at ~[312865, 5337913]).",
+      "center_utm": [
+        312960,
+        5338350
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1000,
+      "leader_pts_utm": [
+        [
+          312685,
+          5338645
+        ],
+        [
+          312770,
+          5337913
+        ]
+      ],
+      "raw_label": "Suite de R1 km",
+      "sheet": 11,
+      "anchor_utm": [
+        312727.5,
+        5338279.0
+      ],
+      "id": "R11-117"
+    },
+    {
+      "bank_notes": "Label printed verbatim as 'Suite de R1 km' (likely typo for 'Suite de RI 1 km'); no cross-river hatch ticks drawn; leader lines bracket ~1.25 km of river spanning past L'Aigle and across the upstream inter-sheet overlap bar.",
+      "center_utm": [
+        312915,
+        5338150
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1000,
+      "leader_pts_utm": [
+        [
+          312822,
+          5338716
+        ],
+        [
+          312994,
+          5337532
+        ]
+      ],
+      "raw_label": "Suite de R1 km",
+      "sheet": 12,
+      "anchor_utm": [
+        312908.0,
+        5338124.0
+      ],
+      "id": "R12-118"
+    },
+    {
+      "bank_notes": "5 cross-river hatch ticks directly upstream of Le Bec Scie.",
+      "center_utm": [
+        313530,
+        5337055
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          313358,
+          5337128
+        ],
+        [
+          313718,
+          5337052
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 320,
+      "leader_pts_utm": [
+        [
+          313314,
+          5337074
+        ],
+        [
+          313718,
+          5336986
+        ]
+      ],
+      "raw_label": "RI 320 m",
+      "sheet": 12,
+      "anchor_utm": [
+        313538.0,
+        5337090.0
+      ],
+      "id": "R12-119"
+    },
+    {
+      "bank_notes": "7 cross-river hatch ticks; transitions continuously into Rapide Duval (RII 950 m) right at the Rivière Duval confluence without a break in hatching.",
+      "center_utm": [
+        314440,
+        5336795
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          314221,
+          5336954
+        ],
+        [
+          314615,
+          5336652
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 563,
+      "leader_pts_utm": [
+        [
+          314262,
+          5336996
+        ],
+        [
+          314658,
+          5336690
+        ]
+      ],
+      "raw_label": "RI 563 m",
+      "sheet": 12,
+      "anchor_utm": [
+        314418.0,
+        5336803.0
+      ],
+      "id": "R12-120"
+    },
+    {
+      "bank_notes": "Named rapid 'Rapide Duval' (boxed label adjacent to 'RII 950 m'); continuous cross-river hatch ticks begin directly below RI 563 m at the Rivière Duval confluence and extend downstream past Le Colibri to just upstream of Le Faucon.",
+      "center_utm": [
+        314820,
+        5336230
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          314648,
+          5336599
+        ],
+        [
+          315123,
+          5335932
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 950,
+      "leader_pts_utm": [
+        [
+          314575,
+          5336588
+        ],
+        [
+          315072,
+          5335892
+        ]
+      ],
+      "raw_label": "RII 950 m (Rapide Duval)",
+      "sheet": 12,
+      "anchor_utm": [
+        314885.5,
+        5336265.5
+      ],
+      "id": "R12-121"
+    },
+    {
+      "bank_notes": "5 cross-river hatch ticks downstream of Le Faucon.",
+      "center_utm": [
+        315238,
+        5335292
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315202,
+          5335442
+        ],
+        [
+          315248,
+          5335140
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 250,
+      "leader_pts_utm": [
+        [
+          315158,
+          5335442
+        ],
+        [
+          315192,
+          5335142
+        ]
+      ],
+      "raw_label": "RI-II 250 m",
+      "sheet": 12,
+      "anchor_utm": [
+        315225.0,
+        5335291.0
+      ],
+      "id": "R12-122"
+    },
+    {
+      "bank_notes": "4 cross-river hatch ticks immediately downstream of RI-II 250 m.",
+      "center_utm": [
+        315205,
+        5334912
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          315206,
+          5335032
+        ],
+        [
+          315208,
+          5334802
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 230,
+      "leader_pts_utm": [
+        [
+          315148,
+          5335042
+        ],
+        [
+          315155,
+          5334802
+        ]
+      ],
+      "raw_label": "RI-II 230 m",
+      "sheet": 12,
+      "anchor_utm": [
+        315207.0,
+        5334917.0
+      ],
+      "id": "R12-123"
+    },
+    {
+      "bank_notes": "No cross-river hatch ticks drawn; leader lines bracket ~1.35 km along the river spanning across the 15 KM marker.",
+      "center_utm": [
+        315615,
+        5333840
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": 1400,
+      "leader_pts_utm": [
+        [
+          315345,
+          5334462
+        ],
+        [
+          315718,
+          5333185
+        ]
+      ],
+      "raw_label": "Suite de RI 1,4 km",
+      "sheet": 12,
+      "anchor_utm": [
+        315531.5,
+        5333823.5
+      ],
+      "id": "R12-124"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks just upstream of the downstream inter-sheet overlap bar.",
+      "center_utm": [
+        316004,
+        5332158
+      ],
+      "grade": "RI-II",
+      "hatch_pts_utm": [
+        [
+          316004,
+          5332192
+        ],
+        [
+          316004,
+          5332125
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 70,
+      "leader_pts_utm": [
+        [
+          315938,
+          5332192
+        ],
+        [
+          315938,
+          5332125
+        ]
+      ],
+      "raw_label": "RI-II 70 m",
+      "sheet": 12,
+      "anchor_utm": [
+        316004.0,
+        5332158.5
+      ],
+      "id": "R12-125"
+    },
+    {
+      "bank_notes": "2 cross-river hatch ticks immediately downstream of the downstream inter-sheet overlap bar.",
+      "center_utm": [
+        316052,
+        5331686
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316044,
+          5331720
+        ],
+        [
+          316060,
+          5331651
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 70,
+      "leader_pts_utm": [
+        [
+          315980,
+          5331708
+        ],
+        [
+          315988,
+          5331635
+        ]
+      ],
+      "raw_label": "RI 70 m",
+      "sheet": 12,
+      "anchor_utm": [
+        316052.0,
+        5331685.5
+      ],
+      "id": "R12-126"
+    },
+    {
+      "bank_notes": "Single cross-river hatch tick and single leader line near southern edge of sheet (no length labelled).",
+      "center_utm": [
+        316574,
+        5331068
+      ],
+      "grade": "RI",
+      "hatch_pts_utm": [
+        [
+          316574,
+          5331068
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316622,
+          5331098
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 12,
+      "anchor_utm": [
+        316574.0,
+        5331068.0
+      ],
+      "id": "R12-127"
+    },
+    {
+      "bank_notes": "Named Rapide du Malin; 7 cross-river hatch ticks curve around the U-bend (~473 m arc along ticks). Le Balbuzard camping aménagé sits on the inside (river-right) peninsula; Mise à l’eau put-in is on river-left just downstream of the rapid.",
+      "center_utm": [
+        316711,
+        5330368
+      ],
+      "grade": "RII",
+      "hatch_pts_utm": [
+        [
+          316829,
+          5330549
+        ],
+        [
+          316817,
+          5330462
+        ],
+        [
+          316785,
+          5330391
+        ],
+        [
+          316711,
+          5330368
+        ],
+        [
+          316627,
+          5330379
+        ],
+        [
+          316558,
+          5330409
+        ],
+        [
+          316491,
+          5330430
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": 530,
+      "leader_pts_utm": [
+        [
+          316741,
+          5330539
+        ],
+        [
+          316502,
+          5330499
+        ]
+      ],
+      "raw_label": "RII 530 m — Rapide du Malin",
+      "sheet": 13,
+      "anchor_utm": [
+        316688.3,
+        5330426.9
+      ],
+      "id": "R13-128"
+    },
+    {
+      "bank_notes": "Short swift immediately downstream of Mise à l’eau and Rapide du Malin.",
+      "center_utm": [
+        316383,
+        5330262
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          316383,
+          5330262
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          316336,
+          5330247
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 13,
+      "anchor_utm": [
+        316383.0,
+        5330262.0
+      ],
+      "id": "R13-129"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 127,
+      "pt_utm": [
+        310475,
+        5409520
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 125,
+      "pt_utm": [
+        311303,
+        5406876
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 120,
+      "pt_utm": [
+        311440,
+        5402754
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 115,
+      "pt_utm": [
+        312254,
+        5399184
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 110,
+      "pt_utm": [
+        314039,
+        5395415
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 105,
+      "pt_utm": [
+        314605,
+        5391985
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 100,
+      "pt_utm": [
+        316829,
+        5388340
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 95,
+      "pt_utm": [
+        316733,
+        5384834
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 90,
+      "pt_utm": [
+        314851,
+        5381960
+      ],
+      "sheet": 5
+    },
+    {
+      "km": 85,
+      "pt_utm": [
+        316787,
+        5378249
+      ],
+      "sheet": 5
+    },
+    {
+      "km": 80,
+      "pt_utm": [
+        318192,
+        5375307
+      ],
+      "sheet": 6
+    },
+    {
+      "km": 75,
+      "pt_utm": [
+        318182,
+        5370769
+      ],
+      "sheet": 6
+    },
+    {
+      "km": 70,
+      "pt_utm": [
+        316505,
+        5367810
+      ],
+      "sheet": 7
+    },
+    {
+      "km": 65,
+      "pt_utm": [
+        315072,
+        5365355
+      ],
+      "sheet": 7
+    },
+    {
+      "km": 60,
+      "pt_utm": [
+        316142,
+        5361568
+      ],
+      "sheet": 7
+    },
+    {
+      "km": 55,
+      "pt_utm": [
+        316568,
+        5358250
+      ],
+      "sheet": 8
+    },
+    {
+      "km": 50,
+      "pt_utm": [
+        315879,
+        5354113
+      ],
+      "sheet": 9
+    },
+    {
+      "km": 45,
+      "pt_utm": [
+        313232,
+        5352186
+      ],
+      "sheet": 9
+    },
+    {
+      "km": 40,
+      "pt_utm": [
+        309003,
+        5351260
+      ],
+      "sheet": 10
+    },
+    {
+      "km": 35,
+      "pt_utm": [
+        309690,
+        5347061
+      ],
+      "sheet": 10
+    },
+    {
+      "km": 30,
+      "pt_utm": [
+        308035,
+        5343375
+      ],
+      "sheet": 11
+    },
+    {
+      "km": 25,
+      "pt_utm": [
+        310308,
+        5340248
+      ],
+      "sheet": 11
+    },
+    {
+      "km": 20,
+      "pt_utm": [
+        313060,
+        5337476
+      ],
+      "sheet": 12
+    },
+    {
+      "km": 15,
+      "pt_utm": [
+        315630,
+        5333967
+      ],
+      "sheet": 12
+    },
+    {
+      "km": 10,
+      "pt_utm": [
+        316756,
+        5329794
+      ],
+      "sheet": 13
+    },
+    {
+      "km": 5,
+      "pt_utm": [
+        318064,
+        5326351
+      ],
+      "sheet": 13
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        314874,
+        5323824
+      ],
+      "sheet": 13
+    }
+  ],
+  "camps": [
+    {
+      "code": "3C",
+      "notes": "Single red-and-white tent icon on olive-green square (3 tents, quality C); black leader points to solid black dot on the SW shore (river-right / west bank) near the south end / outlet of Petit lac Bonaventure.",
+      "pt_utm": [
+        310970,
+        5407409
+      ],
+      "sheet": 1,
+      "id": "C01-001"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), double red-and-white tent icon on olive-green square on river-right (west) side, ~435 m downstream of the Sheet 01/02 overlap bar and ~300 m upstream of the 120 km dot.",
+      "pt_utm": [
+        311467,
+        5403046
+      ],
+      "sheet": 2,
+      "id": "C02-002"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, ~70 m downstream of Mise à l’eau (Coupe-feu) put-in dot; the upstream leader of the southern 'Zone d’embâcle possible' also terminates on this dot.",
+      "pt_utm": [
+        311371,
+        5401744
+      ],
+      "sheet": 2,
+      "id": "C02-003"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, sharing the exact same river dot with 'Mise à l’eau – Cime Aventure' within the RI-II 745 m section.",
+      "pt_utm": [
+        312227,
+        5399738
+      ],
+      "sheet": 2,
+      "id": "C02-004"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 312743, N 5397065) with black dot-leader to river-right (West) bank; located upstream of the Sheet 02/03 overlap bar.",
+      "pt_utm": [
+        313277,
+        5397181
+      ],
+      "sheet": 3,
+      "id": "C03-005"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 315219, N 5394895) with black dot-leader to river-left (East) bank on outside of bend ~0.7 km downstream of km 110.",
+      "pt_utm": [
+        314656,
+        5395222
+      ],
+      "sheet": 3,
+      "id": "C03-006"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), river-left (east bank), upstream of northern Sheet 3/4 overlap bar.",
+      "pt_utm": [
+        315980,
+        5389763
+      ],
+      "sheet": 4,
+      "id": "C04-007"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), river-right (west bank), immediately downstream of northern Sheet 3/4 overlap bar.",
+      "pt_utm": [
+        315967,
+        5389478
+      ],
+      "sheet": 4,
+      "id": "C04-008"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), river-left (east bank) on inside of river bend.",
+      "pt_utm": [
+        316126,
+        5389319
+      ],
+      "sheet": 4,
+      "id": "C04-009"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), river-right (west bank) at confluence of small west tributary, upstream of km 100.",
+      "pt_utm": [
+        316594,
+        5388656
+      ],
+      "sheet": 4,
+      "id": "C04-010"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B), river-left (southeast bank) at small tributary confluence just downstream of second SIII ledge, near km 95.",
+      "pt_utm": [
+        316972,
+        5384914
+      ],
+      "sheet": 4,
+      "id": "C04-011"
+    },
+    {
+      "code": "GA",
+      "notes": "Group campsite (>5 tents), quality A (excellent); double red-and-white tent icon on olive-green square with leader dot on river-left (north) bank immediately upstream of the 85 km marker dot ([316787, 5378249]).",
+      "pt_utm": [
+        316735,
+        5378235
+      ],
+      "sheet": 5,
+      "id": "C05-012"
+    },
+    {
+      "code": "Plusieurs sites de camping possible",
+      "notes": "Double red-and-white tent (group campsite) icon on olive-green square with white text box and two-pronged black bracket spanning ~2 km braided/gravel-bar reach along river-right (west/south) bank from upstream bracket tip [317018, 5378005] to downstream bracket tip [317762, 5376592]; pt_utm placed at river midpoint of the bracketed zone.",
+      "pt_utm": [
+        317620,
+        5377480
+      ],
+      "sheet": 5,
+      "id": "C05-013"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C) with double red-and-white tent icon on olive-green square; black dot on river-right (west bank) immediately downstream of RI tick and directly opposite the km 75 dot.",
+      "pt_utm": [
+        318061,
+        5370774
+      ],
+      "sheet": 6,
+      "id": "C06-014"
+    },
+    {
+      "code": "camping aménagé",
+      "notes": "Black restrooms/tree/tent-picnic icon on white square (camping aménagé avec réservation, 6$/personne/nuit) with leader dot on river-left (east) bank, ~290 m upstream of Rivière Bonaventure Ouest confluence; no alphanumeric site code printed.",
+      "pt_utm": [
+        314812,
+        5366414
+      ],
+      "sheet": 7,
+      "id": "C07-015"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tents on olive-green square) on river-right (west) bank at downstream corner of Rivière Bonaventure Ouest confluence; shares dot/location with Point de sortie, ambulance rendezvous #137, and Route d'évacuation.",
+      "pt_utm": [
+        314737,
+        5366062
+      ],
+      "sheet": 7,
+      "id": "C07-016"
+    },
+    {
+      "code": "GA",
+      "notes": "Group campsite (>5 tents, quality A / excellent; double red-and-white tents on olive-green square) on river-left (east) bank immediately at downstream corner of Rivière Reboul confluence.",
+      "pt_utm": [
+        315880,
+        5363166
+      ],
+      "sheet": 7,
+      "id": "C07-017"
+    },
+    {
+      "code": "L'Arlequin",
+      "notes": "Camping aménagé (black restrooms/tree/tent/picnic icon; avec réservation, 6$/personne/nuit). Solid black leader dot on river-left (east bank) inside sharp hairpin bend ~350 m upstream of 55 km marker.",
+      "pt_utm": [
+        316514,
+        5358582
+      ],
+      "sheet": 8,
+      "id": "C08-018"
+    },
+    {
+      "code": "La Mésange",
+      "notes": "Camping aménagé (avec réservation, 6$/personne/nuit); black restrooms/tree/tent icon beside boxed label 'La Mésange' with leader to black dot on river-left (east bank) at bend upstream of RI 1,8 KM.",
+      "pt_utm": [
+        315845,
+        5352775
+      ],
+      "sheet": 9,
+      "id": "C09-019"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C); double red-and-white tent icon on olive-green square with leader to black dot on river-right (west bank) along upper section of RI 1,8 KM.",
+      "pt_utm": [
+        315560,
+        5352478
+      ],
+      "sheet": 9,
+      "id": "C09-020"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square) with leader to dot on river-right (NW) bank.",
+      "pt_utm": [
+        309189,
+        5351739
+      ],
+      "sheet": 10,
+      "id": "C10-021"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square) with leader to dot on river-left (east) bank opposite 40 km marker, near Mont Chauve. Two small base-topo building squares appear ~280 m downstream on east bank.",
+      "pt_utm": [
+        309166,
+        5351280
+      ],
+      "sheet": 10,
+      "id": "C10-022"
+    },
+    {
+      "code": "Le Cardinal",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon; avec réservation, 6$/personne/nuit) with leader to dot on river-left (east) bank.",
+      "pt_utm": [
+        309950,
+        5349503
+      ],
+      "sheet": 10,
+      "id": "C10-023"
+    },
+    {
+      "code": "L'Hirondelle",
+      "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank near km 30 / Île des Trois Frères.",
+      "pt_utm": [
+        308188,
+        5343370
+      ],
+      "sheet": 11,
+      "id": "C11-024"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-left (east) bank at Île des Trois Frères beside RI-II 300 M.",
+      "pt_utm": [
+        308115,
+        5343188
+      ],
+      "sheet": 11,
+      "id": "C11-025"
+    },
+    {
+      "code": "GC",
+      "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-right (west) bank south of Montagne des Trois Frères.",
+      "pt_utm": [
+        309348,
+        5342296
+      ],
+      "sheet": 11,
+      "id": "C11-026"
+    },
+    {
+      "code": "Le Pic-Bois",
+      "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-right (west) bank; shares river dot with Mise à l'eau (La Populaire).",
+      "pt_utm": [
+        309472,
+        5340628
+      ],
+      "sheet": 11,
+      "id": "C11-027"
+    },
+    {
+      "code": "Le Chardonneret",
+      "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (north/NE) bank immediately downstream of EV.",
+      "pt_utm": [
+        311490,
+        5340308
+      ],
+      "sheet": 11,
+      "id": "C11-028"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square), river-left (inner NE) bank at bend below L'Île du Ruisseau Creux beside RI 145 m / EV.",
+      "pt_utm": [
+        311575,
+        5339417
+      ],
+      "sheet": 11,
+      "id": "C11-029"
+    },
+    {
+      "code": "Le Geai Bleu",
+      "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (NE) bank downstream of GB.",
+      "pt_utm": [
+        311838,
+        5339297
+      ],
+      "sheet": 11,
+      "id": "C11-030"
+    },
+    {
+      "code": "L'Aigle",
+      "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank downstream of Ruisseau Murphy in Sheet 11/12 overlap zone along Suite de R1 km.",
+      "pt_utm": [
+        313022,
+        5338305
+      ],
+      "sheet": 11,
+      "id": "C11-031"
+    },
+    {
+      "code": "Le Bec Scie",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-right (south/west bank) just upstream of Mise à l'eau (La P'tite Vite).",
+      "pt_utm": [
+        313947,
+        5337010
+      ],
+      "sheet": 12,
+      "id": "C12-032"
+    },
+    {
+      "code": "Le Colibri",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); verbatim label 'Le Colibri — 6 plateformes de camping'; black dot on river-left (east bank) just south of Rivière Duval confluence.",
+      "pt_utm": [
+        314754,
+        5336553
+      ],
+      "sheet": 12,
+      "id": "C12-033"
+    },
+    {
+      "code": "Le Faucon",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-left (east bank) just downstream of Rapide Duval (RII 950 m) at a small unnamed creek mouth.",
+      "pt_utm": [
+        315251,
+        5335809
+      ],
+      "sheet": 12,
+      "id": "C12-034"
+    },
+    {
+      "code": "Le Balbuzard",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on the river-right peninsula inside the Rapide du Malin U-bend.",
+      "pt_utm": [
+        316602,
+        5330471
+      ],
+      "sheet": 13,
+      "id": "C13-035"
+    },
+    {
+      "code": "Le Goéland",
+      "notes": "Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on river-right (west) bank opposite Île Formento just upstream of km 5.",
+      "pt_utm": [
+        317951,
+        5326507
+      ],
+      "sheet": 13,
+      "id": "C13-036"
+    }
+  ],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "put-in",
+      "name": "Mise à l'eau",
+      "notes": "Red paddler icon on olive-green square with white-boxed label 'Mise à l’eau'; black leader points to solid black dot on NW shore of Lac Bonaventure (shared anchor dot with the adjacent black house silhouette 'camp ou chalet', ~95 m north of the 127 km dot).",
+      "pt_utm": [
+        310452,
+        5409615
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l’eau (Coupe-feu)",
+      "notes": "Red paddler icon on olive-green square (placed on river-left/east) with black leader terminating at river dot ~70 m upstream of the middle GB campsite dot.",
+      "pt_utm": [
+        311369,
+        5401815
+      ],
+      "sheet": 2,
+      "id": "A02-002"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l’eau – Cime Aventure",
+      "notes": "Red paddler icon on olive-green square (placed on river-right/west) with black leader terminating at the exact same river dot as the southern GB campsite inside the RI-II 745 m rapid section.",
+      "pt_utm": [
+        312227,
+        5399738
+      ],
+      "sheet": 2,
+      "id": "A02-003"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l'eau",
+      "notes": "Red paddler icon on olive-green square with white label box 'Mise à l’eau' and leader dot on river-right (west) bank within RI-II 5,3 km reach, ~0.8 km downstream of 90 km marker.",
+      "pt_utm": [
+        315150,
+        5381343
+      ],
+      "sheet": 5,
+      "id": "A05-004"
+    },
+    {
+      "kind": "take_out",
+      "name": "Point de sortie - Point permanent de rencontre d'ambulance # 137",
+      "notes": "Red paddler icon on olive-green square on river-right (west) bank at downstream corner of Rivière Bonaventure Ouest confluence; terminus of orange 'Route d'évacuation' forestry road; shares dot/location with group campsite GC.",
+      "pt_utm": [
+        314737,
+        5366062
+      ],
+      "sheet": 7,
+      "id": "A07-005"
+    },
+    {
+      "kind": "take_out",
+      "name": "Point de sortie / Point permanent de rencontre d'ambulance # 11",
+      "notes": "Bordered text box with arrowed leader to black dot on river-left (south bank), immediately downstream of the 1ère Est bridge within RI 1,8 KM; also designated permanent emergency ambulance rendezvous point #11.",
+      "pt_utm": [
+        314858,
+        5352006
+      ],
+      "sheet": 9,
+      "id": "A09-006"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l'eau (La Populaire)",
+      "notes": "Red paddler icon on olive-green square; river-right (west) bank at gravel road access; shares river dot with Le Pic-Bois camping aménagé. Can also serve as take-out (point de sortie).",
+      "pt_utm": [
+        309472,
+        5340628
+      ],
+      "sheet": 11,
+      "id": "A11-007"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l'eau (La P'tite Vite)",
+      "notes": "Red paddler on olive-green square icon; verbatim label 'Mise à l'eau (La P'tite Vite)'; black dot on river-right (south/west bank) immediately downstream of Le Bec Scie, with unpaved road approaching from SW.",
+      "pt_utm": [
+        314023,
+        5336981
+      ],
+      "sheet": 12,
+      "id": "A12-008"
+    },
+    {
+      "kind": "put_in",
+      "name": "Mise à l’eau",
+      "notes": "Red paddler icon on olive-green square; leader line ends at black dot on river-left (south) bank immediately downstream of Rapide du Malin (RII 530 m) and just upstream of EV.",
+      "pt_utm": [
+        316512,
+        5330337
+      ],
+      "sheet": 13,
+      "id": "A13-009"
+    },
+    {
+      "kind": "outfitter",
+      "name": "Cime Aventure",
+      "notes": "Red paddler put-in/take-out icon on olive-green square; leader line ends at black dot on river-left (east) bank ~500 m downstream of km 10. Guide narrative notes Cime Aventure offers river shuttles, camping/lodging, and restaurant services.",
+      "pt_utm": [
+        317010,
+        5329399
+      ],
+      "sheet": 13,
+      "id": "A13-010"
+    },
+    {
+      "kind": "bridge",
+      "name": "Road bridge (Île de la Rivière Hall)",
+      "notes": "Paved secondary road bridge crossing Rivière Bonaventure at the upstream end of Île de la Rivière Hall (CanTopo base map).",
+      "pt_utm": [
+        317743,
+        5328875
+      ],
+      "sheet": 13,
+      "id": "A13-011"
+    },
+    {
+      "kind": "bridge",
+      "name": "Railway bridge",
+      "notes": "Railway bridge crossing Rivière Bonaventure upstream of Île Arsenault and northwest of Cullens Brook (CanTopo base map).",
+      "pt_utm": [
+        317123,
+        5324637
+      ],
+      "sheet": 13,
+      "id": "A13-012"
+    },
+    {
+      "kind": "bridge",
+      "name": "Route 132 highway bridge (Havre de Beaubassin)",
+      "notes": "Highway causeway/bridge crossing the tidal mouth of Rivière Bonaventure at Havre de Beaubassin, immediately upstream of km 0 and Point de sortie (CanTopo base map).",
+      "pt_utm": [
+        314940,
+        5324015
+      ],
+      "sheet": 13,
+      "id": "A13-013"
+    },
+    {
+      "kind": "take_out",
+      "name": "Point de sortie",
+      "notes": "Red paddler icon on olive-green square; leader line ends at black dot on west shore/point at mouth of Havre de Beaubassin just south of Route 132 (~160 m west of km 0). Bottom edge of the black dot sits right on the southern tile border (N 5323839).",
+      "pt_utm": [
+        314716,
+        5323846
+      ],
+      "sheet": 13,
+      "id": "A13-014"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "cabin",
+      "label": "Camp ou chalet (Lac Bonaventure)",
+      "notes": "Black house silhouette ('camp ou chalet' per legend) located at ~[310125, 5409408] with black leader line pointing to the shared NW shore black dot at [310452, 5409615] alongside 'Mise à l’eau'.",
+      "pt_utm": [
+        310452,
+        5409615
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "cabin",
+      "label": "Camp ou chalet",
+      "notes": "Unlabelled black house silhouette ('camp ou chalet' per legend) on the upland ridge ~1.8 km NW of Lac Bonaventure straddling the E 309000 grid line, with no leader line.",
+      "pt_utm": [
+        308934,
+        5410648
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "hazard_logjam",
+      "label": "Zone d’embâcle possible",
+      "notes": "Northern potential logjam/strainer zone (white-box label on river-right/west side); black V-bracket leader lines span the river from upstream [311402, 5402921] to downstream [311322, 5402627] (~320 m bracket straddling the 120 km marker).",
+      "pt_utm": [
+        311430,
+        5402780
+      ],
+      "sheet": 2,
+      "id": "O02-003"
+    },
+    {
+      "kind": "hazard_logjam",
+      "label": "Zone d’embâcle possible",
+      "notes": "Southern potential logjam/strainer zone (white-box label on river-left/east side); black V-bracket leader lines span the river from upstream [311371, 5401744] (at the middle GB campsite dot) to downstream [312035, 5400446] (just upstream of RI 325 m, ~1.5 km river stretch).",
+      "pt_utm": [
+        311735,
+        5401080
+      ],
+      "sheet": 2,
+      "id": "O02-004"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Minor",
+      "notes": "Western (river-right) tributary entering at the foot of RI 325 m. Guide places a white-box black-text label 'Ruisseau Minor' (centered at E 311249, N 5400225) directly over the underlying NTS 22A12 topo label 'Rivière Bonaventure Ouest'.",
+      "pt_utm": [
+        311975,
+        5400025
+      ],
+      "sheet": 2,
+      "id": "O02-005"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Triangle",
+      "notes": "Confluence of Ruisseau Triangle on river-left (East) bank of Rivière Bonaventure; highlighted by author with a white-boxed black text label 'Ruisseau Triangle' placed to the NE at ~E 315493, N 5393774.",
+      "pt_utm": [
+        314208,
+        5393360
+      ],
+      "sheet": 3,
+      "id": "O03-006"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Mourier",
+      "notes": "Named river-left (east) tributary entering Rivière Bonaventure at [317990, 5377420]; white label box 'Ruisseau Mourier' is centered at [318822, 5377926] along the tributary upstream of its confluence.",
+      "pt_utm": [
+        317990,
+        5377420
+      ],
+      "sheet": 5,
+      "id": "O05-007"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Cotton",
+      "notes": "Major named tributary entering on river-left (east bank) within the 'Suite de RI-EV 2,1 km' stretch; annotated with a white-boxed black label centered at E 320137, N 5375083 and topo stream name in NE corner of tile 2.",
+      "pt_utm": [
+        318220,
+        5374512
+      ],
+      "sheet": 6,
+      "id": "O06-008"
+    },
+    {
+      "kind": "emergency",
+      "label": "Point permanent de rencontre d'ambulance # 137",
+      "notes": "Permanent ambulance meeting point #137 at river-right take-out (Point de sortie) and terminus of Route d'évacuation, sharing bank dot with camp GC.",
+      "pt_utm": [
+        314737,
+        5366062
+      ],
+      "sheet": 7,
+      "id": "O07-009"
+    },
+    {
+      "kind": "evacuation_route",
+      "label": "Route d'évacuation",
+      "notes": "Orange forestry evacuation road running along river-right (west) bank from Point de sortie / ambulance rendezvous #137 (314765, 5366060) southward past the bottom edge of Sheet 07 (315975, 5361564); does not cross the main river on this sheet.",
+      "pt_utm": [
+        314995,
+        5364700
+      ],
+      "sheet": 7,
+      "id": "O07-010"
+    },
+    {
+      "kind": "tributary",
+      "label": "Rivière Reboul",
+      "notes": "Major river-left tributary joining Rivière Bonaventure immediately downstream of RI-II 105 m and immediately upstream of group campsite GA.",
+      "pt_utm": [
+        315772,
+        5363208
+      ],
+      "sheet": 7,
+      "id": "O07-011"
+    },
+    {
+      "kind": "lake",
+      "label": "Lac à Huard",
+      "notes": "Off-river lake ~1.6 km east of the Bonaventure River, re-labeled in white-boxed black text by guide author (label box center E 318928, N 5359649).",
+      "pt_utm": [
+        318880,
+        5359430
+      ],
+      "sheet": 8,
+      "id": "O08-012"
+    },
+    {
+      "kind": "lake",
+      "label": "Lac Bouteille",
+      "notes": "Off-river lake ~2.5 km east of the Bonaventure River, re-labeled in white-boxed black text by guide author (label box center E 319466, N 5358774).",
+      "pt_utm": [
+        319670,
+        5358970
+      ],
+      "sheet": 8,
+      "id": "O08-013"
+    },
+    {
+      "kind": "lake",
+      "label": "Lac Banane",
+      "notes": "Off-river narrow lake ~2.4 km east of the Bonaventure River, re-labeled in white-boxed black text by guide author (label box center E 318808, N 5357900).",
+      "pt_utm": [
+        319075,
+        5358050
+      ],
+      "sheet": 8,
+      "id": "O08-014"
+    },
+    {
+      "kind": "named_rapid",
+      "label": "Rapide Noir",
+      "notes": "White-boxed guide label at ~[316744, 5353336] aligned below 'RI-II 55 m'; corresponds to base-map blue label 'Rapide Noir' and blue topo rapid bar across the river at the sharp bend [316773, 5354637] immediately upstream of RI-II 55 m.",
+      "pt_utm": [
+        316773,
+        5354637
+      ],
+      "sheet": 9,
+      "id": "O09-015"
+    },
+    {
+      "kind": "place_name",
+      "label": "Les Trois Chenaux",
+      "notes": "Named river sector just upstream of km 50 and downstream of RII 130 m; white-boxed guide label overlaps base-map blue text 'Les Trois Chenaux'.",
+      "pt_utm": [
+        315950,
+        5354250
+      ],
+      "sheet": 9,
+      "id": "O09-016"
+    },
+    {
+      "kind": "tributary",
+      "label": "Rivière Garin",
+      "notes": "Mouth on river-left (southeast bank) within RI 1,8 KM (~300 m downstream of GC dot); white-boxed guide label sits upstream along tributary around [317274, 5352118].",
+      "pt_utm": [
+        315435,
+        5352205
+      ],
+      "sheet": 9,
+      "id": "O09-017"
+    },
+    {
+      "kind": "tributary",
+      "label": "1 ère Est",
+      "notes": "White-boxed guide label at ~[316343, 5351683] on creek joining Rivière Garin at [315830, 5351805] (which enters Rivière Bonaventure at [315435, 5352205]); also names the 1ère Est access sector.",
+      "pt_utm": [
+        315830,
+        5351805
+      ],
+      "sheet": 9,
+      "id": "O09-018"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Macpherson",
+      "notes": "Mouth on river-right (north bank) right at the upstream end of RI 315 m; white-boxed guide label sits upstream along creek around [310901, 5354608].",
+      "pt_utm": [
+        310445,
+        5352605
+      ],
+      "sheet": 9,
+      "id": "O09-019"
+    },
+    {
+      "kind": "cabin",
+      "label": "Camp ou chalet",
+      "notes": "Black house silhouette icon (~[310025, 5353200]) with leader to black dot on river-right (north bank) immediately downstream of RI 315 m (in Sheet 09/10 overlap zone).",
+      "pt_utm": [
+        310072,
+        5352671
+      ],
+      "sheet": 9,
+      "id": "O09-020"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau McInnis",
+      "notes": "Named tributary entering the river-right (west) side channel/backwater near km 40 (label box at E 305946, N 5351025; backwater rejoins main river near E 308900, N 5350590).",
+      "pt_utm": [
+        308615,
+        5351290
+      ],
+      "sheet": 10,
+      "id": "O10-021"
+    },
+    {
+      "kind": "tributary",
+      "label": "Branche du Nord",
+      "notes": "Named tributary in NW corner flowing SSE into Ruisseau McInnis (label box at E 305533, N 5352697; confluence with Ruisseau McInnis at E 306335, N 5350960).",
+      "pt_utm": [
+        306335,
+        5350960
+      ],
+      "sheet": 10,
+      "id": "O10-022"
+    },
+    {
+      "kind": "landmark",
+      "label": "Mont Chauve",
+      "notes": "White-backed burned-in topographic landmark label on river-left (east) side immediately upstream/east of campsite GB and 40 km marker.",
+      "pt_utm": [
+        309572,
+        5351398
+      ],
+      "sheet": 10,
+      "id": "O10-023"
+    },
+    {
+      "kind": "landmark",
+      "label": "Colline à Frédéric",
+      "notes": "White-backed burned-in topographic landmark label ~1.5 km west of the river.",
+      "pt_utm": [
+        307413,
+        5350337
+      ],
+      "sheet": 10,
+      "id": "O10-024"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau de la Pipe",
+      "notes": "Named tributary entering the Bonaventure River on river-right (west) bank just upstream of the island with EV (label box at E 308839, N 5347970).",
+      "pt_utm": [
+        309412,
+        5347765
+      ],
+      "sheet": 10,
+      "id": "O10-025"
+    },
+    {
+      "kind": "island",
+      "label": "Île de l’Épinette",
+      "notes": "Named island near the south edge of Sheet 10 (white-backed label box at E 308415, N 5345252); RI-II 220 m runs down its north (river-right) arm.",
+      "pt_utm": [
+        309010,
+        5345275
+      ],
+      "sheet": 10,
+      "id": "O10-026"
+    },
+    {
+      "kind": "island",
+      "label": "Île des Trois Frères",
+      "notes": "Named river landmark at km 30 / RI-II 300 M (drawn as single blue channel on base topo map).",
+      "pt_utm": [
+        308110,
+        5343150
+      ],
+      "sheet": 11,
+      "id": "O11-027"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Creux",
+      "notes": "Named river-left (east) tributary entering the Bonaventure at L'Île du Ruisseau Creux / Rapide Cheval Blanc.",
+      "pt_utm": [
+        311625,
+        5339645
+      ],
+      "sheet": 11,
+      "id": "O11-028"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Murphy",
+      "notes": "Named river-left (east) tributary entering near the upstream start of Suite de R1 km (Sheet 11/12 overlap zone).",
+      "pt_utm": [
+        312860,
+        5338605
+      ],
+      "sheet": 11,
+      "id": "O11-029"
+    },
+    {
+      "kind": "landmark",
+      "label": "Lac à Titi",
+      "notes": "Burned-in white label box 'Lac à Titi' (text box centered at E 311878, N 5338237) marking the small lake west of the river (river-right) near the northern sheet edge.",
+      "pt_utm": [
+        311835,
+        5338450
+      ],
+      "sheet": 12,
+      "id": "O12-030"
+    },
+    {
+      "kind": "tributary",
+      "label": "Rivière Duval",
+      "notes": "Burned-in white label box 'Rivière Duval' (text box centered at E 315393, N 5336987); major tributary entering river-left (east bank) at the transition from RI 563 m to Rapide Duval (RII 950 m). pt_utm marks the confluence.",
+      "pt_utm": [
+        314695,
+        5336635
+      ],
+      "sheet": 12,
+      "id": "O12-031"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau Jaune",
+      "notes": "Burned-in tributary label at (315426, 5330143); stream flows east and curves southeast to enter river-right just downstream of km 10.",
+      "pt_utm": [
+        316635,
+        5329635
+      ],
+      "sheet": 13,
+      "id": "O13-032"
+    },
+    {
+      "kind": "poi",
+      "label": "Île de la Rivière Hall",
+      "notes": "Named island (burned-in label at 317609, 5328600) splitting the river into two unrated flatwater arms; unlabelled tributary (Rivière Hall) joins the northeast arm near (318275, 5328830).",
+      "pt_utm": [
+        318100,
+        5328740
+      ],
+      "sheet": 13,
+      "id": "O13-033"
+    },
+    {
+      "kind": "poi",
+      "label": "Île de la Fourche",
+      "notes": "Named island (burned-in label at 318011, 5328064) splitting the river into two unrated flatwater arms.",
+      "pt_utm": [
+        318580,
+        5328120
+      ],
+      "sheet": 13,
+      "id": "O13-034"
+    },
+    {
+      "kind": "poi",
+      "label": "Île Formento",
+      "notes": "Named island (burned-in label at 318565, 5326526) splitting the river into two unrated flatwater arms just upstream of Le Goéland and km 5.",
+      "pt_utm": [
+        318210,
+        5326730
+      ],
+      "sheet": 13,
+      "id": "O13-035"
+    },
+    {
+      "kind": "poi",
+      "label": "Bonaventure",
+      "notes": "Burned-in village/town label on river-right (north bank) overlooking Île des Près and Havre de Beaubassin.",
+      "pt_utm": [
+        315603,
+        5325352
+      ],
+      "sheet": 13,
+      "id": "O13-036"
+    },
+    {
+      "kind": "poi",
+      "label": "Île Arsenault",
+      "notes": "Named estuary island (burned-in label at 316613, 5324344) in braided flatwater lower channels.",
+      "pt_utm": [
+        316220,
+        5324590
+      ],
+      "sheet": 13,
+      "id": "O13-037"
+    },
+    {
+      "kind": "poi",
+      "label": "Île des Près",
+      "notes": "Named estuary island (burned-in label at 315629, 5324740) in braided flatwater channels entering Havre de Beaubassin.",
+      "pt_utm": [
+        315720,
+        5324500
+      ],
+      "sheet": 13,
+      "id": "O13-038"
+    },
+    {
+      "kind": "poi",
+      "label": "Cullens Brook",
+      "notes": "Burned-in locality/hamlet label on south bank terrace east of the railway line.",
+      "pt_utm": [
+        317467,
+        5324057
+      ],
+      "sheet": 13,
+      "id": "O13-039"
+    }
+  ],
+  "route_arrows": []
+}

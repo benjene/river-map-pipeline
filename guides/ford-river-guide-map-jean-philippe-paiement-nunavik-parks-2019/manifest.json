@@ -1,0 +1,128 @@
+{
+  "datum_hint": "WGS84",
+  "grid_color": "black",
+  "grid_spacing_m": null,
+  "guide_kind": "expedition_river",
+  "guide_slug": "ford-river-guide-map-jean-philippe-paiement-nunavik-parks-2019",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "full",
+  "km_direction": "from_mouth",
+  "legend_summary": "Points of Interest: black airplane silhouette = Seaplane Landing; black tent in white rounded square = Campsite; solid red upward triangle = Scout. Rapid Classification (diagonal-hatched colored polygons filling the river channel, paired with bold text labels): pale light-blue = EV; light cyan-blue = R I; medium cyan-blue = R II; medium blue = R III; dark slate-blue = R II-III; blue-violet = R III-IV; lavender/purple = R IV; violet-magenta = R IV-V; pink-magenta = R V; red = R VI. Other legend items: grey cross (+) = Distance Markers (km); thin grey line = Topographic Contours (10m). Unlisted on-map symbol: red dashed line labeled 'Portage path' = portage trail.",
+  "map_family": "F5_custom_gis_raster",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Ford River",
+    "George River",
+    "Helen Falls",
+    "Lake Qamanialuk",
+    "Parc national Ulittaniujalik",
+    "Kangiqsualujjuaq",
+    "Kuujjuaq"
+  ],
+  "nts_sheets": [],
+  "observed_flow_text": "We estimate the water levels to be average to lower end of the possible flows during the expedition.",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "cover"
+    },
+    {
+      "page": 2,
+      "role": "index_overview"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Critical UTM zone typo on p1: prints 'Map Projection: WGS 84 / UTM zone 12N', but printed coordinates on Map 5 / p7 (358800-359700 E, 6433200-6433800 N) correspond to ~58.02N, 65.38W (Ford/George River, Nunavik) in UTM zone 20N (EPSG:32620), not 12N (which would fall in northern Alberta).",
+    "Variable scale and grid spacing across sheets: Map 5 (p7) has exact 300 m dashed black UTM grid spacing (scale bar 0-200 m), while other sheets use coarser scales/grids (approx. 500 m on Maps 4 & 7, 1000 m on Maps 3, 6 & 8, and 1500-2000 m on Maps 1, 2, 9 & 10); p2 overview has no grid. Read printed full UTM coordinates per sheet instead of assuming constant spacing.",
+    "Mixed page orientations across the PDF: portrait on p1 and p5-p10 (Maps 3-8), landscape on p2, p3-p4 (Maps 1-2), and p11-p12 (Maps 9-10). All maps are north-up.",
+    "Full UTM coordinates with '.000' decimals are printed just inside the top (rotated vertically) and left neatlines; on sheets where the white legend box sits on the left (e.g., p4, p5, p7, p8, p10, p11), lower-left Northing labels are partially or fully occluded by the legend.",
+    "Map 1 (p3) contains an embedded framed detail inset box in the upper right zooming in on a tributary rapid (RIII, RIV-V) and trail near a campsite/seaplane landing, overlapping the main map canvas.",
+    "Legend-vs-label discrepancy on red-hatched rapids: the legend assigns red hatching to R VI and purple hatching to R IV, yet the portaged red-hatched slide polygons on Map 5 (p7) and the top of Map 4 (p6) carry bold text labels reading 'RIV' (likely an author label typo for RVI or mismatched styling). Also, legend order is non-monotonic (R III precedes R II-III).",
+    "Portage trails are drawn as red dashed lines labeled 'Portage path' (e.g., Maps 4 & 5) but are omitted from the legend box.",
+    "Sparse km markers appear only at sheet boundaries (70, 63, 51, 42.4, 39.4, 35, 33, 29.5, 23.5, 13.5, 0) counting upstream from the George River mouth (km 0). The guide maps 70 km total from Lake Qamanialuk to the George River, whereas the catalog lists 51 km (from Sanningajuq to mouth).",
+    "All 12 pages are flattened 300 PPI rasters (0 extracted text characters, 0 vector map layers); NRCan base map omits printed toponymy (only Ford River, George River, and Helen Falls are manually labeled on Map 10). Page 1 combines cover, expedition narrative, and metadata; every river sheet (p3-p12) embeds its own legend box.",
+    "Several river sections split into braided/island channels (e.g., Map 1 outlet, Map 3 Class V rapid on river left of rocky island, Map 4 two-channel Class IV rapid)."
+  ],
+  "survey_date": "July 22 2012 to July 26 2012",
+  "catalog_row": {
+    "guide_slug": "ford-river-guide-map-jean-philippe-paiement-nunavik-parks-2019",
+    "file": "ford-river-guide-map-jean-philippe-paiement-nunavik-parks-2019.pdf",
+    "watershed": "10 - Baie d'Ungava",
+    "river": "Ford",
+    "section": "de la rivière Sanningajuq à l'embouchure (George)",
+    "difficulty": "4 - Advanced",
+    "environment": "A — Sauvage",
+    "length_raw": "51 km",
+    "length_km": "51.0",
+    "author": "Nunavik Parks",
+    "year": "2019",
+    "meta": "Ford River Guide Map Jean-Philippe Paiement / Nunavik Parks 2019",
+    "map": "Ford River Guide Map",
+    "url": "https://cartespleinair.org/cartes/ford-river-guide-map-jean-philippe-paiement-nunavik-parks-2019",
+    "mb": "25.81",
+    "pages": "12",
+    "pages_with_large_raster": "12",
+    "vector_map_pages": "0",
+    "total_images": "12",
+    "median_raster_ppi": "300.0",
+    "max_raster_px": "2550x3300",
+    "text_chars": "0",
+    "map_page_text_median": "0",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "72.0",
+    "sample_blue_frac": "0.0862",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "",
+    "rapid_grade_tokens": "0",
+    "auto_family": "F5_custom_gis_raster",
+    "guide_kind": "expedition_river",
+    "wave": "wave_4_northern_bw_topo"
+  }
+}

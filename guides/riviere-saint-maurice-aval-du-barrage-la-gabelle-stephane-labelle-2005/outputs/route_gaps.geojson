@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "route_gaps",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","gap_id":"G01","after_segment_id":"S01","before_segment_id":"S02","reason":"unclear_alternate_paths","approx_length_m":2815.9,"note":"[round1:strip_009] Major ambiguous river bifurcation at the large golf-course island nose near (688685, 5137592): the river splits into two equally wide, open navigable arms—a ~250-300 m north arm heading ENE and a ~220-260 m south arm heading SE—with zero markers (no rapid, km marker, or guide route arrow) indicating which arm is the paddled route. The cyan line guesses the south arm; insert a route gap from the split onset at (688441, 5137580) to the strip exit at (689283, 5136878)."},"geometry":{"type":"LineString","coordinates":[[-72.549954679856668,46.365679370856768],[-72.529338538148878,46.347303604399421]]}}
+]
+}

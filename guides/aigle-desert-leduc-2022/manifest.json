@@ -1,0 +1,121 @@
+{
+  "datum_hint": "unknown",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "aigle-desert-leduc-2022",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "two_digit_only",
+  "km_direction": "from_mouth",
+  "legend_summary": "Access: black square with white canoe-carry icon = vehicle/train access; black square with white floatplane icon = floatplane access. Rapids/obstacles: EV = eau-vive (swifts); R1-R6 = rapid difficulty class (R2-3 between classes, R2+3 uneven difficulty, R? unrated on p7); S2-S6 = ledge/drop; C/Chute = waterfall (e.g., Chute-2m); K/Cascade = cascade; P <dist> à G/D = portage distance & river left/right; B.C./BC = beaver dam; Barrage + cross-ticks on p8 = dam; EH on rapid labels = high water. Campsites: white outlined triangle with size (1-5 tents or G group) + quality (A excellent to E poor) and optional 'plage' text; empty triangle = unknown rating; dashed triangle = potential site (~1h clearing); triangle with '?' = uncertain existence; EB under triangle = low water only, EH = usable even at high water/flood; black square with white tent (and optional '$' on p8) = organized/possibly paid campground. Distance: white black-outlined oval with '<N> km' every 4 km.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Maniwaki",
+    "Rivière Désert",
+    "Lac Pocknock",
+    "Pont de l'Aigle",
+    "Rivière de l'Aigle",
+    "Lac Conway",
+    "Lac Harry",
+    "Rivière du Hibou",
+    "Lac de la Mer Bleue",
+    "Lac Patterson"
+  ],
+  "nts_sheets": [
+    "31K/01",
+    "31K/08",
+    "31J/08"
+  ],
+  "observed_flow_text": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "legend"
+    },
+    {
+      "page": 4,
+      "role": "access_map"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "River sheets are ordered in reverse (downstream to upstream): p5=Carte 5 de 5, p6=Carte 4 de 5, p7=Carte 3 de 5, p8=Carte 2 de 5, p9=Carte 1 de 5.",
+    "Mixed sheet rotations across river pages: p5 is rotated 90° CCW (North points LEFT), p6 is rotated 180° (North points DOWN, base map and some Aigle km labels upside down while Désert labels are upright and 0/4 km are sideways), p7 and p8 are North-up (0°), p9 is rotated 90° CW (North points RIGHT).",
+    "Covers two sequential rivers with separate km-from-mouth scales (plus tributary Rivière du Hibou with Barrage/R1-R5 rapids on p8): Rivière de l'Aigle runs 68 km down to 0 km at its confluence on p6, where numbering resets to ~20 km on Rivière Désert down to 0 km at Maniwaki on p5 (catalog row only lists the ~21 km Désert segment). Both 8 km and 12 km appear twice on p6 (once per river).",
+    "Callout on p7 warns that meanders at km 20, 18, 11.5, and 7.5 on Rivière de l'Aigle were cut off by erosion (délaissés) after the 1990 base topo publication; the author manually edited the raster channel and recalculated km marks, so channel geometry diverges from legacy 1990 NTS hydrography.",
+    "Upstream reach above km 61 on p9 (Carte 1 de 5) is marked 'NON RELEVÉ' (not surveyed for rapids/camps, though 64 km and 68 km ovals are shown).",
+    "Cropped imperial-contour (50 ft) 1:50,000 NTS sheets (1990 edition cited on p7) with collars removed and no explicit datum statement—likely NAD27, verify NAD27 vs NAD83 during georeferencing. Only p7 shows both easting (05-14) and northing (32-42) two-digit blue grid labels; p5 (18-23, 28-30), p8 (18-30), and p9 (09-18) show only one axis; p6 shows no printed grid labels inside its frame.",
+    "Page 4 (Accès Routier) is a lower-resolution (100 ppi) cropped 1:250,000 colour NTS sheet with 10 km blue grid and burned-in black access routes.",
+    "Substantial overlap between adjacent river sheets (e.g., Désert km 16-8 on p5 & p6; Aigle km 12 on p6 & p7; km 36 on p7 & p8). Only sheet title boxes and narrative callout text boxes are PDF text; all map marks are burned into the 300-ppi raster images."
+  ],
+  "survey_date": "19-20 mai 2004; 14-18 août 2006; 6-10 août 2007 (édition 2022)",
+  "catalog_row": {
+    "guide_slug": "aigle-desert-leduc-2022",
+    "file": "aigle-desert-leduc-2022.pdf",
+    "watershed": "04 - Outaouais et Montréal",
+    "river": "Désert",
+    "section": "en aval de \"Pont de l'aigle\" (la confluence avec la rivière de l'AIgle)",
+    "difficulty": "1 - Beginner",
+    "environment": "B — Mixte",
+    "length_raw": "21 km",
+    "length_km": "21.0",
+    "author": "Charles Leduc",
+    "year": "2022",
+    "meta": "Aigle-Désert Leduc 2022",
+    "map": "Aigle-Désert",
+    "url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+    "mb": "2.16",
+    "pages": "9",
+    "pages_with_large_raster": "9",
+    "vector_map_pages": "0",
+    "total_images": "117",
+    "median_raster_ppi": "282.4",
+    "max_raster_px": "2400x3150",
+    "text_chars": "16075",
+    "map_page_text_median": "362",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "38.0",
+    "sample_blue_frac": "0.0753",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "31J/08;31K/01;31K/08",
+    "rapid_grade_tokens": "19",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_3_leduc_faubert"
+  }
+}

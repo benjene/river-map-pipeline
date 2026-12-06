@@ -1,0 +1,161 @@
+{
+  "datum_hint": "unknown",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "riviere-megiscane-08-abitibi-pierre-clermont-2026",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "two_digit_only",
+  "km_direction": "from_mouth",
+  "legend_summary": "Accès: black square with white paddler = véhicule ou train access; black square with white floatplane = hydravion access. Rapides: EV = eau-vive; R1..R6 = rapid difficulty class; R2-3 = between two classes; R2+3 = uneven difficulty class; S2..S6 = ledge (seuil) with class; C/Chute = falls; K/Cascade = cascade; P 250m à G (or à D) = portage with distance and left/right bank. Campings: solid triangle with size (1-5 tents or G group) + quality (A excellent to E médiocre) and optional 'plage' label; empty triangle = unrated campsite; dashed triangle = potential campsite needing clearing; triangle with '?' = uncertain existence; triangle with EB/EH = low-water-only (EB) vs available even at high water/flood (EH); black square with white tent = organized/possibly paid campground. Additional map marks: white ovals = 5 km markers from mouth; black arrows = flow/route direction; BC = barrage de castors (beaver dam) on upper sheets.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Mégiscane",
+    "Lac Parent",
+    "Senneterre",
+    "Rivière Attic",
+    "Lac Faillon",
+    "Rivière Bastien",
+    "Ruisseau Aimé",
+    "Lac Berthelot",
+    "Rivière Kekek",
+    "Lac du Poète"
+  ],
+  "nts_sheets": [
+    "32B/06",
+    "32B/11",
+    "32B/12",
+    "32B/05",
+    "32C/09",
+    "32C/08",
+    "32C/07",
+    "32C/02",
+    "32C/06"
+  ],
+  "observed_flow_text": "niveau d'eau moyen (17-24 juillet 1983); 250 à 350 m³/s sur la rivière Bell (été 2015, station CEHQ 080707); débit moyen de 1417 m³/s sur la rivière Bell (28 mai au 11 juin 2019)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "legend"
+    },
+    {
+      "page": 3,
+      "role": "index_overview"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    },
+    {
+      "page": 9,
+      "role": "river_sheet"
+    },
+    {
+      "page": 10,
+      "role": "river_sheet"
+    },
+    {
+      "page": 11,
+      "role": "river_sheet"
+    },
+    {
+      "page": 12,
+      "role": "river_sheet"
+    },
+    {
+      "page": 13,
+      "role": "river_sheet"
+    },
+    {
+      "page": 14,
+      "role": "river_sheet"
+    },
+    {
+      "page": 15,
+      "role": "river_sheet"
+    },
+    {
+      "page": 16,
+      "role": "river_sheet"
+    },
+    {
+      "page": 17,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Reverse sheet ordering in PDF: p4 is Carte 14 de 14 (mouth at Lac Parent, km 0) running upstream to p17 Carte 1 de 14 (Barrage Mégiscane / Lac du Poète, km 228).",
+    "Mixed page orientations: p3, p6, p7, p8, p10, p15 are landscape; remaining pages are portrait.",
+    "Varied map rotations including 180° inverted sheets: North UP on p4, p5, p6, p17; rotated 90° clockwise (North RIGHT) on p7, p9, p11, p12, p13, p14, p15, p16; rotated 180° (North DOWN) on p8 (Carte 10) and p10 (Carte 8).",
+    "Scale change on two sheets: p14 (Carte 4 de 14) and p15 (Carte 3 de 14) are printed at 1:100,000 scale (stated in title box) rather than 1:50,000, while retaining the 1 km blue UTM grid.",
+    "Embedded enlarged inset map on p5 (Carte 13 de 14) on the right side detailing VIA Rail Station Mégiscane, linked by leader arrow to a grey shaded source rectangle on the main map.",
+    "Greyed-out tributary reference box for Rivière Attic overlaid on p7 (Carte 11 de 14); large white text callout boxes overlaid on p5, p8, p11, p16, and p17 (including 90°-rotated vertical text boxes on p16–p17).",
+    "Catalog vs PDF coverage mismatch: catalog lists 124 km (lac du Poète au lac Girouard, 2 - Novice), whereas the 2026 PDF covers the full 228 km from Barrage Mégiscane to Lac Parent (232 km to Camping Charles, 243 km to Senneterre), rated RIII (5).",
+    "Cropped NTS collars with no printed datum across 9 stitched 1:50,000 sheets; p9 (32C/07) shows 50-ft imperial contours (1200–1600 ft) and pale blue 1 km UTM grid with MGRS square 'UJ' (Zone 18U), suggesting legacy NAD27 or CanMatrix editions — verify NAD27 vs NAD83 shift during georeferencing.",
+    "Heavy dark straight Quebec township (canton) boundary lines cross p5–p8, p10, and p12–p17; downstream grid/seam detectors should not confuse them with UTM grid lines.",
+    "Complex multi-island lake sections (Lac Berthelot, Lac Achepabanca, Lac Mégiscane, Lac du Poète) on p12–p17, an alternate blue-arrowed channel loop around km 215–220 (overlapping p16–p17), and hydro diversion junctions (Barrage Mégiscane, Dérivation Rivière Suzie, Rivière Mégiscane 05 Mauricie) shown on p17."
+  ],
+  "survey_date": "17-24 juillet 1983 (Pierre Clermont); relevés/mises à jour été 2009 (Paul Gratton), 2015-2020 (contributeurs), juillet 2024 (Louis Pelletier); édition 2026",
+  "catalog_row": {
+    "guide_slug": "riviere-megiscane-08-abitibi-pierre-clermont-2026",
+    "file": "riviere-megiscane-08-abitibi-pierre-clermont-2026.pdf",
+    "watershed": "08 - Baies de Hannah et de Rupert",
+    "river": "Mégiscane",
+    "section": "du lac du Poète au lac Girouard",
+    "difficulty": "2 - Novice",
+    "environment": "A — Sauvage",
+    "length_raw": "124 km",
+    "length_km": "124.0",
+    "author": "Pierre Clermont",
+    "year": "2026",
+    "meta": "Rivière Mégiscane 08 (Abitibi) Pierre Clermont 2026 New",
+    "map": "Rivière Mégiscane 08 (Abitibi)",
+    "url": "https://cartespleinair.org/cartes/riviere-megiscane-08-abitibi-pierre-clermont-2026",
+    "mb": "8.52",
+    "pages": "17",
+    "pages_with_large_raster": "17",
+    "vector_map_pages": "0",
+    "total_images": "391",
+    "median_raster_ppi": "376.5",
+    "max_raster_px": "3200x4200",
+    "text_chars": "8321",
+    "map_page_text_median": "32",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "39.0",
+    "sample_blue_frac": "0.2493",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "32B/05;32B/06;32B/11;32B/12;32C/02;32C/06;32C/07;32C/08;32C/09",
+    "rapid_grade_tokens": "15",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "expedition_river",
+    "wave": "wave_5_other_whitewater"
+  }
+}

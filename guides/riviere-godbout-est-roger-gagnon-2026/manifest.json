@@ -1,0 +1,118 @@
+{
+  "datum_hint": "NAD27",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "boxed_inside",
+  "km_direction": "from_mouth",
+  "legend_summary": "Rapids & hazards: EV (eau-vive), R1-R6 (rapid class), R2-3 (between classes), R2+3 (uneven classes), S2-S6 (seuil/ledge; S1 also used on p6), C/Chute (waterfall), K/Cascade (cascade), P <dist>m à G/D (portage length & bank; also cord. à dr./g. for lining, Embâcle for logjam), B.C./BC (beaver dam), R1 m./Maigre (shallow rapid). Camps: open triangle with size (1-5 tents or G group) + quality (A-E) and optional 'plage'; empty triangle = unrated camp. Additional map symbols (unlisted on p2): oval km markers (every 5 km), black arrow + bar (flow/travel direction & sheet break), solid black house/cabin icon, red line (access road), dashed black line (portage).",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Lac Sainte-Anne",
+    "Rivière Godbout Est",
+    "Rivière Godbout",
+    "Rivière Beauzèle",
+    "Lac Amariton",
+    "Lac de l'Île",
+    "Digue sud-est du lac Sainte-Anne",
+    "Barrage Toulnustouc",
+    "Rivière Toulnustouc"
+  ],
+  "nts_sheets": [
+    "22K/01",
+    "22F/16",
+    "22J/04",
+    "22G/13",
+    "22G/12"
+  ],
+  "observed_flow_text": "Niveau : haut (relevé du 30 mai au 4 juin 2026, p. 2); débit navigable recommandé (p. 1) : 70 m3/s à la station de la rivière Godbout pour le canot, environ 100 m3/s préférable pour descendre tous les R4",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "legend"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Mixed per-sheet base-map rotations to keep travel direction bottom-to-top: p3 (Sheet 1) is North-up (0°), p4 (Sheet 2) is rotated 90° CCW (East-up / North-left), and p5-p8 (Sheets 3-6) are rotated 180° (South-up / East-left). Declination diagrams and boxed full UTM coordinates rotate with the base map (90° CCW on p4, upside-down 180° on p5-p8), whereas author annotations, title boxes, and km ovals are upright.",
+    "All 6 map sheets explicitly specify UTM 19U NAD27 in rasterized title boxes (zero PDF text layer on map pages); vintage 1:50,000 NTS base maps with contours in feet (e.g. 22J/4 with 1979 declination diagram).",
+    "Unlike older B&W Roger Gagnon guides (F4_bw_topo_scan), this 2026 edition uses colour 1:50,000 NTS scans with a pale blue 1 km UTM grid (Sheet 2 / p4 appears slightly muted/desaturated).",
+    "Visible NTS sheet-stitching seams with 2-digit grid numbers on p4 and p6, plus original NTS neatline collar bars with upside-down 2-digit UTM numbers at top of p7 and bottom of p8.",
+    "First 3 map sheets (p3-p5, km 132 to km 92) cover 42 km of flatwater reservoir paddling across Lac Sainte-Anne before a 300 m portage over Digue sud-est into Rivière Godbout Est; sheet 6 (p8) ends at km 50 at the Rivière Godbout confluence ('Suite sur le relevé de la rivière Godbout').",
+    "Solid black cabin/house silhouettes with leader arrows (p3, p4, p5, p7) and red access roads (p3, p5, including 'Route Hydro-Québec non accessible') are not listed in the p2 legend.",
+    "Page 1 combines title header, regional overview locator map, narrative description, technical specs, portage/camp notes, and access/shuttle text with no separate cover page.",
+    "Page 2 prints single-digit NTS sheet IDs ('22K/1', '22J/4') without leading zeros, causing automated 2-digit NTS regexes to miss them."
+  ],
+  "survey_date": "30 mai au 4 juin 2026",
+  "catalog_row": {
+    "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+    "file": "riviere-godbout-est-roger-gagnon-2026.pdf",
+    "watershed": "07 - Saint-Laurent nord-est",
+    "river": "Godbout Est",
+    "section": "de la digue sud-est du lac Sainte-Anne au confluent de la rivière Godbout",
+    "difficulty": "3 - Intermediate",
+    "environment": "A — Sauvage",
+    "length_raw": "43 km",
+    "length_km": "43.0",
+    "author": "Roger Gagnon",
+    "year": "2026",
+    "meta": "Rivière Godbout Est Roger Gagnon 2026 New",
+    "map": "Rivière Godbout Est",
+    "url": "https://cartespleinair.org/cartes/riviere-godbout-est-roger-gagnon-2026",
+    "mb": "5.37",
+    "pages": "8",
+    "pages_with_large_raster": "8",
+    "vector_map_pages": "0",
+    "total_images": "72",
+    "median_raster_ppi": "282.5",
+    "max_raster_px": "2401x3151",
+    "text_chars": "5274",
+    "map_page_text_median": "0",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "30.0",
+    "sample_blue_frac": "0.0128",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "22F/16;22G/12;22G/13",
+    "rapid_grade_tokens": "19",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_4_northern_bw_topo"
+  }
+}

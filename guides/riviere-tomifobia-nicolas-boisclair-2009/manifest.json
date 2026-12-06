@@ -1,0 +1,100 @@
+{
+  "datum_hint": "unknown",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "two_digit_only",
+  "km_direction": "from_mouth",
+  "legend_summary": "No explicit legend table is printed in the PDF; standard Cartes Plein Air / FQCK symbology is used on the river sheets: black-outlined white ovals with leader lines mark 5 km distance intervals from the mouth (0 km to 40 km); black rounded-square icons with a white canoe-portager silhouette mark road access / put-in and take-out points; white triangles with 'GC' inside mark large campsites (grand campement); bold black text with leader lines or brackets denotes water grades ('EV' swift water, 'EV-R1', 'R1', 'R2', 'R2-3', 'R3' rapids, 'S3' class III ledge); thick short bars across the channel with labels mark 'Chute' (15 m waterfall at Tomifobia) and 'barrage' (dam at Comestock Corners); white boxed labels flag hazards and unmapped reaches ('DANGER', 'NON RELEVÉ', 'canyon - suite de cascades', plus revision note boxes 'Canyon : non relevé' and 'R3 : Sous le pont de la piste cyclable'). Portages are described in page 1 text rather than drawn with portage arrows.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Tomifobia",
+    "Lac Massawippi",
+    "Lac Crystal",
+    "Ruisseau Sleeper",
+    "Ruisseau Ticehurst",
+    "Ruisseau Hale",
+    "Rock Island",
+    "Beebe Plain",
+    "Tomifobia",
+    "Ayer's Cliff"
+  ],
+  "nts_sheets": [
+    "31H/01"
+  ],
+  "observed_flow_text": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "access_map"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Mixed river-sheet orientations: page 3 (Carte 1 de 2) is landscape while page 4 (Carte 2 de 2) is portrait, though both are north-up.",
+    "Only partial two-digit interior UTM grid labels are visible (blue northings 87-97 near the left edge of page 3; a horizontal row of blue two-digit eastings across lower-middle page 4), with no UTM zone or datum stated anywhere in the guide.",
+    "The blue UTM grid lines tilt ~2 degrees clockwise relative to the page vertical (grid convergence), while the north arrow points straight up.",
+    "Sheets 1 and 2 overlap near Ticehurst Corners (~km 19), duplicating the same 'GC' campsite triangle at the top of page 3 and the bottom of page 4.",
+    "Two reaches on page 3 are explicitly unsurveyed ('NON RELEVÉ' upstream of the km 40 put-in and 'canyon - suite de cascades' / 'Canyon : non relevé' between Route 247 and Beebe Plain), plus 'DANGER' at the Rock Island hydroelectric falls.",
+    "Between km ~36 and km ~31 (Rock Island to Beebe Plain), the river follows/straddles the Canada-US (Quebec-Vermont) border along the bottom edge of page 3.",
+    "Primary river annotations are burned into the raster images, while title blocks, NRCan copyright boxes, and two Sept 2008 revision callouts on page 3 ('Canyon : non relevé', 'R3 : Sous le pont de la piste cyclable') are overlaid PDF text boxes.",
+    "No printed legend box appears anywhere in the PDF.",
+    "Total mapped river distance is 40 km (km 40 to km 0), whereas the catalog row lists 30 km (Beebe Plain section, km 30 to km 0); page 1 text spells 'lac Massawipi' while the maps print 'Lac Massawippi'."
+  ],
+  "survey_date": "29 avril et 1 mai 2005",
+  "catalog_row": {
+    "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+    "file": "riviere-tomifobia-nicolas-boisclair-2009.pdf",
+    "watershed": "03 - Saint-Laurent sud-ouest",
+    "river": "Tomifobia",
+    "section": "Beebe Plain",
+    "difficulty": "3 - Intermediate",
+    "environment": "C — Civilised",
+    "length_raw": "30 km",
+    "length_km": "30.0",
+    "author": "Nicolas Boisclair",
+    "year": "2009",
+    "meta": "Rivière Tomifobia Nicolas Boisclair 2009",
+    "map": "Rivière Tomifobia",
+    "url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+    "mb": "0.99",
+    "pages": "4",
+    "pages_with_large_raster": "3",
+    "vector_map_pages": "0",
+    "total_images": "3",
+    "median_raster_ppi": "141.2",
+    "max_raster_px": "1575x1200",
+    "text_chars": "5454",
+    "map_page_text_median": "156",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "74.0",
+    "sample_blue_frac": "0.0478",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "1:50000",
+    "nts_sheets": "31H/01",
+    "rapid_grade_tokens": "11",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_4_northern_bw_topo"
+  }
+}

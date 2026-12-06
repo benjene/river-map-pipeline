@@ -1,0 +1,9 @@
+[
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5-10 m) across center and all four corners. Riviere Noire meanders, islands, and rapids align tightly with bright cyan Toporama shorelines from Roxton Falls (NW) through the 75 km bends (center) to Bethanie/S5 and Boscobel (SE). Tributaries (Cours d'eau Bernier, Lambert, Saint-Onge, Demers, Hudo), small ponds near Colline Davidson (NE), and orange topo roads/bridges match satellite imagery seamlessly to all map edges with no datum shift, seam, or corner skew.",
+    "sheet": 1,
+    "status": "pass"
+  }
+]

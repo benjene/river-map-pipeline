@@ -1,0 +1,16 @@
+[
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "All four corners and center align cleanly within ~5\u201310 m (<1 px at ~12 m/px) against cyan Toporama hydrography and ESRI satellite imagery: Lac Crystal and Highway 55 (center), \u00c9tang Peasley, small ponds, Fairfax, and Ruisseau Bell (NE), Rivi\u00e8re Tomifobia meanders and tributaries around Ticehurst Corners/Chute/Tomifobia (NW), the Beebe horseshoe bend, Beebe Junction, and Stanstead Plain/border reach (SW), and the Judd's Mills reach, far-east river loop, and Ruisseau Batchelder (SE). No NAD27 shift, km offset, paste seam, or corner distortion detected.",
+    "sheet": 1,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10\u201315 m) across all four corners and center. NE: cyan Toporama shorelines match Lac Massawippi bays/headlands (Pointe Sunset, Baie Ronde, Anse Ripple Cove, Baie Slack, Baie Bacon, Baie Turner, Pointe Murray) precisely. NW: Autoroute 55 aligns seamlessly with satellite imagery at the north margin, and Ruisseau Bunker/tributaries and small ponds near Baie Cross match topo hydrography. Center: Rivi\u00e8re Tomifobia meanders (Ayer's Cliff, 5 km, 10 km) and Barrage de la Chute Burroughs reservoir align tightly. SW: Rivi\u00e8re Tomifobia past 15 km, Boynton, EV, and Tirehurst Corners plus Autoroute 55 at the south margin match cleanly. SE: streams, small pond at Stanstead-Est, Cassville/Fairfax tributaries, and satellite field/road transitions align without skew, seam, or datum shift.",
+    "sheet": 2,
+    "status": "pass"
+  }
+]

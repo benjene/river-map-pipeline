@@ -1,0 +1,16 @@
+[
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean alignment (<10-15 m) across all four corners and center. Riviere Saint-Maurice banks, bends, coves, Pointe a la Hache straight tributary, Lac Saint-Michel, and eastern/western creeks match bright cyan Toporama hydrography tightly. Autoroute 55, Exit 196 interchange, Lavoie and Le Fief roads, and the N-S powerline corridor align seamlessly with ESRI satellite imagery including across the south and east map borders. No datum shift, seam split, or corner skew detected.",
+    "sheet": 1,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "All four corners and center align tightly (~5-15 m, within ~1 px at ~11.6 m/px) with both ESRI satellite imagery and cyan Toporama hydrography. NW (Autoroute 40, crossroads, industrial buildings), SW (Autoroute 40/55 cloverleaf interchange ramps and neatline road continuations), center (Centre Les Rivi\u00e8res footprint, urban grid, Rivi\u00e8re Milette), NE (Saint-Maurice River banks, Pont Radisson highway and rail bridges), E/SE (Pont Duplessis, \u00cele Saint-Christophe, \u00cele de Sable, \u00cele Saint-Quentin, Hippodrome 3R oval, and St. Lawrence River waterfront) show no datum shift, seam split, or corner scale/rotation drift.",
+    "sheet": 2,
+    "status": "pass"
+  }
+]

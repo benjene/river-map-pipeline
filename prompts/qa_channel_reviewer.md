@@ -26,6 +26,7 @@ Each PNG shows a **1.5 km stretch of river**, north-up, side by side:
 
 ## Output Rules
 - **Always report exact UTM `(E, N)` coordinates** (not vague prose like "a bit left of the bend").
+- **Efficiency rule:** Read all strip images directly with `read_file` and compute UTM coordinates mentally from the header `TL=(E0,N0)` and `m/px`. **Do NOT write Python scripts or run shell commands**—complete your review and call `finish` in 1–3 turns.
 - Rate severity honestly:
   - `high`: Line crosses dry land, forest, island, dry sandbar, dry rock shelf, wrong rated arm, or guesses through a major ambiguous split.
   - `medium`: Noticeable bank-hugging (> 30% of river width off-center on clear water), minor hook, or skirts whitewater tongue.

@@ -1,0 +1,727 @@
+{
+  "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+  "epsg": 26919,
+  "counts": {
+    "rapids": 19,
+    "km_markers": 5,
+    "camps": 0,
+    "portages": 0,
+    "access_points": 4,
+    "pois_hazards": 7,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: Single-sheet guide map (PDF p. 3, EPSG:26919) covering the lower Rivière Beaurivage (flowing south-to-north from km 8 / Parc Ludger Bastien put-in to km 0 confluence) and 1.7 km downstream on Rivière Chaudière to the take-out above the railway bridge (and extending past Chute Chaudière). White highway ovals ('20' at [322600, 5173000] and [326380, 5177200]; '73' at [327800, 5170800]) and the north arrow at [322750, 5176350] are cartographic elements, not km markers or route arrows. Three identical black tent icons at [323980, 5174670] (Coteau Chevreuil), [326210, 5170460] (near km 4), and [328390, 5170440] (Breakeyville) are 1:50k NTS topographic basemap campground symbols, not burned-in paddling camp annotations. No 'P' portage symbol or dashed portage trail is drawn on the map despite the narrative fiche technique noting 'Portage: 1' (corresponding to K-4m / Moulin Gosselin where the map displays 'Danger cordelle à gauche'). Note that the shared leader vertex between the lower-Beaurivage/confluence R1 and the first Chaudière R2 terminates at [325640, 5173760], slightly (~40–80 m) west of the Chaudière left shoreline near [325750, 5173760]."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Swift section between 6 km and 5 km; bracketed by two leader lines.",
+      "center_utm": [
+        324960,
+        5169670
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          324870,
+          5169500
+        ],
+        [
+          325040,
+          5169840
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 1,
+      "anchor_utm": [
+        324955.0,
+        5169670.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Bracketed by two leader lines upstream of 4 km.",
+      "center_utm": [
+        325600,
+        5170330
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          325450,
+          5170320
+        ],
+        [
+          325760,
+          5170340
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        325605.0,
+        5170330.0
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Upstream leader meets 4 km marker at [326100, 5170350]; downstream leader hits bend at [326830, 5170740].",
+      "center_utm": [
+        326480,
+        5170520
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326110,
+          5170350
+        ],
+        [
+          326830,
+          5170740
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 1,
+      "anchor_utm": [
+        326470.0,
+        5170545.0
+      ],
+      "id": "R01-003"
+    },
+    {
+      "bank_notes": "Downstream leader shares river vertex at [327070, 5171200] with next EV upstream leader.",
+      "center_utm": [
+        327050,
+        5171075
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          327020,
+          5170950
+        ],
+        [
+          327070,
+          5171200
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        327045.0,
+        5171075.0
+      ],
+      "id": "R01-004"
+    },
+    {
+      "bank_notes": "Upstream leader meets preceding R1 at [327070, 5171200]; downstream leader hits river just below N 5171500.",
+      "center_utm": [
+        327120,
+        5171330
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          327070,
+          5171200
+        ],
+        [
+          327170,
+          5171460
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 1,
+      "anchor_utm": [
+        327120.0,
+        5171330.0
+      ],
+      "id": "R01-005"
+    },
+    {
+      "bank_notes": "Spans from [327140, 5171510] to immediately upstream of K-4m bar at [326960, 5171940], encompassing the S3 ledge and 2 km marker.",
+      "center_utm": [
+        327040,
+        5171720
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          327140,
+          5171510
+        ],
+        [
+          326960,
+          5171940
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        327050.0,
+        5171725.0
+      ],
+      "id": "R01-006"
+    },
+    {
+      "bank_notes": "Ledge inside the R2 stretch near 2 km; two parallel cross-river black bars drawn on the water at [327060, 5171650] and [327030, 5171700], with bent leader from 'S3' pointing to the upper bar.",
+      "center_utm": [
+        327045,
+        5171675
+      ],
+      "grade": "S3",
+      "hatch_pts_utm": [
+        [
+          327060,
+          5171650
+        ],
+        [
+          327030,
+          5171700
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          327030,
+          5171710
+        ]
+      ],
+      "raw_label": "S3",
+      "sheet": 1,
+      "anchor_utm": [
+        327045.0,
+        5171675.0
+      ],
+      "id": "R01-007"
+    },
+    {
+      "bank_notes": "4 m drop height (narrative fiche technique lists K-5m and Portage: 1); thick black cross-river crest bar at Moulin Gosselin; boxed warning 'Danger cordelle à gauche' beside label.",
+      "center_utm": [
+        326970,
+        5171970
+      ],
+      "grade": "K",
+      "hatch_pts_utm": [
+        [
+          326970,
+          5171970
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326980,
+          5171970
+        ]
+      ],
+      "raw_label": "K-4m",
+      "sheet": 1,
+      "anchor_utm": [
+        326970.0,
+        5171970.0
+      ],
+      "id": "R01-008"
+    },
+    {
+      "bank_notes": "Immediately downstream of K-4m cascade at Moulin Gosselin; downstream leader meets next R2 upstream leader at [326910, 5172095].",
+      "center_utm": [
+        326935,
+        5172055
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326960,
+          5172020
+        ],
+        [
+          326910,
+          5172090
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        326935.0,
+        5172055.0
+      ],
+      "id": "R01-009"
+    },
+    {
+      "bank_notes": "Short rapid between the two R3 drops downstream of Moulin Gosselin.",
+      "center_utm": [
+        326885,
+        5172140
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326900,
+          5172100
+        ],
+        [
+          326870,
+          5172180
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        326885.0,
+        5172140.0
+      ],
+      "id": "R01-010"
+    },
+    {
+      "bank_notes": "Boxed note 'Vagues à surf' immediately right of label; ends at the sharp westward bend where 'plage à eau basse' is marked.",
+      "center_utm": [
+        326845,
+        5172240
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326860,
+          5172200
+        ],
+        [
+          326830,
+          5172280
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        326845.0,
+        5172240.0
+      ],
+      "id": "R01-011"
+    },
+    {
+      "bank_notes": "Follows the sharp westward-then-northward meander bend; upstream leader routes around the south side of the bend via elbow [326510, 5172250] to [326810, 5172280]; downstream leader meets next R1 at [326660, 5172515].",
+      "center_utm": [
+        326610,
+        5172370
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326810,
+          5172280
+        ],
+        [
+          326660,
+          5172510
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        326735.0,
+        5172395.0
+      ],
+      "id": "R01-012"
+    },
+    {
+      "bank_notes": "Shares upstream vertex [326660, 5172520] with preceding R2 and downstream vertex [326735, 5172860] with following R3.",
+      "center_utm": [
+        326720,
+        5172690
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326660,
+          5172520
+        ],
+        [
+          326730,
+          5172860
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        326695.0,
+        5172690.0
+      ],
+      "id": "R01-013"
+    },
+    {
+      "bank_notes": "Short R3 on lower Beaurivage ~500 m upstream of the Chaudière confluence; shares upstream vertex with R1 and downstream vertex [326735, 5172985] with following R1.",
+      "center_utm": [
+        326740,
+        5172920
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326740,
+          5172860
+        ],
+        [
+          326740,
+          5172980
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        326740.0,
+        5172920.0
+      ],
+      "id": "R01-014"
+    },
+    {
+      "bank_notes": "Spans lower Beaurivage across the 0 km confluence onto Rivière Chaudière; downstream leader meets R2 upstream leader at vertex [325640, 5173760], ~40–80 m west of the Chaudière left bank near [325750, 5173760].",
+      "center_utm": [
+        326350,
+        5173470
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          326730,
+          5172990
+        ],
+        [
+          325640,
+          5173760
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        326185.0,
+        5173375.0
+      ],
+      "id": "R01-015"
+    },
+    {
+      "bank_notes": "On Rivière Chaudière; upstream leader meets preceding R1 leader at vertex [325640, 5173760] (~40–80 m west of Chaudière left bank near [325750, 5173760]); downstream leader meets following R1 at [325830, 5174200].",
+      "center_utm": [
+        325790,
+        5173980
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          325640,
+          5173760
+        ],
+        [
+          325830,
+          5174200
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        325735.0,
+        5173980.0
+      ],
+      "id": "R01-016"
+    },
+    {
+      "bank_notes": "On Rivière Chaudière from [325830, 5174200] down to the take-out at [325660, 5174610] just upstream of the railway bridge.",
+      "center_utm": [
+        325880,
+        5174410
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          325830,
+          5174200
+        ],
+        [
+          325660,
+          5174610
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        325745.0,
+        5174405.0
+      ],
+      "id": "R01-017"
+    },
+    {
+      "bank_notes": "On Rivière Chaudière downstream of the recommended take-out, passing under the railway bridge.",
+      "center_utm": [
+        325720,
+        5174840
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          325660,
+          5174610
+        ],
+        [
+          325680,
+          5175080
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        325670.0,
+        5174845.0
+      ],
+      "id": "R01-018"
+    },
+    {
+      "bank_notes": "Major waterfall/dam crest (~35 m) across Rivière Chaudière downstream of the take-out; crisp black line across river channel from [325520, 5175950] to [325690, 5175990].",
+      "center_utm": [
+        325600,
+        5175970
+      ],
+      "grade": "C",
+      "hatch_pts_utm": [
+        [
+          325600,
+          5175970
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          325590,
+          5175970
+        ]
+      ],
+      "raw_label": "Chute Chaudière",
+      "sheet": 1,
+      "anchor_utm": [
+        325600.0,
+        5175970.0
+      ],
+      "id": "R01-019"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 8,
+      "pt_utm": [
+        323100,
+        5168660
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 6,
+      "pt_utm": [
+        324480,
+        5169390
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 4,
+      "pt_utm": [
+        326100,
+        5170350
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 2,
+      "pt_utm": [
+        327060,
+        5171650
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        326350,
+        5173470
+      ],
+      "sheet": 1
+    }
+  ],
+  "camps": [],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "put_in",
+      "name": "Mise à l'eau - Parc Ludger Bastien",
+      "notes": "Black square with white canoe/paddler icon and boxed label 'Mise à l'eau Parc Ludger Bastien'; leader points to river at E 324190, N 5168990 (9 rue du Pont, St-Étienne de Lauzon, just downstream of Pont Larochelle).",
+      "pt_utm": [
+        324190,
+        5168990
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "take_out",
+      "name": "Point de sortie - Station de pompage (St-Rédempteur)",
+      "notes": "Black square with white canoe/paddler icon on left side of Rivière Chaudière (icon centered at E 324680, N 5174680); leader points to left bank at E 325660, N 5174610 immediately upstream of the railway bridge (narrative: station de pompage, 85A rue du Grand-Tronc, St-Rédempteur). Also connected by a vertical line down to the 'Basse Beaurivage' summary box.",
+      "pt_utm": [
+        325660,
+        5174610
+      ],
+      "sheet": 1,
+      "id": "A01-002"
+    },
+    {
+      "kind": "bridge",
+      "name": "Pont Larochelle",
+      "notes": "Road bridge across Rivière Beaurivage immediately upstream of Parc Ludger Bastien put-in.",
+      "pt_utm": [
+        323980,
+        5168980
+      ],
+      "sheet": 1,
+      "id": "A01-003"
+    },
+    {
+      "kind": "bridge",
+      "name": "Pont de chemin de fer",
+      "notes": "Railway bridge crossing Rivière Chaudière immediately downstream of the recommended take-out.",
+      "pt_utm": [
+        325700,
+        5174790
+      ],
+      "sheet": 1,
+      "id": "A01-004"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "info",
+      "label": "VOIR PARCOURS CANOTABLE VILLE DE LÉVIS Longeur 7 km en amont du Parc Ludger bastien",
+      "notes": "Boxed callout with two leader lines bracketing the upstream reach of Rivière Beaurivage from km 8 [323100, 5168660] down to Parc Ludger Bastien [324190, 5169010].",
+      "pt_utm": [
+        323100,
+        5168660
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "other",
+      "label": "P",
+      "notes": "Isolated bold black 'P' printed near the road NW of the 8 km oval on the western edge of the sheet (no leader line; possible parking indicator or stray label).",
+      "pt_utm": [
+        322380,
+        5169440
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "info",
+      "label": "Basse Beaurivage Longueur 8.5 km Pente 0.47 %",
+      "notes": "Boxed run-summary callout centered at [324600, 5171490] with vertical lines connecting down to Parc Ludger Bastien put-in [324190, 5169000] and up to the Chaudière take-out canoe icon [324680, 5174500]. Note slight difference vs narrative fiche technique (9.2 km, 0.5%).",
+      "pt_utm": [
+        324600,
+        5171490
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    },
+    {
+      "kind": "hazard",
+      "label": "Danger cordelle à gauche",
+      "notes": "Boxed warning immediately adjacent to 'K-4m' cascade at Moulin Gosselin indicating hazard and lining on river left (narrative fiche technique mentions 1 portage on the run, though no 'P' symbol or dashed portage trail is drawn on the map).",
+      "pt_utm": [
+        326960,
+        5171970
+      ],
+      "sheet": 1,
+      "id": "O01-004"
+    },
+    {
+      "kind": "poi",
+      "label": "plage à eau basse",
+      "notes": "Boxed callout with leader line pointing to a low-water beach/gravel bar at the sharp westward river bend immediately downstream of R3 Vagues à surf.",
+      "pt_utm": [
+        326820,
+        5172310
+      ],
+      "sheet": 1,
+      "id": "O01-005"
+    },
+    {
+      "kind": "unmapped_reach",
+      "label": "NON RELEVÉ",
+      "notes": "Boxed callout bracketing the unmapped upstream branch of Rivière Chaudière with two leaders pointing to [326410, 5173580] (just upstream of the Beaurivage confluence at Pointe Saint-Grégoire) and [329040, 5173090] (east map edge).",
+      "pt_utm": [
+        326410,
+        5173580
+      ],
+      "sheet": 1,
+      "id": "O01-006"
+    },
+    {
+      "kind": "unmapped_reach",
+      "label": "NON RELEVÉ",
+      "notes": "Boxed callout at top-left bracketing the unmapped downstream reach of Rivière Chaudière from Chute Chaudière [325590, 5175970] to the north map border [325240, 5177450].",
+      "pt_utm": [
+        325590,
+        5175970
+      ],
+      "sheet": 1,
+      "id": "O01-007"
+    }
+  ],
+  "route_arrows": []
+}

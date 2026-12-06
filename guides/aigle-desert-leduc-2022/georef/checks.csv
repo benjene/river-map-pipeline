@@ -1,0 +1,6 @@
+sheet,page,ok,datum_detected,utm_zone,rotation_deg,n_crossings,fit_rms_m,water_score,water_margin,nts
+1,5,True,NAD83,18,270,130,11.23,0.6994,0.1469,31J05
+2,6,True,NAD83,18,180,130,2.42,0.5702,0.065,31K08
+3,7,True,NAD83,18,0,132,2.35,0.6857,0.1527,31K08
+4,8,True,NAD83,18,0,117,4.16,0.8437,0.2034,31K08
+5,9,True,NAD83,18,90,130,1.99,0.7948,0.1484,31K01

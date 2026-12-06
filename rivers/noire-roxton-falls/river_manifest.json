@@ -1,0 +1,17 @@
+{
+  "river": "Noire (Roxton Falls)",
+  "river_slug": "noire-roxton-falls",
+  "guides": [
+    "riviere-noire-roxton-falls-charles-leduc-2011"
+  ],
+  "counts": {
+    "channel": 4,
+    "route_gaps": 3,
+    "rapids": 17,
+    "portages": 1,
+    "camps": 0,
+    "access_points": 3,
+    "km_markers": 4,
+    "pois": 3
+  }
+}

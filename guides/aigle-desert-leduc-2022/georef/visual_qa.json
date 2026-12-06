@@ -1,0 +1,37 @@
+[
+  {
+    "estimated_offset_m": 12,
+    "issue_code": "none",
+    "notes": "Clean alignment across all four corners and center within ~10-15 m (consistent with 11.23 m RMS). NW (Lac Pocknock, Lac Forget, Riviere Desert meanders 16-8 km, roads), NE (Lac Evens, Ile a Roy on Riviere Gatineau, Lac Gendron, Lac Lannegan, Lac Hull, Lac Grier, east roads), SW (Lac Chabot, Lac Noreau, Conway stream, Lac du Serpent, south edge lake, roads), SE (Lac Brady, Gatineau islands and southern bend, Lac Godin, Deleage roads), and Center (Maniwaki street grid, Route 105, Gatineau bridge, Desert-Gatineau confluence, Lac Gilmore, Lac Hall, Lac de la Barbotte, Lac Scott) all align tightly with satellite imagery and cyan Toporama hydrography. No datum shift, seam split, or corner skew detected.",
+    "sheet": 1,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean sub-pixel to ~1 px (~5-10 m at ~12.3 m/px) alignment across all four corners and center. NW (Petit lac Paradis, Lac Watagon, Lac Egan, Lac Simonet), NE (Lac Eug\u00e8ne, Lac Langevin, Lac Amable, upper Rivi\u00e8re D\u00e9sert), center (Rivi\u00e8re de l'Aigle meanders, Pont de l'Aigle road/bridge, Aigle-D\u00e9sert confluence, Lac Pocknock), SW (Lac Queen, Petit lac Pocknock, lower Rivi\u00e8re de l'Aigle, SW edge lakes), and SE (Lac Forget, Rivi\u00e8re D\u00e9sert meanders/oxbows, SE edge lake and roads extending seamlessly onto satellite imagery) all align tightly with Toporama cyan hydrography and ESRI satellite imagery. No datum shift, 1 km offset, paste seam, or corner scale/rotation distortion observed.",
+    "sheet": 2,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Clean alignment (~5\u201310 m, \u22641 px at ~12 m/px) across all four corners and center. Top-left (Lac Muff, Lac G\u00e9rard, Lac Logo, NW lake/road), top-right (12\u201320 km meanders, Lac de l'Arm\u00e9e, Lac Queen, eastern road), center (24\u201328 km, Belv\u00e9d\u00e8re des Ours Blancs, GB Johnson, Rapide Johnson, Lac Harry, Lac Potvin), bottom-left (Lac Cairine, Lac Solo/Flo/M\u00e9nard/Kee, 32\u201336 km, Pont des Ours Blancs bridge/road), and bottom-right (Lac D\u00e9solation, Lac Rouge, Lac Conway with \u00cele du Br\u00fbl\u00e9, Lac \u00e0 l'\u00cele) all match the ESRI imagery and cyan Toporama hydrography tightly. Both sides of the vertical NTS sheet-join crease near E=11.15 are aligned with no jump or datum shift.",
+    "sheet": 3,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 8,
+    "issue_code": "none",
+    "notes": "Excellent alignment across all four corners and center (within ~5-10 m, well below the 20 m threshold). NW (Lac \u00e0 la Truite, Lac au Hibou, Lac Brock, Lac Carl), NE (Rivi\u00e8re de l'Aigle through Rapides Canyon/36 km, Lac Ellard), center (Rivi\u00e8re du Hibou/Rivi\u00e8re de l'Aigle confluence, Auberge Black Rollway, Lac Louis, Lac Philip), SW (Lac Kingsbury, Lac Odin, Ruisseau Don, Lac Hawke, Lac Pleurie, Cascade de l'Aigle), and SE (Lac de la Mer Bleue including \u00cele \u00e0 Lauriault, Pointe \u00e0 Grace, \u00celes Jumelles, La Grosse \u00cele, Lac Rondeau, Lac Baril, Lac Josh) all match both satellite imagery and cyan Toporama hydrography cleanly with no datum shift, paste seam, or corner skew.",
+    "sheet": 4,
+    "status": "pass"
+  },
+  {
+    "estimated_offset_m": 5,
+    "issue_code": "none",
+    "notes": "Clean alignment (~0-1 px, <=10 m) across all four corners and center against both satellite imagery and cyan Toporama hydrography. Verified TL (Haytke lake, Riviere de l'Aigle 56-60 km, Lac du Rouge, Lac Vert), TR (Lac Josh, Lac Michel with island, Lac de l'Aigle, Lac Lacroix/Pointe des Paresseux, Lac Filion, Lac des Bleuets), BL (Ruisseau Sand, Lac de la Gomme), BR (Lac Patterson, Pont Patterson, Lac Brunet, Baie du Lac Cayamant, Presqu'ile a Dontaif, Lac-Cayamant roads/bridges), and center (Riviere de l'Aigle 64-68 km meanders, Ruisseau Menard, Lac Menard, Lac Noir, Lac du Camp-Hotel, Lac a Royal, Lac Claude). No datum shift, 1 km error, paste seam, or corner skew detected.",
+    "sheet": 5,
+    "status": "pass"
+  }
+]

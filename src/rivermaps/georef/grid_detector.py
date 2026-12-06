@@ -213,7 +213,8 @@ def _infer_spacing_and_lattice(lines: list[dict[str, Any]], img_span: int, expec
             best_mode = (score, float(np.median(near)))
     s = best_mode[1]
 
-    # Check if s/2 also explains more lines (e.g. if every other line was missed)
+    # Check fundamental period s (only consider s/2 if it actually fills >= 75% of all lattice slots,
+    # preventing a single stray line at a half-step from falsely halving the grid spacing!)
     raw_pos = np.array([ln["pos"] for ln in lines])
     best = None
     for s_try in (s, s / 2.0):
@@ -223,8 +224,14 @@ def _infer_spacing_and_lattice(lines: list[dict[str, Any]], img_span: int, expec
             k = np.round((raw_pos - a) / s_try)
             on = np.abs(raw_pos - a - k * s_try) < LATTICE_TOL
             n_on = int(on.sum())
-            # Prefer more lines on lattice, and among ties prefer larger spacing (fundamental period)
-            rank = (n_on, s_try)
+            if n_on < 3:
+                continue
+            k_on = k[on]
+            n_slots = int(k_on.max() - k_on.min()) + 1
+            fill = n_on / max(1, n_slots)
+            if s_try < 0.75 * s and fill < 0.75:
+                continue
+            rank = (round(fill, 3) >= 0.75, n_on * fill, s_try)
             if best is None or rank > best[0]:
                 best = (rank, a, s_try)
     _, a, s = best

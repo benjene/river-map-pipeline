@@ -1,0 +1,17 @@
+{
+  "river": "Bonaventure",
+  "river_slug": "bonaventure",
+  "guides": [
+    "riviere-bonaventure-bernard-goutier-2021"
+  ],
+  "counts": {
+    "channel": 9,
+    "route_gaps": 9,
+    "rapids": 124,
+    "portages": 0,
+    "camps": 36,
+    "access_points": 14,
+    "km_markers": 27,
+    "pois": 39
+  }
+}

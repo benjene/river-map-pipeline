@@ -1,6 +1,15 @@
-# Active-Learning ML Flywheel (Google Colab GPU Plan)
+# Evidence-Gated ML Flywheel (Optional Google Colab GPU Plan)
 
-We have abundant Google Colab GPU credits, while our local workstation is a 16-core CPU machine (no local GPU) running fast `onnxruntime` inference. Rather than training blind on synthetic data before understanding the corpus, we run a **closed-loop active-learning flywheel**: verified early waves generate pixel-exact training datasets for specialized vision/sequence models, which are trained on Colab GPUs, exported to ONNX, benchmarked against a frozen held-out test set, and deployed back into the local pipeline for bulk waves.
+**Core rule: `agy` subagent sessions + deterministic GIS/LiDAR do ~95% of the work.** We do **not** train ML models speculatively—Colab GPUs stay strictly optional and **evidence-gated**, triggered only if Waves 1–2 empirical scorecards reveal a genuine pixel-level bottleneck that deterministic Python + 1 m LiDAR + `agy` vision subagents cannot cleanly solve.
+
+| Candidate Model | Trigger Threshold (From Wave 1–2 Scorecards) | Default Status |
+|---|---|---|
+| **M1. Multimodal Water / Whitewater / Sandbar / Canopy Segmenter** | Trigger ONLY if `channel_via` overrides remain **> 10 / 100 km** after adding 1 m HRDEM LiDAR + Toporama hydrography | Stand-by (highest-ROI candidate if dark-green/silty rivers stay noisy) |
+| **M2. Burned-In Map Symbol Detector** | Trigger ONLY if pure `agy` vision subagents miss **> 5%** of small icons or show **> 40 m** anchor drift on dense Leduc/Faubert tiles | Stand-by |
+| **M3. 1D Along-Channel Rapid & Drop Detector** | Trigger ONLY if heuristic `(whitewater + 1 m LiDAR slope)` snapping still requires **> 35%** hand `from`/`to` moves | Stand-by |
+| **M4. Degraded Topo Grid Segmenter** | Trigger ONLY if classical `grid_detector.py` drops **< 95%** auto-success on B&W photocopies | **Retired unless needed** (classical detector scored 10/10 across all 5 grid styles in Wave 0) |
+
+When a trigger fires, verified early waves export pixel-exact WebDataset `.tar` shards for Colab GPU training, export quantized ONNX weights for fast local CPU `onnxruntime` inference, and promote only if beating the prior baseline on a frozen 10-river held-out test set.
 
 ---
 

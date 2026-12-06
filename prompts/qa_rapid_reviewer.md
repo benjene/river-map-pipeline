@@ -31,7 +31,7 @@ Read the **left panel** first to identify which real-world bend, constriction, i
 - **Genuinely irreconcilable conflict** (e.g., guide marks sit > 150 m from the only visible ledge, or two contradictory interpretations of a grade/bracket): Return `status: "open"` with a concise explanation—**never guess!**
 
 ## Output Format
-Return strict JSON per rapid:
+Read the provided rapid review card images directly with `read_file` (**do NOT run shell commands or write Python scripts**) and call `finish` in 1–3 turns with strict JSON per rapid:
 - `rapid_id`
 - `status`: `"ok"` | `"move"` | `"channel_fix"` | `"arm_fix"` | `"open"`
 - `from_m`: integer rounded to nearest 10 m on ruler (for `"move"`, or `null`)

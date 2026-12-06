@@ -1,0 +1,578 @@
+{
+  "guide_slug": "riviere-assemetquagan-andre-faubert-2022",
+  "epsg": 26919,
+  "counts": {
+    "rapids": 13,
+    "km_markers": 14,
+    "camps": 0,
+    "portages": 0,
+    "access_points": 3,
+    "pois_hazards": 4,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: Sheet 01 (PDF p3, titled 'ASSEMETQUAGAN / CARTE 1 DE 3' in the SE corner on tile 4; note the hidden PDF text-layer hints 'Rivière Bras St-Nicolas / Nord-Est Carte 1 de 3' are not rendered on the map). Rivière Assemetquagan flows generally W/SW across tiles 2 and 1. No paddling annotations appear upstream (east) of the Ruis. du Castor confluence / upper R1 rapid; all 7 paddling rapid/ledge annotations (R1, R1, R3, S3, R2, R2, EV-R1), both km ovals (26 km, 24 km), the canoe-carry put-in icon, and the 'STE-MARGUERITE 20 KM' road label are concentrated in tile 1 (with partial overlaps in tiles 2 and 3). No campsites, portages, river route arrows, or cross-river rapid hatch ticks are drawn on this sheet. Vertical Roman numerals 'IX' and 'VIII' near the river on tile 1 are underlying NTS township range numbers, not rapid grades, and 'Δ1766' on tiles 1–2 is a topo summit elevation, not a camp triangle. The EV-R1 reach continues off the western edge of Sheet 1 onto Sheet 2.",
+    "s02: Sheet titled 'ASSEMETQUAGAN / CARTE 2 DE 3' (EPSG:26919). River enters the eastern border at ~(648480, 5339870) just upstream of 22 km, flows generally W/S/W through 22, 20, 18, 16, 14, 12, and 10 km, makes a tight southern hairpin touching the bottom neatline near (643620, 5333030), loops north to (643310, 5333500), and exits the southern border at ~(643160, 5333000) onto Sheet 03. Two contiguous 'EV-R1' callout boxes cover the entire visible reach, meeting at a common leader vertex on the sharp river bend at (646275, 5338415); no cross-river hatch ticks are printed. No burned-in campsites, portages, access points, hazards, or route arrows appear on this sheet. Roman numerals II-VIII on the topo base map are cadastre/township range numbers (not rapid grades). Base-map named tributaries entering the river on this sheet include Ruisseau des Huit Milles (~646280, 5333760), Ruisseau Doiron (~643730, 5333530), Ruisseau Falls (~643160, 5333150), and a stream near 16 km (~647340, 5335480); the red highway and river on the far western margin of tile 3 are the Matapédia River valley (base map only).",
+    "s03: Sheet 03 ('ASSEMETQUAGAN / CARTE 3 DE 3', EPSG:26919 / UTM Zone 19N) covers the final ~11 km of Rivière Assemetquagan from the northern sheet edge (~[646900, 5333860], upstream of 10 km) to its confluence with Rivière Matapédia at 0 km ([641825, 5326850]), plus the Matapédia valley south past Millstream along Route 132 (no paddling annotations on Matapédia). No cross-river hatch ticks are used in this guide; rapid/ledge limits are indicated strictly by pairs of black leader lines from rectangular white boxes. The upstream leader of EV-R1 runs NNW off the north edge of the sheet at [643360, 5333830] (continuing onto Sheet 02), so all of Sheet 03 above [642385, 5327165] is EV-R1. Below [642385, 5327165], the final ~650 m consists of S3, upper R3, a ~85 m gap to Pont couvert, and lower R3 down to the 0 km take-out access point at Route 132. No campsites, portages, route arrows, or alternate-arm rapids are marked on this sheet; the diagonal CANTON D'ASSEMETQUAGAN / CANTON DE RISTIGOUCHE boundary and NNW cross-hatched corridor are topographic base-map features."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Two black leader lines from box on east side of river; upstream end on east bank at [650615, 5343215] (upstream of the canoe access leader), downstream end at [650935, 5342475] at the orange road crossing. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        650660,
+        5342800
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          650615,
+          5343215
+        ],
+        [
+          650935,
+          5342475
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        650775.0,
+        5342845.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Two black leader lines from box south of river; upstream end meets the 26 km leader at [651080, 5342020], follows southern meander loop to downstream end at [650780, 5341840]. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        650950,
+        5341750
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          651080,
+          5342020
+        ],
+        [
+          650780,
+          5341840
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        650930.0,
+        5341930.0
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Two black leader lines from box north of river; upstream end on NE bank at [650750, 5342075], downstream end at [650465, 5342030] directly at the S3 ledge. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        650615,
+        5342075
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          650750,
+          5342075
+        ],
+        [
+          650465,
+          5342030
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        650607.5,
+        5342052.5
+      ],
+      "id": "R01-003"
+    },
+    {
+      "bank_notes": "Single long black leader line from S3 box NW of river terminating in a thickened NW-SE black mark across the river channel (~[650445, 5342050] to [650520, 5341995]), right at the downstream end of R3 and immediately upstream of lower R2.",
+      "center_utm": [
+        650480,
+        5342020
+      ],
+      "grade": "S3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          650480,
+          5342020
+        ]
+      ],
+      "raw_label": "S3",
+      "sheet": 1,
+      "anchor_utm": [
+        650480.0,
+        5342020.0
+      ],
+      "id": "R01-004"
+    },
+    {
+      "bank_notes": "Two black leader lines from R2 box SE of river; short rapid immediately downstream of S3 along the east leg of the southern U-turn meander. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        650435,
+        5341905
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          650475,
+          5341940
+        ],
+        [
+          650390,
+          5341870
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        650432.5,
+        5341905.0
+      ],
+      "id": "R01-005"
+    },
+    {
+      "bank_notes": "Two black leader lines from R2 box west of river; spans the northern meander apex just upstream of the 24 km marker. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        650005,
+        5342135
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          650095,
+          5342190
+        ],
+        [
+          649895,
+          5342005
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        649995.0,
+        5342097.5
+      ],
+      "id": "R01-006"
+    },
+    {
+      "bank_notes": "Two long black leader lines from EV-R1 box south of river; upstream end meets the 24 km marker area at [649935, 5341945], downstream end reaches the western neatline of Sheet 1 at [648655, 5340650] (river channel center ~[648655, 5340730]) and continues onto Sheet 2. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        649550,
+        5341150
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          649935,
+          5341945
+        ],
+        [
+          648655,
+          5340650
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 1,
+      "anchor_utm": [
+        649295.0,
+        5341297.5
+      ],
+      "id": "R01-007"
+    },
+    {
+      "bank_notes": "Callout box centered near (647090, 5342325). Upstream leader line heads SE off the eastern sheet neatline at (648470, 5340805) pointing toward the upstream continuation on Sheet 01 (river itself enters the eastern sheet edge at ~648480, 5339870). Downstream leader terminates on the sharp outer river bend at (646275, 5338415), meeting the upstream leader of the lower EV-R1 box. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        647000,
+        5338750
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          648470,
+          5340805
+        ],
+        [
+          646275,
+          5338415
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 2,
+      "anchor_utm": [
+        647372.5,
+        5339610.0
+      ],
+      "id": "R02-008"
+    },
+    {
+      "bank_notes": "Callout box centered near (642000, 5336300). Upstream leader meets the downstream leader of the upper EV-R1 box on the sharp river bend at (646275, 5338415). Downstream leader heads SSE past km 18, 16, 14, 12, and 10, terminating on the river hairpin bend right at the southern sheet neatline at (643635, 5333030) (may continue slightly onto Sheet 03). No cross-river hatch ticks drawn.",
+      "center_utm": [
+        646675,
+        5334000
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          646275,
+          5338415
+        ],
+        [
+          643635,
+          5333030
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 2,
+      "anchor_utm": [
+        644955.0,
+        5335722.5
+      ],
+      "id": "R02-009"
+    },
+    {
+      "bank_notes": "Continuous EV-R1 reach spanning all of Sheet 03 upstream of km ~0.6 (through 10 km, 8 km, 6 km, 4 km, and 2 km). Callout box at ~[645450, 5328100]. Downstream leader ends on river at [642385, 5327165] immediately upstream of S3. Upstream leader runs straight NNW across the map (crossing the meander at [643520, 5333200]) and is clipped at the north border of Sheet 03 at [643360, 5333830], continuing onto Sheet 02; the river itself enters Sheet 03 from Sheet 02 around [646900, 5333860].",
+      "center_utm": [
+        642420,
+        5330650
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          643360,
+          5333830
+        ],
+        [
+          642385,
+          5327165
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 3,
+      "anchor_utm": [
+        642872.5,
+        5330497.5
+      ],
+      "id": "R03-010"
+    },
+    {
+      "bank_notes": "Seuil (ledge) S3 immediately downstream of EV-R1 and immediately upstream of the upper R3. Callout box on the south bank (~[643030, 5326570]) with two black leader lines bracketing the drop along the river.",
+      "center_utm": [
+        642330,
+        5327145
+      ],
+      "grade": "S3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          642375,
+          5327165
+        ],
+        [
+          642285,
+          5327125
+        ]
+      ],
+      "raw_label": "S3",
+      "sheet": 3,
+      "anchor_utm": [
+        642330.0,
+        5327145.0
+      ],
+      "id": "R03-011"
+    },
+    {
+      "bank_notes": "Upper R3 rapid immediately downstream of S3 and ~85 m upstream of Pont couvert / lower R3. Callout box on the north bank (~[642115, 5327970]) with two black leader lines.",
+      "center_utm": [
+        642255,
+        5327110
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          642290,
+          5327125
+        ],
+        [
+          642220,
+          5327090
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 3,
+      "anchor_utm": [
+        642255.0,
+        5327107.5
+      ],
+      "id": "R03-012"
+    },
+    {
+      "bank_notes": "Lower R3 rapid running from Pont couvert ([642140, 5327040]) down to the mouth / Route 132 bridge at the confluence with Rivière Matapédia ([641860, 5326865]). Callout box on the south bank (~[642120, 5326450]) with two black leader lines.",
+      "center_utm": [
+        642000,
+        5326970
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          642140,
+          5327040
+        ],
+        [
+          641860,
+          5326865
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 3,
+      "anchor_utm": [
+        642000.0,
+        5326952.5
+      ],
+      "id": "R03-013"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 26,
+      "pt_utm": [
+        651080,
+        5342025
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 24,
+      "pt_utm": [
+        649920,
+        5341960
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 22,
+      "pt_utm": [
+        648140,
+        5339780
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 20,
+      "pt_utm": [
+        647335,
+        5338435
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 18,
+      "pt_utm": [
+        646460,
+        5337660
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 16,
+      "pt_utm": [
+        647275,
+        5335655
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 14,
+      "pt_utm": [
+        646885,
+        5334185
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 12,
+      "pt_utm": [
+        645495,
+        5333815
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 10,
+      "pt_utm": [
+        644425,
+        5333560
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 8,
+      "pt_utm": [
+        643195,
+        5333120
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 6,
+      "pt_utm": [
+        642750,
+        5331075
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 4,
+      "pt_utm": [
+        641875,
+        5329760
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 2,
+      "pt_utm": [
+        642740,
+        5328070
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        641825,
+        5326850
+      ],
+      "sheet": 3
+    }
+  ],
+  "camps": [],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "put_in",
+      "name": "Point d'accès (Mise à l'eau)",
+      "notes": "Large black square canoe-carry access icon (E 649580..650350, N 5342900..5343650) with a black leader line pointing SE to the highlighted orange access road right beside the SW/right bank of Rivière Assemetquagan at [650560, 5342725] (adjacent river center ~[650630, 5342760]).",
+      "pt_utm": [
+        650560,
+        5342725
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "bridge",
+      "name": "Traversée de la route d'accès (Ste-Marguerite)",
+      "notes": "Highlighted orange forestry access road crosses Rivière Assemetquagan at the downstream end of the upper R1 rapid; not separately labelled with a text box.",
+      "pt_utm": [
+        650940,
+        5342475
+      ],
+      "sheet": 1,
+      "id": "A01-002"
+    },
+    {
+      "kind": "take_out",
+      "name": "Point d'accès - Embouchure / Route 132 (0 km)",
+      "notes": "Black square canoe-carrier legend icon ('Point d'accès par véhicule ou par train') positioned on the west side of Rivière Matapédia at ~[640850, 5327200], with a black leader line pointing ESE to the Route 132 crossing / mouth of Rivière Assemetquagan at 0 km.",
+      "pt_utm": [
+        641840,
+        5326855
+      ],
+      "sheet": 3,
+      "id": "A03-003"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "road_direction",
+      "label": "STE-MARGUERITE 20 KM",
+      "notes": "White directional road label (E 648550..649800, N 5343900..5344250) with a thick black arrow pointing WSW along the highlighted orange access road exiting the west edge of the sheet (arrow tip at [648570, 5343740]).",
+      "pt_utm": [
+        648570,
+        5343740
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruis. du Castor",
+      "notes": "Named topo tributary entering Rivière Assemetquagan from the NW upstream of the put-in; guide narrative states the river survey starts around this confluence.",
+      "pt_utm": [
+        651020,
+        5343820
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruis. Albert Gendron",
+      "notes": "Named topo tributary joining Ruis. du Castor from the WNW.",
+      "pt_utm": [
+        650000,
+        5344700
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    },
+    {
+      "kind": "bridge",
+      "label": "Pont couvert",
+      "notes": "Base-map covered bridge crossing Rivière Assemetquagan (near elevation 159) directly at the upstream start of the lower R3 rapid.",
+      "pt_utm": [
+        642130,
+        5327040
+      ],
+      "sheet": 3,
+      "id": "O03-004"
+    }
+  ],
+  "route_arrows": []
+}

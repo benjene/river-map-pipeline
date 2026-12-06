@@ -51,6 +51,20 @@ def extract_sheet_water_mask(rgb: np.ndarray) -> np.ndarray:
     return mask.astype(np.float32)
 
 
+def extract_sheet_contour_and_water_mask(rgb: np.ndarray) -> np.ndarray:
+    """Extract BOTH blue water AND brown/warm topographic contour lines (for sparse-water
+    steep mountain creek sheets like Assemetquagan where water is < 1% of pixels).
+    Neutral black burned-in annotations & labels have |R - B| ~ 0 and are suppressed!
+    """
+    f = rgb.astype(np.float32)
+    r, g, b = f[:, :, 0], f[:, :, 1], f[:, :, 2]
+    lum = (r + g + b) / 3.0
+    water = extract_sheet_water_mask(rgb)
+    # Brown contour lines on 1:50k topos have R > B + 12 and medium luminance (not pure black text, not white paper)
+    brown_contours = (((r - b) > 12.0) & (lum > 60.0) & (lum < 225.0)).astype(np.float32)
+    return np.clip(1.6 * water + 0.7 * brown_contours, 0.0, 1.6)
+
+
 def _lattice_local_affine(grid: dict[str, Any], rot_deg: int, grid_spacing_m: float = 1000.0) -> list[float]:
     """Build affine mapping pixel (x, y) -> local UTM (E_rel, N_rel) anchored at
     lattice intersection (k_v=0, k_h=0) -> (0, 0), for cardinal rotation rot_deg
@@ -117,20 +131,19 @@ def _warp_mask_to_local_northup(
     return warped, float(e_min), float(n_max)
 
 
-def match_gridded_sheet_to_water(
+def _match_in_single_zone(
     rgb: np.ndarray,
     grid: dict[str, Any],
     search_bbox_lonlat: tuple[float, float, float, float],
+    zone: int,
     rotations: tuple[int, ...] = (0, 90, 180, 270),
     datums: tuple[str, ...] = ("NAD83", "NAD27"),
+    preferred_datum: str | None = None,
     grid_spacing_m: float = 1000.0,
     m_per_px: float = 20.0,
+    use_contours: bool = False,
 ) -> dict[str, Any]:
-    """Find the exact integer-km alignment, cardinal rotation, and datum (NAD83 vs NAD27)
-    of a gridded colour topo sheet inside search_bbox_lonlat.
-    """
     min_lon, min_lat, max_lon, max_lat = search_bbox_lonlat
-    zone = utm_zone_for_lon(0.5 * (min_lon + max_lon))
     epsg_83 = epsg_for_utm(zone, "NAD83")
     tr_ll_83 = Transformer.from_crs(4326, epsg_83, always_xy=True)
 
@@ -144,8 +157,9 @@ def match_gridded_sheet_to_water(
     pad = 4000.0
     bbox_utm = (min(xs) - pad, min(ys) - pad, max(xs) + pad, max(ys) + pad)
 
-    # Fetch clean Toporama hydrography reference in NAD83 UTM
-    ref_rgb, (rx0, ry0, rx1, ry1), m = fetch_toporama_layer(bbox_utm, epsg_83, m_per_px=m_per_px, layers="hydrography")
+    # Fetch clean Toporama hydrography (+ hypsography contours when sparse-water boost is requested)
+    wms_layers = "hydrography,hypsography" if use_contours else "hydrography"
+    ref_rgb, (rx0, ry0, rx1, ry1), m = fetch_toporama_layer(bbox_utm, epsg_83, m_per_px=m_per_px, layers=wms_layers)
     ref_water = toporama_water_mask(ref_rgb)
     # Slight Gaussian blur (~2 px = 40 m) tolerates 1:50k generalization differences
     ref_s = cv2.GaussianBlur(ref_water, (0, 0), sigmaX=1.5)
@@ -162,7 +176,7 @@ def match_gridded_sheet_to_water(
     dE_27to83 = cx_back - cx_27
     dN_27to83 = cy_back - cy_27
 
-    sheet_water = extract_sheet_water_mask(rgb)
+    sheet_water = extract_sheet_contour_and_water_mask(rgb) if use_contours else extract_sheet_water_mask(rgb)
     candidates: list[dict[str, Any]] = []
 
     step_px = grid_spacing_m / m
@@ -194,55 +208,67 @@ def match_gridded_sheet_to_water(
             e_km_max = int(math.floor((rx0 + (nw - 1) * m - off_e - e0_loc) / grid_spacing_m))
             n_km_min = int(math.ceil((ry1 - (nh - 1) * m - off_n - n1_loc) / grid_spacing_m))
             n_km_max = int(math.floor((ry1 - off_n - n1_loc) / grid_spacing_m))
+            if e_km_max < e_km_min or n_km_max < n_km_min:
+                continue
 
-            best_score = -1.0
-            second_score = -1.0
-            best_hit = None
-            for ek in range(e_km_min, e_km_max + 1):
-                E_k0 = ek * grid_spacing_m
-                col_f = (E_k0 + off_e + e0_loc - rx0) / m
-                c0 = int(round(col_f))
-                if not (1 <= c0 < nw - 1):
-                    continue
-                for nk in range(n_km_min, n_km_max + 1):
-                    N_k0 = nk * grid_spacing_m
-                    row_f = (ry1 - (N_k0 + off_n + n1_loc)) / m
-                    r0 = int(round(row_f))
-                    if not (1 <= r0 < nh - 1):
-                        continue
-                    # Allow tiny ±1 px (±20 m) local peak tolerance around exact integer-km cell
-                    patch = ncc[r0 - 1 : r0 + 2, c0 - 1 : c0 + 2]
-                    sc = float(patch.max())
-                    if sc > best_score:
-                        second_score = best_score
-                        best_score = sc
-                        pr, pc = np.unravel_index(int(patch.argmax()), patch.shape)
-                        res_e = (c0 + (pc - 1) - col_f) * m
-                        res_n = -(r0 + (pr - 1) - row_f) * m
-                        best_hit = {
-                            "score": round(sc, 4),
-                            "rotation_deg": rot,
-                            "datum": datum,
-                            "utm_zone": zone,
-                            "epsg_native": epsg_for_utm(zone, datum),
-                            "epsg_nad83": epsg_83,
-                            "origin_e_native": E_k0,
-                            "origin_n_native": N_k0,
-                            "water_residual_e_m": round(float(res_e), 1),
-                            "water_residual_n_m": round(float(res_n), 1),
-                        }
-                    elif sc > second_score:
-                        second_score = sc
-
-            if best_hit is not None:
-                best_hit["second_in_mode"] = round(second_score, 4)
-                candidates.append(best_hit)
+            # Vectorized ±1 px local-max lookup over all discrete integer-km grid cells (~50x faster on huge 500 km bboxes!)
+            ncc_max3 = cv2.dilate(ncc, np.ones((3, 3), dtype=np.uint8))
+            eks = np.arange(e_km_min, e_km_max + 1, dtype=np.int64)
+            nks = np.arange(n_km_min, n_km_max + 1, dtype=np.int64)
+            col_fs = (eks * grid_spacing_m + off_e + e0_loc - rx0) / m
+            row_fs = (ry1 - (nks * grid_spacing_m + off_n + n1_loc)) / m
+            c0s = np.rint(col_fs).astype(np.int64)
+            r0s = np.rint(row_fs).astype(np.int64)
+            valid_c = (c0s >= 1) & (c0s < nw - 1)
+            valid_r = (r0s >= 1) & (r0s < nh - 1)
+            if not (valid_c.any() and valid_r.any()):
+                continue
+            eks, col_fs, c0s = eks[valid_c], col_fs[valid_c], c0s[valid_c]
+            nks, row_fs, r0s = nks[valid_r], row_fs[valid_r], r0s[valid_r]
+            grid_scores = ncc_max3[np.ix_(r0s, c0s)]
+            flat = grid_scores.ravel()
+            best_flat_idx = int(np.argmax(flat))
+            best_score = float(flat[best_flat_idx])
+            if flat.size >= 2:
+                # Top-2 score across all other integer-km cells
+                second_score = float(np.partition(flat, -2)[-2])
+            else:
+                second_score = -1.0
+            ri_b, ci_b = divmod(best_flat_idx, grid_scores.shape[1])
+            c0, r0 = int(c0s[ci_b]), int(r0s[ri_b])
+            patch = ncc[r0 - 1 : r0 + 2, c0 - 1 : c0 + 2]
+            pr, pc = np.unravel_index(int(patch.argmax()), patch.shape)
+            res_e = (c0 + (pc - 1) - float(col_fs[ci_b])) * m
+            res_n = -(r0 + (pr - 1) - float(row_fs[ri_b])) * m
+            best_hit = {
+                "score": round(best_score, 4),
+                "rotation_deg": rot,
+                "datum": datum,
+                "utm_zone": zone,
+                "epsg_native": epsg_for_utm(zone, datum),
+                "epsg_nad83": epsg_83,
+                "origin_e_native": float(eks[ci_b] * grid_spacing_m),
+                "origin_n_native": float(nks[ri_b] * grid_spacing_m),
+                "water_residual_e_m": round(float(res_e), 1),
+                "water_residual_n_m": round(float(res_n), 1),
+                "second_in_mode": round(second_score, 4),
+            }
+            candidates.append(best_hit)
 
     candidates.sort(key=lambda c: c["score"], reverse=True)
     if not candidates:
         return {"ok": False, "reason": "no_candidates_fit_search_bbox"}
 
     top = candidates[0]
+    # Soft datum tie-breaker: if the guide header specifies preferred_datum and an ambiguous
+    # open-water/estuary sheet ties within 0.04 of the opposite datum, prefer preferred_datum;
+    # otherwise let a decisive >0.04 winner override mixed-datum sheets (e.g. Saint-Maurice s02!).
+    if preferred_datum and top["datum"] != preferred_datum:
+        pref_cands = [c for c in candidates if c["datum"] == preferred_datum]
+        if pref_cands and (top["score"] - pref_cands[0]["score"]) <= 0.04:
+            top = pref_cands[0]
+            candidates.remove(top)
+            candidates.insert(0, top)
     runner_up = candidates[1]["score"] if len(candidates) > 1 else 0.0
     best_other_int = max(runner_up, top["second_in_mode"])
     margin = round(top["score"] - best_other_int, 4)
@@ -276,6 +302,12 @@ def match_gridded_sheet_to_water(
             pts_83.append((e83, n83))
 
     px2utm83, fit_res = fit_affine_lsq(np.array(pts_px), np.array(pts_83))
+    # Robust 1-step outlier trimming (drops 1-2 noisy line crossings on degraded scans)
+    if len(pts_px) >= 12 and fit_res.max() > 10.0:
+        med_r = float(np.median(fit_res))
+        keep = fit_res <= max(10.0, 3.0 * med_r)
+        if keep.sum() >= 8 and keep.sum() < len(pts_px):
+            px2utm83, fit_res = fit_affine_lsq(np.array(pts_px)[keep], np.array(pts_83)[keep])
     return {
         "ok": True,
         "best": top,
@@ -284,5 +316,74 @@ def match_gridded_sheet_to_water(
         "px2utm_nad83": px2utm83,
         "fit_rms_m": round(float(np.sqrt(np.mean(fit_res ** 2))), 2),
         "fit_max_m": round(float(fit_res.max()), 2),
-        "n_crossings": len(pts_px),
+        "n_crossings": int(len(fit_res)),
     }
+
+
+def match_gridded_sheet_to_water(
+    rgb: np.ndarray,
+    grid: dict[str, Any],
+    search_bbox_lonlat: tuple[float, float, float, float],
+    rotations: tuple[int, ...] = (0, 90, 180, 270),
+    datums: tuple[str, ...] = ("NAD83", "NAD27"),
+    preferred_datum: str | None = None,
+    grid_spacing_m: float = 1000.0,
+    m_per_px: float = 20.0,
+) -> dict[str, Any]:
+    """Find exact integer-km alignment, cardinal rotation, datum (NAD83/NAD27), and
+    UTM zone across all UTM zones touched by search_bbox_lonlat (handles cross-zone
+    rivers like Petawawa Z17/Z18 and Moisie Z19/Z20 automatically!).
+    """
+    min_lon, min_lat, max_lon, max_lat = search_bbox_lonlat
+    # Include ±0.25 deg buffer so sheets just over a 6-deg zone boundary test both zones
+    z_lo = utm_zone_for_lon(min_lon - 0.25)
+    z_hi = utm_zone_for_lon(max_lon + 0.25)
+    zones = list(range(z_lo, z_hi + 1))
+
+    zone_results = []
+    for z in zones:
+        r = _match_in_single_zone(
+            rgb,
+            grid,
+            search_bbox_lonlat=search_bbox_lonlat,
+            zone=z,
+            rotations=rotations,
+            datums=datums,
+            preferred_datum=preferred_datum,
+            grid_spacing_m=grid_spacing_m,
+            m_per_px=m_per_px,
+        )
+        if r.get("ok"):
+            zone_results.append(r)
+
+    if not zone_results:
+        return {"ok": False, "reason": "no_candidates_fit_search_bbox"}
+    zone_results.sort(key=lambda r: r["best"]["score"], reverse=True)
+    best_res = zone_results[0]
+
+    # Automatic sparse-water fallback: if water-only match has weak margin (< 0.08, common on narrow
+    # steep mountain creeks with zero lakes like Assemetquagan), boost with Toporama contours (hypsography)!
+    if best_res["margin_over_second"] < 0.08:
+        contour_results = []
+        for z in zones:
+            rc = _match_in_single_zone(
+                rgb,
+                grid,
+                search_bbox_lonlat=search_bbox_lonlat,
+                zone=z,
+                rotations=rotations,
+                datums=datums,
+                preferred_datum=preferred_datum,
+                grid_spacing_m=grid_spacing_m,
+                m_per_px=m_per_px,
+                use_contours=True,
+            )
+            if rc.get("ok"):
+                contour_results.append(rc)
+        if contour_results:
+            contour_results.sort(key=lambda r: r["margin_over_second"], reverse=True)
+            if contour_results[0]["margin_over_second"] > best_res["margin_over_second"]:
+                contour_results[0]["matched_with_contours"] = True
+                return contour_results[0]
+    return best_res
+

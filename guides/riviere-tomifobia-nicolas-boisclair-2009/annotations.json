@@ -1,0 +1,739 @@
+{
+  "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+  "epsg": 26918,
+  "counts": {
+    "rapids": 18,
+    "km_markers": 9,
+    "camps": 3,
+    "portages": 0,
+    "access_points": 3,
+    "pois_hazards": 7,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: CRITICAL GEOREFERENCING/TILE ORIENTATION NOTE: The rendered tile images (tile_01..tile_04) display the PDF page rotated 90 degrees clockwise relative to the printed tile margin ruler (true North points RIGHT along increasing tile_E with blue NTS 1:50k Northing lines 87..97; true East points DOWN along decreasing tile_N; ~3 km blank margin on the left and ~3 km clipped off the bottom cutting through the 'Rivière Tomifobia' title box; plus ~3.4 deg CCW grid skew of the scanned NAD27 NTS 31H/01 base map). All output coordinates in this JSON have been accurately transformed to TRUE north-up EPSG:26918 (NAD83 UTM Zone 18N) directly via the printed 1 km blue NTS UTM grid lines (+220 m NAD27->NAD83 Northing shift), cross-verified to ~25-50 m against both the PDF text-layer hints (e.g. 'Canyon : non relevé' at [726688.5, 4989922.0]) and real-world landmarks (Autoroute 55/I-91 border crossing, Tomifobia bridge, Judd's Mills). Also note: (1) the single 'EV' label near Beebe has two distinct V-brackets (extracted as two separate EV rapids); (2) the 30 km leader line has an elbow routing around the canoe access icon box to reach the river near [725304, 4989436] (elbow at true UTM ~[724756, 4989726]); (3) no portage arrows or route arrows are drawn on Sheet 01.",
+    "s02: Sheet 02 (Carte 2 de 2, PDF page 4, EPSG:26918) covers the lower Rivière Tomifobia from just upstream of the GC campsite near Ticehurst Corners (~km 18) downstream past Boynton (km 15), meanders (km 10), and Ayer's Cliff (km 5) into Baie Bacon / Lac Massawippi (km 0). No cross-river hatch ticks, portage arrows, route arrows, or hazard boxes are drawn on this sheet. Two tiny solid black tent symbols on the Lac Massawippi shore (Baie Cross at ~730280, 5006980 and Baie Bacon/Baie Turner at ~733610, 5007980) and 'Barrage de la Chute-Burroughs' on tributary Rivière Nigger are printed NRCan 1:50k NTS basemap features rather than paddling guide annotations, though the 0 km marker and take-out icon converge right at the Baie Bacon/Baie Turner headland just north of that campground symbol."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Long bracket reach from upstream road crossing (adjacent to NON RELEVÉ) past km 40 and Autoroute 55 down to Rock Island just upstream of the DANGER section.",
+      "center_utm": [
+        730752,
+        4989746
+      ],
+      "grade": "EV-R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          733579,
+          4989279
+        ],
+        [
+          728648,
+          4988067
+        ]
+      ],
+      "raw_label": "EV-R1",
+      "sheet": 1,
+      "anchor_utm": [
+        731113.5,
+        4988673.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Lower R2-3 V-bracket reach at Stanstead Plain / Rock Island, downstream of DANGER and km 35.",
+      "center_utm": [
+        727425,
+        4987724
+      ],
+      "grade": "R2-3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          727554,
+          4987701
+        ],
+        [
+          727296,
+          4987746
+        ]
+      ],
+      "raw_label": "R2-3",
+      "sheet": 1,
+      "anchor_utm": [
+        727425.0,
+        4987723.5
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Single-leader R3 rapid (label placed on right/north bank below canyon box), located between the two R2-3 reaches at Stanstead Plain.",
+      "center_utm": [
+        727211,
+        4987811
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          727211,
+          4987811
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        727211.0,
+        4987811.0
+      ],
+      "id": "R01-003"
+    },
+    {
+      "bank_notes": "Upper R2-3 V-bracket reach approaching the bike-path bridge between Stanstead Plain and Beebe Plain.",
+      "center_utm": [
+        727012,
+        4987938
+      ],
+      "grade": "R2-3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          727103,
+          4987858
+        ],
+        [
+          726922,
+          4988018
+        ]
+      ],
+      "raw_label": "R2-3",
+      "sheet": 1,
+      "anchor_utm": [
+        727012.5,
+        4987938.0
+      ],
+      "id": "R01-004"
+    },
+    {
+      "bank_notes": "Sous le pont de la piste cyclable (revision note box adjacent on left/south bank); single horizontal leader points directly to the bike-path (former railway) bridge crossing.",
+      "center_utm": [
+        726893,
+        4988040
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          726893,
+          4988040
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        726893.0,
+        4988040.0
+      ],
+      "id": "R01-005"
+    },
+    {
+      "bank_notes": "Upstream V-bracket of shared 'EV' label, in the gorge downstream of the bike-path bridge and upstream of the Route 247 Beebe Plain bridge.",
+      "center_utm": [
+        726507,
+        4988358
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          726680,
+          4988313
+        ],
+        [
+          726334,
+          4988404
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 1,
+      "anchor_utm": [
+        726507.0,
+        4988358.5
+      ],
+      "id": "R01-006"
+    },
+    {
+      "bank_notes": "V-bracket around the hairpin river bend at Beebe.",
+      "center_utm": [
+        725310,
+        4988184
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725389,
+          4988009
+        ],
+        [
+          725230,
+          4988359
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        725309.5,
+        4988184.0
+      ],
+      "id": "R01-007"
+    },
+    {
+      "bank_notes": "Downstream V-bracket of shared 'EV' label, running north from Beebe past Usine d'épuration des eaux to the access point just upstream of km 30.",
+      "center_utm": [
+        725269,
+        4988847
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725242,
+          4988398
+        ],
+        [
+          725296,
+          4989296
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 1,
+      "anchor_utm": [
+        725269.0,
+        4988847.0
+      ],
+      "id": "R01-008"
+    },
+    {
+      "bank_notes": "V-bracket rapid immediately below the Comestock Corners dam (barrage), spanning across the km 25 marker.",
+      "center_utm": [
+        725516,
+        4992805
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          725468,
+          4992673
+        ],
+        [
+          725565,
+          4992937
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725468,
+          4992673
+        ],
+        [
+          725565,
+          4992937
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        725516.5,
+        4992805.0
+      ],
+      "id": "R01-009"
+    },
+    {
+      "bank_notes": "Single-leader R2 with short bold cross-river bar downstream of km 25.",
+      "center_utm": [
+        725666,
+        4993122
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          725666,
+          4993122
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725666,
+          4993122
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        725666.0,
+        4993122.0
+      ],
+      "id": "R01-010"
+    },
+    {
+      "bank_notes": "Single-leader R1 with short bold cross-river bar approaching Tomifobia.",
+      "center_utm": [
+        725734,
+        4993258
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          725734,
+          4993258
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725734,
+          4993258
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        725734.0,
+        4993258.0
+      ],
+      "id": "R01-011"
+    },
+    {
+      "bank_notes": "Class III ledge with bold cross-river bar at Tomifobia, immediately upstream of the road bridge.",
+      "center_utm": [
+        725818,
+        4993483
+      ],
+      "grade": "S3",
+      "hatch_pts_utm": [
+        [
+          725818,
+          4993483
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          725818,
+          4993483
+        ]
+      ],
+      "raw_label": "S3",
+      "sheet": 1,
+      "anchor_utm": [
+        725818.0,
+        4993483.0
+      ],
+      "id": "R01-012"
+    },
+    {
+      "bank_notes": "Single-leader R2-3 with bold cross-river bar downstream of Tomifobia bridge, immediately upstream of the 15 m Chute.",
+      "center_utm": [
+        726150,
+        4993504
+      ],
+      "grade": "R2-3",
+      "hatch_pts_utm": [
+        [
+          726150,
+          4993504
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          726150,
+          4993504
+        ]
+      ],
+      "raw_label": "R2-3",
+      "sheet": 1,
+      "anchor_utm": [
+        726150.0,
+        4993504.0
+      ],
+      "id": "R01-013"
+    },
+    {
+      "bank_notes": "15 m waterfall at Tomifobia marked with bold cross-river bar immediately downstream of R2-3.",
+      "center_utm": [
+        726215,
+        4993510
+      ],
+      "grade": "Chute",
+      "hatch_pts_utm": [
+        [
+          726215,
+          4993510
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          726215,
+          4993510
+        ]
+      ],
+      "raw_label": "Chute",
+      "sheet": 1,
+      "anchor_utm": [
+        726215.0,
+        4993510.0
+      ],
+      "id": "R01-014"
+    },
+    {
+      "bank_notes": "Single-leader swift water (EV) between Tomifobia and km 20 (near Ruisseau Bay / Ruisseau Dufferin).",
+      "center_utm": [
+        727708,
+        4995105
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          727708,
+          4995105
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 1,
+      "anchor_utm": [
+        727708.0,
+        4995105.0
+      ],
+      "id": "R01-015"
+    },
+    {
+      "bank_notes": "Short thick black leader line extending WNW from top-left of 'EV' label onto Rivière Tomifobia beside the railway/bike-path corridor, ~180 m downstream of the orange road crossing.",
+      "center_utm": [
+        729025,
+        4997775
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          729025,
+          4997775
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 2,
+      "anchor_utm": [
+        729025.0,
+        4997775.0
+      ],
+      "id": "R02-016"
+    },
+    {
+      "bank_notes": "Short thick black SW-to-NE stroke immediately north of 'EV' label aligned with / pointing to the NE-trending river reach entering the eastward meander loop.",
+      "center_utm": [
+        729625,
+        4998575
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          729585,
+          4998545
+        ],
+        [
+          729665,
+          4998600
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 2,
+      "anchor_utm": [
+        729625.0,
+        4998572.5
+      ],
+      "id": "R02-017"
+    },
+    {
+      "bank_notes": "Short thick black leader line extending ENE from 'R1' label onto Rivière Tomifobia right at/immediately upstream of the Boynton road bridge (~390 m upstream of 15 km marker).",
+      "center_utm": [
+        729465,
+        4999310
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          729465,
+          4999310
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 2,
+      "anchor_utm": [
+        729465.0,
+        4999310.0
+      ],
+      "id": "R02-018"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 40,
+      "pt_utm": [
+        732159,
+        4989974
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 35,
+      "pt_utm": [
+        727983,
+        4987675
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 30,
+      "pt_utm": [
+        725304,
+        4989436
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 25,
+      "pt_utm": [
+        725519,
+        4992850
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 20,
+      "pt_utm": [
+        728499,
+        4995930
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        733665,
+        5008090
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 5,
+      "pt_utm": [
+        732670,
+        5004730
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 10,
+      "pt_utm": [
+        732070,
+        5002545
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 15,
+      "pt_utm": [
+        729655,
+        4999660
+      ],
+      "sheet": 2
+    }
+  ],
+  "camps": [
+    {
+      "code": "GC",
+      "notes": "Grand campement (white triangle 'GC'); leader points to river-right (east) bank near Mur / Beebe Junction, just downstream of km 30.",
+      "pt_utm": [
+        725373,
+        4989743
+      ],
+      "sheet": 1,
+      "id": "C01-001"
+    },
+    {
+      "code": "GC",
+      "notes": "Grand campement (white triangle 'GC'); long leader points to river-right (east) bank ~400 m downstream of km 20 near Ticehurst Corners.",
+      "pt_utm": [
+        728701,
+        4996289
+      ],
+      "sheet": 1,
+      "id": "C01-002"
+    },
+    {
+      "code": "GC",
+      "notes": "Grand campement (white triangle with bold 'GC' inside) with long horizontal leader line pointing west to Rivière Tomifobia near the MRC de Memphrémagog / MRC de Coaticook boundary and Ruisseau Ticehurst confluence.",
+      "pt_utm": [
+        728370,
+        4996370
+      ],
+      "sheet": 2,
+      "id": "C02-003"
+    }
+  ],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "access",
+      "name": "Accès / Mise à l'eau Beebe Junction (km 30)",
+      "notes": "Black rounded-square canoe-portager icon; leader line points directly to the river at the road crossing near Usine d'épuration des eaux, ~100 m upstream of the 30 km marker and immediately downstream of the EV reach.",
+      "pt_utm": [
+        725278,
+        4989337
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "access",
+      "name": "Ayer's Cliff",
+      "notes": "Black rounded-square canoe-portager access icon with leader pointing ESE to the road bridge over Rivière Tomifobia at the southern edge of Ayer's Cliff village (just downstream of 5 km marker).",
+      "pt_utm": [
+        732725,
+        5004955
+      ],
+      "sheet": 2,
+      "id": "A02-002"
+    },
+    {
+      "kind": "take_out",
+      "name": "Lac Massawippi (Baie Bacon / Baie Turner, km 0)",
+      "notes": "Black rounded-square canoe-portager access icon with leader pointing ESE to the peninsula shoreline between Baie Bacon and Baie Turner on Lac Massawippi (converging with the 0 km leader, immediately north of an NTS basemap campground symbol).",
+      "pt_utm": [
+        733650,
+        5008095
+      ],
+      "sheet": 2,
+      "id": "A02-003"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "unmapped_reach",
+      "label": "NON RELEVÉ",
+      "notes": "White boxed label with leader pointing to the upstream entry of the river on Sheet 01 (road crossing upstream of km 40, where the EV-R1 bracket begins).",
+      "pt_utm": [
+        733573,
+        4989179
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "hazard",
+      "label": "DANGER",
+      "notes": "White boxed hazard label with two leader lines bracketing the steep Rock Island cascade/falls reach along the Canada-US border from upstream [728623, 4987808] to downstream [727815, 4987545] (straddling km 35).",
+      "pt_utm": [
+        728222,
+        4987641
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "note",
+      "label": "R3 : Sous le pont de la piste cyclable",
+      "notes": "Revision note box along the Canada-US border clarifying the adjacent R3 rapid located directly under the bike-path (former railway) bridge at [726893, 4988040].",
+      "pt_utm": [
+        726893,
+        4988040
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    },
+    {
+      "kind": "hazard",
+      "label": "canyon - suite de cascades",
+      "notes": "White boxed hazard label (no leader line) placed beside the steep canyon/gorge between Stanstead Plain and Beebe; accompanied by the adjacent revision note box 'Canyon : non relevé'.",
+      "pt_utm": [
+        726552,
+        4988190
+      ],
+      "sheet": 1,
+      "id": "O01-004"
+    },
+    {
+      "kind": "note",
+      "label": "Canyon : non relevé",
+      "notes": "White boxed revision note placed immediately beside 'canyon - suite de cascades' (box center matches PDF text hint [726688.5, 4989922.0]).",
+      "pt_utm": [
+        726689,
+        4989922
+      ],
+      "sheet": 1,
+      "id": "O01-005"
+    },
+    {
+      "kind": "dam",
+      "label": "barrage",
+      "notes": "Dam at Comestock Corners marked with a bold cross-river black bar and leader line, immediately upstream of the first R2 rapid and ~270 m upstream of km 25.",
+      "pt_utm": [
+        725444,
+        4992594
+      ],
+      "sheet": 1,
+      "id": "O01-006"
+    },
+    {
+      "kind": "waterfall",
+      "label": "Chute",
+      "notes": "15 m waterfall at Tomifobia marked with a bold cross-river black bar and leader line immediately downstream of the R2-3 drop below Tomifobia bridge (also recorded in rapids array).",
+      "pt_utm": [
+        726215,
+        4993510
+      ],
+      "sheet": 1,
+      "id": "O01-007"
+    }
+  ],
+  "route_arrows": []
+}

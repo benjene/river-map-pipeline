@@ -1,0 +1,226 @@
+{
+  "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+  "epsg": 26918,
+  "counts": {
+    "rapids": 3,
+    "km_markers": 4,
+    "camps": 2,
+    "portages": 0,
+    "access_points": 3,
+    "pois_hazards": 3,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: Single-sheet guide map (PDF page 4) for Rivière Joseph (Aumond / Déléage, Outaouais), flowing south-to-north from Lac Joseph (put-in 'Départ' ~km 14.8) to Rivière Gatineau (0 km). All coordinates interpolated directly against the EPSG:26918 (NAD83 UTM Zone 18N) magenta/cyan 1000 m grid and 100 m border ticks, ignoring the base map's red dashed NAD27 UTM grid (offset ~225 m south). Base topo map labels on Rivière Gatineau ('Rapides Saint-Joseph', 'Rapides Moog', 'Rapide des Eaux') and the unsurveyed lower Joseph base-topo name ('Les Portes de l'Enfer') are not burned-in paddling annotations and were excluded from rapids. The unlabeled black vector >==< symbol across the channel at [432270, 5145670] (~km 6.3) is a drawn bridge icon rather than rapid wave chevrons, consistent with the guide narrative stating there are only two rapids ('les deux rapides de la section') between km 5 and km 15. No portages, hatch ticks, alternate island arms, or route arrows appear on this sheet."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Eau vive (swift) reach bracketed by two leader lines from ~km 14 ([433220, 5141360], near the 650 ft contour crossing) downstream to ~km 13.4 ([432810, 5141110]); encompasses the upper RI rapid near its midpoint. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        433030,
+        5141160
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          433220,
+          5141360
+        ],
+        [
+          432810,
+          5141110
+        ]
+      ],
+      "raw_label": "E.V.",
+      "sheet": 1,
+      "anchor_utm": [
+        433015.0,
+        5141235.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "Upper Class I rapid (~km 13.6) indicated by a single leader line pointing inside the E.V. swift reach. Narrative notes both rapids between km 5 and km 15 are very shallow at low water ('très maigre à eau basse dans les deux rapides de la section'). No cross-river hatch ticks drawn.",
+      "center_utm": [
+        433010,
+        5141140
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          433010,
+          5141140
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 1,
+      "anchor_utm": [
+        433010.0,
+        5141140.0
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "Lower Class I rapid (~km 5.6–5.8) bracketed by two leader lines from the boxed 'RI' label, just downstream of the drawn bridge symbol and upstream of the 5 km bend. Narrative notes both rapids between km 5 and km 15 are very shallow at low water. No cross-river hatch ticks drawn.",
+      "center_utm": [
+        432030,
+        5146155
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          432060,
+          5146090
+        ],
+        [
+          431990,
+          5146220
+        ]
+      ],
+      "raw_label": "RI",
+      "sheet": 1,
+      "anchor_utm": [
+        432025.0,
+        5146155.0
+      ],
+      "id": "R01-003"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 14,
+      "pt_utm": [
+        433210,
+        5141330
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 10,
+      "pt_utm": [
+        432220,
+        5142690
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 5,
+      "pt_utm": [
+        431540,
+        5146390
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        430340,
+        5149680
+      ],
+      "sheet": 1
+    }
+  ],
+  "camps": [
+    {
+      "code": "2D",
+      "notes": "Solid-outline white triangle with leader pointing to a rocky point/bend near km 13. Guide narrative: 'Un arrêt – habituellement pour dîner – près d’un cap rocheux au kilomètre 13 pourrait servir éventuellement de campement pour 2-3 tentes.'",
+      "pt_utm": [
+        432635,
+        5140910
+      ],
+      "sheet": 1,
+      "id": "C01-001"
+    },
+    {
+      "code": "Camping public projeté (2005)",
+      "notes": "Dashed-outline white triangle with leader pointing SSW to the north bank of Rivière Joseph just east of the Route 107 bridge at Sainte-Famille-d'Aumond (~km 5). Guide narrative notes a potential public campground discussed in 2005 along Rivière Joseph and Route 107.",
+      "pt_utm": [
+        431510,
+        5146490
+      ],
+      "sheet": 1,
+      "id": "C01-002"
+    }
+  ],
+  "portages": [],
+  "access_points": [
+    {
+      "kind": "put_in",
+      "name": "Départ",
+      "notes": "Black pennant flag with base dot and leader pointing to the road bridge at the outlet of Lac Joseph (~km 14.8, Déléage access).",
+      "pt_utm": [
+        433815,
+        5141540
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "bridge",
+      "name": "Unlabeled bridge symbol",
+      "notes": "Unlabeled black vector bridge symbol (>==< with splayed wing walls) drawn directly across the river channel (~km 6.3) between 'Chalet' and the lower 'RI' rapid. Note: the manifest legend summary tentatively described this as stacked double-wave chevrons for a Class I rapid, but close inspection shows a classic cartographic bridge icon, and the guide narrative explicitly confirms there are only two rapids ('les deux rapides de la section') between km 5 and km 15.",
+      "pt_utm": [
+        432270,
+        5145670
+      ],
+      "sheet": 1,
+      "id": "A01-002"
+    },
+    {
+      "kind": "take_out",
+      "name": "Arrivée",
+      "notes": "Black pennant flag with base dot and leader pointing north to the Route 107 bridge at Sainte-Famille-d'Aumond (~km 4.9, immediately downstream of the 5 km marker and at the upstream start of the 'Non relevé' lower section).",
+      "pt_utm": [
+        431410,
+        5146470
+      ],
+      "sheet": 1,
+      "id": "A01-003"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "landmark",
+      "label": "Chemin vu de la rivière",
+      "notes": "White boxed text callout with leader pointing ESE to the west bank of the river (~km 11.4) where a nearby road/track is visible from the water.",
+      "pt_utm": [
+        431730,
+        5141670
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "cabin",
+      "label": "Chalet",
+      "notes": "Text callout with leader pointing WNW to the east bank/channel of the river (~km 6.8) marking a chalet visible along the descent.",
+      "pt_utm": [
+        432280,
+        5145280
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "unsurveyed_section",
+      "label": "Non relevé",
+      "notes": "White boxed label with two black leader lines bracketing the unsurveyed lower ~5 km of Rivière Joseph from the Route 107 bridge at Sainte-Famille-d'Aumond (upstream leader tip: [431390, 5146480]) down through Les Portes de l'Enfer and Lac Saint-Joseph to the mouth on Rivière Gatineau (downstream leader tip: [430210, 5149600]). pt_utm marks the approximate river midpoint of this unsurveyed reach.",
+      "pt_utm": [
+        430850,
+        5148100
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    }
+  ],
+  "route_arrows": []
+}

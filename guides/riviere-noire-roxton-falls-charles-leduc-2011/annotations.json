@@ -1,0 +1,619 @@
+{
+  "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+  "epsg": 26918,
+  "counts": {
+    "rapids": 17,
+    "km_markers": 4,
+    "camps": 0,
+    "portages": 1,
+    "access_points": 3,
+    "pois_hazards": 3,
+    "route_arrows": 0
+  },
+  "sheet_notes": [
+    "s01: Sheet 01 (PDF page 3, EPSG:26918) covers Rivière Noire (Roxton Falls) flowing SE/East to NW/West from upstream of 85 km past Boscobel put-in, Béthanie bridge, and Camping de l'Île take-out to Roxton Falls. All 4 tiles inspected. This map style uses single or bifurcated black leader lines without cross-river hatch ticks (hatch_pts_utm left empty). The bold black 'N' arrow around [694600, 5043600] is the map's North arrow (pointing due north in these north-up tiles) rather than a river route arrow. Two 'NON RELEVÉ' reaches bracket unsurveyed water upstream of Boscobel and downstream of Camping de l'Île. No wilderness campsite icons or alternate-arm annotations appear on this sheet."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "",
+      "center_utm": [
+        702660,
+        5041620
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          702940,
+          5041840
+        ],
+        [
+          702340,
+          5041360
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        702640.0,
+        5041600.0
+      ],
+      "id": "R01-001"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        701950,
+        5041250
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          702340,
+          5041360
+        ],
+        [
+          701470,
+          5041410
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        701905.0,
+        5041385.0
+      ],
+      "id": "R01-002"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        701230,
+        5041560
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          701450,
+          5041410
+        ],
+        [
+          701130,
+          5041780
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        701290.0,
+        5041595.0
+      ],
+      "id": "R01-003"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        701220,
+        5042150
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          701130,
+          5041780
+        ],
+        [
+          701090,
+          5042470
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        701110.0,
+        5042125.0
+      ],
+      "id": "R01-004"
+    },
+    {
+      "bank_notes": "portage à G",
+      "center_utm": [
+        701120,
+        5042670
+      ],
+      "grade": "S5",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          701130,
+          5042670
+        ]
+      ],
+      "raw_label": "S5",
+      "sheet": 1,
+      "anchor_utm": [
+        701130.0,
+        5042670.0
+      ],
+      "id": "R01-005"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        700990,
+        5042820
+      ],
+      "grade": "R2-3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          701160,
+          5042730
+        ],
+        [
+          700840,
+          5042910
+        ]
+      ],
+      "raw_label": "R2-3",
+      "sheet": 1,
+      "anchor_utm": [
+        701000.0,
+        5042820.0
+      ],
+      "id": "R01-006"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        700560,
+        5043280
+      ],
+      "grade": "R1-2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          700840,
+          5042910
+        ],
+        [
+          700460,
+          5043610
+        ]
+      ],
+      "raw_label": "R1-2",
+      "sheet": 1,
+      "anchor_utm": [
+        700650.0,
+        5043260.0
+      ],
+      "id": "R01-007"
+    },
+    {
+      "bank_notes": "Approaching Chemin de Béthanie bridge",
+      "center_utm": [
+        700390,
+        5043710
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          700460,
+          5043640
+        ],
+        [
+          700330,
+          5043770
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        700395.0,
+        5043705.0
+      ],
+      "id": "R01-008"
+    },
+    {
+      "bank_notes": "Long ~6 km reach downstream of Béthanie bridge, punctuated mid-reach by S2 at [698540, 5044650]",
+      "center_utm": [
+        698200,
+        5044900
+      ],
+      "grade": "R1-2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          700190,
+          5043730
+        ],
+        [
+          696920,
+          5046480
+        ]
+      ],
+      "raw_label": "R1-2",
+      "sheet": 1,
+      "anchor_utm": [
+        698555.0,
+        5045105.0
+      ],
+      "id": "R01-009"
+    },
+    {
+      "bank_notes": "Embedded mid-reach inside the long R1-2 stretch",
+      "center_utm": [
+        698540,
+        5044650
+      ],
+      "grade": "S2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          698540,
+          5044650
+        ]
+      ],
+      "raw_label": "S2",
+      "sheet": 1,
+      "anchor_utm": [
+        698540.0,
+        5044650.0
+      ],
+      "id": "R01-010"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        696830,
+        5046730
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          697000,
+          5046560
+        ],
+        [
+          696670,
+          5046910
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        696835.0,
+        5046735.0
+      ],
+      "id": "R01-011"
+    },
+    {
+      "bank_notes": "Passes under road bridge at [696340, 5047220]",
+      "center_utm": [
+        696430,
+        5047140
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          696670,
+          5046910
+        ],
+        [
+          696180,
+          5047410
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 1,
+      "anchor_utm": [
+        696425.0,
+        5047160.0
+      ],
+      "id": "R01-012"
+    },
+    {
+      "bank_notes": "sous la passerelle (upstream ledge of double drop under metal footbridge)",
+      "center_utm": [
+        696140,
+        5047440
+      ],
+      "grade": "S5-6",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          696140,
+          5047440
+        ]
+      ],
+      "raw_label": "S5-6",
+      "sheet": 1,
+      "anchor_utm": [
+        696140.0,
+        5047440.0
+      ],
+      "id": "R01-013"
+    },
+    {
+      "bank_notes": "sous la passerelle (downstream ledge of double drop under metal footbridge)",
+      "center_utm": [
+        696100,
+        5047460
+      ],
+      "grade": "S5",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          696100,
+          5047460
+        ]
+      ],
+      "raw_label": "S5",
+      "sheet": 1,
+      "anchor_utm": [
+        696100.0,
+        5047460.0
+      ],
+      "id": "R01-014"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        695710,
+        5047560
+      ],
+      "grade": "R3-4",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          696060,
+          5047470
+        ],
+        [
+          695350,
+          5047660
+        ]
+      ],
+      "raw_label": "R3-4",
+      "sheet": 1,
+      "anchor_utm": [
+        695705.0,
+        5047565.0
+      ],
+      "id": "R01-015"
+    },
+    {
+      "bank_notes": "",
+      "center_utm": [
+        694950,
+        5047630
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          695320,
+          5047660
+        ],
+        [
+          694560,
+          5047610
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 1,
+      "anchor_utm": [
+        694940.0,
+        5047635.0
+      ],
+      "id": "R01-016"
+    },
+    {
+      "bank_notes": "Ends at Camping de l'Île take-out",
+      "center_utm": [
+        694180,
+        5047810
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          694500,
+          5047610
+        ],
+        [
+          694030,
+          5048120
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 1,
+      "anchor_utm": [
+        694265.0,
+        5047865.0
+      ],
+      "id": "R01-017"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 85,
+      "pt_utm": [
+        704145,
+        5043020
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 80,
+      "pt_utm": [
+        701080,
+        5042520
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 75,
+      "pt_utm": [
+        697690,
+        5045100
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 70,
+      "pt_utm": [
+        694940,
+        5047590
+      ],
+      "sheet": 1
+    }
+  ],
+  "camps": [],
+  "portages": [
+    {
+      "bank": "G",
+      "end_utm": [
+        701090,
+        5042720
+      ],
+      "length_m": null,
+      "notes": "Labelled 'portage à G' beneath the Canyon S5 label; dashed/dotted black trail drawn along river left (west bank) bypassing the S5 ledge.",
+      "start_utm": [
+        701070,
+        5042560
+      ],
+      "trail_pts_utm": [
+        [
+          701070,
+          5042560
+        ],
+        [
+          701065,
+          5042640
+        ],
+        [
+          701090,
+          5042720
+        ]
+      ],
+      "sheet": 1,
+      "anchor_utm": [
+        701070,
+        5042560
+      ],
+      "id": "P01-001"
+    }
+  ],
+  "access_points": [
+    {
+      "kind": "put_in",
+      "name": "Boscobel",
+      "notes": "Black rounded-square paddler icon (at ~[703720, 5041150]) with leader pointing to the river at the Boscobel road bridge.",
+      "pt_utm": [
+        702950,
+        5041860
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "access",
+      "name": "Pont du chemin de Béthanie",
+      "notes": "Black rounded-square paddler icon (at ~[701020, 5044550]) with leader pointing to river right immediately upstream of the Chemin de Béthanie road bridge (bridge crossing at [700230, 5043770]).",
+      "pt_utm": [
+        700300,
+        5043830
+      ],
+      "sheet": 1,
+      "id": "A01-002"
+    },
+    {
+      "kind": "take_out",
+      "name": "Camping de l'Île",
+      "notes": "Black rounded-square paddler icon labelled 'Camping de l'Île' (at ~[694330, 5049270]) with leader pointing to river right at Camping de l'Île.",
+      "pt_utm": [
+        693930,
+        5048190
+      ],
+      "sheet": 1,
+      "id": "A01-003"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "unsurveyed_reach",
+      "label": "NON RELEVÉ",
+      "notes": "Bifurcated leader bracketing the unsurveyed reach upstream of the Boscobel put-in, from near the east map edge [705300, 5043190] downstream to [703010, 5041930].",
+      "pt_utm": [
+        703010,
+        5041930
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "bridge",
+      "label": "sous la passerelle",
+      "notes": "Bracketed burned-in annotation above S5-6 and S5 indicating the metal footbridge spanning the double ledge (narrative recommends river-left portage, though no dashed portage track is drawn on the map here).",
+      "pt_utm": [
+        696120,
+        5047450
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "unsurveyed_reach",
+      "label": "NON RELEVÉ",
+      "notes": "Bifurcated leader bracketing the unsurveyed reach downstream of Camping de l'Île take-out (through Roxton Falls / Chutes de Roxton Falls), from [693860, 5048040] downstream to the NW map edge [691940, 5049910].",
+      "pt_utm": [
+        693860,
+        5048040
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    }
+  ],
+  "route_arrows": []
+}

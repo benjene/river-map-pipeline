@@ -1,0 +1,17 @@
+{
+  "river": "Beaurivage",
+  "river_slug": "beaurivage",
+  "guides": [
+    "riviere-beaurivage-basse-andre-faubert-2022"
+  ],
+  "counts": {
+    "channel": 1,
+    "route_gaps": 0,
+    "rapids": 19,
+    "portages": 0,
+    "camps": 0,
+    "access_points": 4,
+    "km_markers": 5,
+    "pois": 7
+  }
+}

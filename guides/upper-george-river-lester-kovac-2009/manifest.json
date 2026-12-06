@@ -1,0 +1,107 @@
+{
+  "datum_hint": "WGS84_relabelled_NAD27",
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "guide_kind": "expedition_river",
+  "guide_slug": "upper-george-river-lester-kovac-2009",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "boxed_inside",
+  "km_direction": "from_mouth",
+  "legend_summary": "No formal legend page or symbol key is included; page 1 states Maps 1-6 are base topographic maps only. Observed burned-in annotations: black-outlined white ovals with bold numbers (occasionally with pointer arrows) = river distance in km upstream from Kangiqsualujjuaq (609 to 550); black-outlined white rectangular boxes with thick black line ticks (horizontal box on vertical grid line, vertical box on horizontal grid line) = full WGS84 UTM Zone 20U coordinates printed onto NAD27 1 km grid lines; corner stamps = sheet number (Map 1-7), WGS 1984, and zone 20U. On Map 7 (p8, Lac Elson) only: hollow black triangle with UTM coordinates and arrow = campsite; text annotations = rapid classes/hazards ('R2-3', 'shallow R2', 'rock garden') and tributary/route arrows. Base NTS 1:50,000 topo symbols include 'F' in dashed outlines for forest, marsh tufts, contour lines/spot elevations in metres, and '+' shoal/rock symbols.",
+  "map_family": "F4_bw_topo_scan",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Lac Jannière",
+    "Lac La Pinaudière",
+    "Lac Juillet",
+    "Rivière George",
+    "Lac Elson",
+    "West George River"
+  ],
+  "nts_sheets": [],
+  "observed_flow_text": null,
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "narrative_text"
+    },
+    {
+      "page": 2,
+      "role": "river_sheet"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    },
+    {
+      "page": 4,
+      "role": "river_sheet"
+    },
+    {
+      "page": 5,
+      "role": "river_sheet"
+    },
+    {
+      "page": 6,
+      "role": "river_sheet"
+    },
+    {
+      "page": 7,
+      "role": "river_sheet"
+    },
+    {
+      "page": 8,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Stitched NTS sheet paste seams appear on Maps 2, 3, 4, 5, and 7 (p3, p4, p5, p6, p8): vertical seams on p3/p4/p5/p8 and a horizontal seam near the bottom of p6 join sheets with different monochrome water fills (dark olive-grey vs pale bluish-grey) and slight grid-line alignment steps across the seam (clearly visible on p5 east of 6072213).",
+    "WGS84-relabelled NAD27 grid: all map sheets are stamped 'WGS 1984 20U', but the boxed full UTM labels along the native 1 km NTS grid lines are non-round shifted values (e.g., 430051 / 6078230 on Map 1; 429051 / 6072213 on Map 4) with slightly varying northing offsets (+230 m vs +213 m), so georeferencing must use each sheet's exact printed coordinates rather than assuming round 1000 m WGS84 grid lines.",
+    "Auto-triage misclassified this guide as F3_cropped_color_topo due to muted olive/blue-grey water fill saturation (sat_p95=27.0), but there is no colour topo symbology or blue grid (blue_frac=0.0013); it is a flat ~110 ppi monochrome Kovac topo scan (F4_bw_topo_scan) with thin black 1 km grids and burned-in black-and-white marks.",
+    "No field rapid survey on Maps 1-6: page 1 explicitly states the author only assembled topographic maps for Lac Jannière to Lac Elson (map work/text by Lester Kovac, summer 2008; formatting by Charles Leduc, fall 2008). Maps 1-6 have only km ovals and one historical route note on Map 3 ('Herb Pohl's route to access Kanairiktok River (1980)'), whereas Map 7 (p8, Lac Elson) contains whitewater/camp annotations ('R2-3', 'shallow R2', 'rock garden', camp triangle with UTM).",
+    "Dual '555' km markers appear on Map 7 (p8) at the Lac Elson confluence—one on the West George River entering from the west and one on the main George River entering from the southeast—merging toward km 550 at the northern outlet of Lac Elson.",
+    "All 7 map sheets are North-up landscape, but headwater flow loops through braided lakes in changing directions (east/south across Maps 1-3, southwest/west through Lac Juillet on Maps 4-5, then northwest/north to Lac Elson on Maps 6-7), so channel tracing should follow decreasing km ovals (609 to 550)."
+  ],
+  "survey_date": null,
+  "catalog_row": {
+    "guide_slug": "upper-george-river-lester-kovac-2009",
+    "file": "upper-george-river-lester-kovac-2009.pdf",
+    "watershed": "10 - Baie d'Ungava",
+    "river": "Upper George River Lester Kovac 2009",
+    "section": "",
+    "difficulty": "",
+    "environment": "",
+    "length_raw": "",
+    "length_km": "",
+    "author": "Lester Kovac",
+    "year": "2009",
+    "meta": "",
+    "map": "Upper George River",
+    "url": "https://cartespleinair.org/cartes/upper-george-river-lester-kovac-2009",
+    "mb": "2.0",
+    "pages": "8",
+    "pages_with_large_raster": "7",
+    "vector_map_pages": "0",
+    "total_images": "7",
+    "median_raster_ppi": "110.1",
+    "max_raster_px": "1260x936",
+    "text_chars": "3325",
+    "map_page_text_median": "0",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "27.0",
+    "sample_blue_frac": "0.0013",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "",
+    "rapid_grade_tokens": "0",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "expedition_river",
+    "wave": "wave_4_northern_bw_topo"
+  }
+}

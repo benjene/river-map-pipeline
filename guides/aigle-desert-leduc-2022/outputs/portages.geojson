@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "portages",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"P04-001","sheet":4,"length_m":null,"bank":"D","dist_km":14.623,"notes":"Labelled 'P à D' directly beneath 'Chute-2m' (Cascade de l'Aigle); portage on river right (east bank) past the 2m waterfall; exact length not printed on map.","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.317590823064833,46.224678677154813],[-76.316435924501036,46.225186988317596]]}}
+]
+}

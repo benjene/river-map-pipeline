@@ -1,0 +1,17 @@
+{
+  "river": "Saint-Maurice",
+  "river_slug": "saint-maurice",
+  "guides": [
+    "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005"
+  ],
+  "counts": {
+    "channel": 2,
+    "route_gaps": 1,
+    "rapids": 3,
+    "portages": 0,
+    "camps": 0,
+    "access_points": 1,
+    "km_markers": 3,
+    "pois": 3
+  }
+}

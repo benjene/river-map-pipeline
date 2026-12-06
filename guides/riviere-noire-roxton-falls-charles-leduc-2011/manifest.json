@@ -1,0 +1,97 @@
+{
+  "datum_hint": "unknown",
+  "grid_color": "blue",
+  "grid_spacing_m": 1000,
+  "guide_kind": "whitewater_river",
+  "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+  "has_km_markers": true,
+  "has_printed_grid_labels": "none",
+  "km_direction": "from_mouth",
+  "legend_summary": "No explicit printed legend box. Page 3 uses burned-in black annotations: rapid class labels ('R1', 'R1-2', 'R2', 'R2-3', 'R3', 'R3-4') and ledge/drop labels ('S2', 'S5', 'S5-6') with single or bifurcated leader lines bracketing river reaches; 'sous la passerelle' bracket for double ledge under metal footbridge; dotted/dashed track on river left with 'portage à G' at canyon S5 ledge; black rounded-square icons with white paddler silhouette marking river access (Boscobel put-in, Béthanie bridge intermediate access, Camping de l'Île take-out); white bordered ovals with leader lines for km markers ('85 km' down to '70 km'); 'NON RELEVÉ' with bifurcated lines bracketing unsurveyed reaches upstream of put-in and downstream of take-out; bold black 'N' arrow pointing right.",
+  "map_family": "F3_cropped_color_topo",
+  "marks_burned_in": true,
+  "named_landmarks": [
+    "Rivière Noire",
+    "Roxton Falls",
+    "Ruisseau Castagne",
+    "Roxton-Est",
+    "Cours d'eau Canton de Béthanie",
+    "Béthanie",
+    "Cours d'eau Lambert",
+    "Ruisseau Saint-Onge",
+    "Cours d'eau Demers",
+    "Boscobel"
+  ],
+  "nts_sheets": [
+    "31H/08",
+    "31H/09",
+    "31H/10"
+  ],
+  "observed_flow_text": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+  "page_roles": [
+    {
+      "page": 1,
+      "role": "access_map"
+    },
+    {
+      "page": 2,
+      "role": "narrative_text"
+    },
+    {
+      "page": 3,
+      "role": "river_sheet"
+    }
+  ],
+  "special_quirks": [
+    "Page 3 river sheet is rotated 90° clockwise (North arrow points right; West is up, North is right, East is down, South is left) with slight additional ~1.5-2° UTM grid tilt; river flows roughly bottom-left (SE, Boscobel) to top-right (NW, Roxton Falls).",
+    "Page 3 is a 3-sheet 1:50,000 NTS mosaic (31H/08, 31H/09, 31H/10) with subtle paste seams along 72°30'W (horizontally near 70 km / R2, minor road/contour shift) and 45°30'N (vertically near left margin west of Béthanie/Boscobel).",
+    "PDF resource dictionary shares both raster images (Im12 2400x3150 and Im4 1200x1200) across all 3 pages even though Im4 is only drawn on Page 1 (road access inset) and Im12 only on Page 3 (river sheet), causing automated scans to overcount raster map pages as 3.",
+    "On Page 3, only the top-left title box ('Rivière Noire / Roxton Falls') is PDF text/vector; all rapid, ledge, km, portage, access, and North-arrow marks are burned into raster Im12.",
+    "The '80 km' oval label is rotated 90° clockwise (vertical text) while '70 km', '75 km', and '85 km' are horizontal.",
+    "Page 1 combines intro narrative, Fiche technique, and driving/shuttle text with an embedded regional road access map, and includes explicit WGS84 Google Maps coordinates for take-out/Camping de l'Île (45.5605, -72.516203) and put-in/Boscobel (45.501, -72.402), though the topo sheet datum itself is unprinted.",
+    "Page 1 CEHQ gauge text cites station '030403' while the hyperlink points to 'NoStation=030304'.",
+    "Two major ledge hazards requiring scouting/portage on river left: canyon S5 ledge (hydraulic/rappel at high water) and double ledge S5-6 + S5 (4 m first drop) under a metal footbridge ('sous la passerelle')."
+  ],
+  "survey_date": "2003-03-29",
+  "catalog_row": {
+    "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+    "file": "riviere-noire-roxton-falls-charles-leduc-2011.pdf",
+    "watershed": "03 - Saint-Laurent sud-ouest",
+    "river": "Noire (Roxton Falls)",
+    "section": "Roxton Falls",
+    "difficulty": "4 - Advanced",
+    "environment": "B — Mixte",
+    "length_raw": "15 km",
+    "length_km": "15.0",
+    "author": "Charles Leduc",
+    "year": "2011",
+    "meta": "Rivière Noire - Roxton Falls Charles Leduc 2011",
+    "map": "Rivière Noire - Roxton Falls",
+    "url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+    "mb": "0.58",
+    "pages": "3",
+    "pages_with_large_raster": "3",
+    "vector_map_pages": "0",
+    "total_images": "6",
+    "median_raster_ppi": "282.4",
+    "max_raster_px": "2400x3150",
+    "text_chars": "5503",
+    "map_page_text_median": "2652",
+    "is_geopdf": "False",
+    "geopdf_crs": "",
+    "sample_color_mode": "color",
+    "sample_sat_p95": "31.0",
+    "sample_blue_frac": "0.026",
+    "datum_mentions": "0",
+    "nad27_mentions": "0",
+    "nad83_mentions": "0",
+    "wgs84_mentions": "0",
+    "utm_zones": "",
+    "scales": "",
+    "nts_sheets": "31H/08;31H/09;31H/10",
+    "rapid_grade_tokens": "17",
+    "auto_family": "F3_cropped_color_topo",
+    "guide_kind": "whitewater_river",
+    "wave": "wave_3_leduc_faubert"
+  }
+}

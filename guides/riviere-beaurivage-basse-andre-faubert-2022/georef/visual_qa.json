@@ -1,0 +1,9 @@
+[
+  {
+    "estimated_offset_m": 10,
+    "issue_code": "none",
+    "notes": "Clean georeferencing across all four corners and center (~0\u201315 m overall; ~1 px \u2248 8.2 m). Center: Chute Chaudi\u00e8re, West-Jonction island/pond, Pointe Saint-Gr\u00e9goire confluence (0 km), and Rivi\u00e8re Beaurivage meanders past Moulin Gosselin and 2\u20134 km align tightly with cyan Toporama banks (~0\u20132 px / 0\u201316 m). NW & NE corners: Autoroute 20 interchanges, Charny and Saint-R\u00e9dempteur street grids, Joffre rail yard, and edge roads continue seamlessly into ESRI satellite imagery (~0\u20131 px / 0\u20138 m). SW & SE corners: St-\u00c9tienne-de-Lauzon grid, Pont Larochelle/6\u20138 km Beaurivage bends, Autoroute 73 bridge, and Rivi\u00e8re Chaudi\u00e8re islands (\u00cele \u00e0 Topping, \u00cele Xavier-Guay, \u00cele aux Sucres) align within ~1\u20132 px (~8\u201316 m) of cyan shorelines and satellite features. No NAD27 datum shift, paste seam, or corner scale/rotation error; minor cyan lines in urban/golf/field areas (e.g. near D\u00e9charge and St-\u00c9tienne-de-Lauzon) are modern ditches/culverts not shown on the base topo.",
+    "sheet": 1,
+    "status": "pass"
+  }
+]

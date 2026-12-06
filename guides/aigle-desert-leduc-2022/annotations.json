@@ -1,0 +1,2193 @@
+{
+  "guide_slug": "aigle-desert-leduc-2022",
+  "epsg": 26918,
+  "counts": {
+    "rapids": 31,
+    "km_markers": 24,
+    "camps": 56,
+    "portages": 1,
+    "access_points": 16,
+    "pois_hazards": 18,
+    "route_arrows": 3
+  },
+  "sheet_notes": [
+    "s01: Sheet 01 (PDF page 5, titled 'Carte 5 de 5 — Rivière Désert', EPSG:26918 / UTM 18N) covers the lower ~17 km of Rivière Désert down to 0 km at its confluence with Rivière Gatineau in Maniwaki. Consistent with the guide narrative ('19 km d'eau calme avec de nombreuses plages de sable'), there are zero rapids, hatches, ledges, dams, or portages on this sheet. All burned-in paddling annotations are rotated 180° (northern/middle section) or 90° CW (southern/Maniwaki section) relative to north-up tiles. One campsite triangle at the very top margin of tile_01 (~E 420680, N 5142400) is truncated by the northern sheet/tile border so its rating code is unreadable (recorded as code '?' with uncertain: true; its leader clearly lands at [421320, 5141660]). The 8 km oval uses a crisp L-shaped leader line going east then turning 90° south to the riverbank at [421370, 5137410]. A large black 'N' arrow in the southeast corner (~E 428550, N 5134700) is the map's north arrow (excluded from route_arrows), and small base-map symbols in Maniwaki (NTS seaplane anchorage cross and tourist-centre tent triangle) are topographic base-map symbols rather than Leduc paddling icons.",
+    "s02: Carte 4 de 5 (PDF page 6) covers the lower ~14 km of Rivière de l'Aigle (km 12 -> 8 -> 4 -> 0 at confluence) flowing NE/E, joining Rivière Désert near Pont de l'Aigle, and then Rivière Désert flowing S (km 20 -> 16 -> 12 -> 8). Note that km 12 and km 8 appear on BOTH rivers (Rivière de l'Aigle counts down to 0 km at its mouth; Rivière Désert counts down to Maniwaki). Map annotations rotate to follow river direction: north-up on SW Rivière de l'Aigle, 90° CW on E-flowing lower Rivière de l'Aigle, and 180° inverted (south-up) on S-flowing Rivière Désert. Four solid black house/chalet icons (two north-up on Rivière de l'Aigle at 415260,5143600 & 415280,5143780; two south-up on Rivière Désert at 420970,5142710 & 420770,5142170) are recorded as cabins (note their silhouette could superficially resemble stubby arrows, but they sit inland/on riverbanks beside roads and rotate with local text orientation). Clipped vehicle/canoe access square and 3B campsite leader appear at the western sheet border (overlap with Carte 3 de 5). No portages on this sheet.",
+    "s03: Sheet 03 (Carte 3 de 5, Rivière de l'Aigle, EPSG:26918) covers km 36 (SW) downstream to ~km 11.5 (NE). All coordinates interpolated against the EPSG:26918 purple dashed grid / margin ticks (ignoring the older offset NAD27 blue topo grid). Key cartographic notes: (1) A large text box in the SE corner explains that the 1990 base topo meanders have been manually redrawn/corrected for cutoff meanders ('délaissés') at km 20, 18, 11.5, and 7.5—the manually drawn straight cutoff neck is clearly visible at km 20 (E 411160..411430, N 5138520) and shifted meanders around km 18 (E 411800..412150, N 5138700..5139000). (2) Leduc uses single grade labels with forked twin leaders for distinct pairs of nearby rapids/swifts (the R1 pair at N 5132400..5132565, the R1 pair bracketing R2-3 and R2 at Rapides Johnson, and the EV pair at N 5133870 and N 5134495); each individual rapid/swift has been extracted separately. (3) At the extreme SW neatline corner (E 403900..404250, N 5129660..5129920), a partial clipped '2' and diagonal line from the adjacent sheet/margin appears off the river channel; not extracted as a rapid/camp since its label is clipped off-sheet and anchor lies outside the river here. (4) No portages or river route arrows appear on this sheet. (5) The 12 km marker's faint straight black leader rises NNE from top of the oval (413935,5141165) to the south bank at [414060, 5141625], matching ~4.0 km river distance below 16 km.",
+    "s04: Sheet 04 ('Carte 2 de 5 - Rivière de l'Aigle', PDF p8, EPSG:26918) covers Rivière de l'Aigle flowing S->NNE from upstream of km 52 (Le Nid de l'Aigle / Cascade de l'Aigle) to downstream of km 36 (past Rapides Canyon to the NE corner near 4C), plus the annotated tributary Rivière du Hibou flowing W->E into Auberge Black Rollway (6 rapids marked is_alternate_arm=true, a Barrage dam, and a vehicle access point). Note the small island split near campsite 2B (E 402750..402830, N 5128200..5128275) where the NW channel is labelled EV and the SE channel is labelled R1-2, immediately followed downstream by a 310m bracketed EV swift. In the NE corner, campsite triangle '4C' is slightly clipped at the eastern map neatline and paired side-by-side with an unlabelled black canoe-carry access square sharing a single vertical leader to [405580, 5130890]. No inter-sheet overlap bar was present on this sheet; base-map NTS km numbers (18..30) along E ~397500 and the north arrow at E 405050 were ignored.",
+    "s05: Sheet 05 (PDF p. 9, 'Carte 1 de 5 Rivière de l'Aigle', title box in SW corner of tile 3 around E 395150..396000, N 5108900..5111350; map North arrow 'N' in tiles 2 & 4 at ~[407850, 5115000], not a route arrow). Covers the upper Rivière de l'Aigle from Lac de l'Aigle / Lac Michel / Baie Charlie (E ~406200) flowing SW/W past 68 km and 64 km, then turning NNW past the ~km 61 bridge, 60 km, Lac Vert access/campground, and 56 km to the north sheet edge (~km 53.5 near Le Nid de l'Aigle, E ~398320, N 5119005). Consistent with the guide narrative, the section upstream of ~km 61 is bracketed 'NON RELEVÉ' (an unannotated basemap road bridge crosses the unsurveyed river at ~[403800, 5113100]), and the surveyed reach from ~km 61 to the north edge (~km 53.5) is entirely calm water with zero rapids, swifts, portages, or wilderness campsite triangles (the R1 and chute at km 52 lie further downstream on Sheet 06). The N-S long-dash-dot line near E 398200..398300 is the MRC de Pontiac / MRC Vallée-de-la-Gatineau administrative boundary on the topographic basemap, not a portage or overlap bar."
+  ],
+  "rapids": [
+    {
+      "bank_notes": "Rivière de l'Aigle between km 12 and km 8; label EV on river right (SE) bank at (414490, 5141880) beside hatched section.",
+      "center_utm": [
+        414290,
+        5141900
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          414240,
+          5141840
+        ],
+        [
+          414340,
+          5141950
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [],
+      "raw_label": "EV",
+      "sheet": 2,
+      "anchor_utm": [
+        414290.0,
+        5141895.0
+      ],
+      "id": "R02-001"
+    },
+    {
+      "bank_notes": "Rivière de l'Aigle upstream of km 8 (lower of two adjacent EV labels); label EV at (414950, 5143700) on NW bank beside hatched channel just south of cabins.",
+      "center_utm": [
+        415120,
+        5143530
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          415060,
+          5143550
+        ],
+        [
+          415180,
+          5143510
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [],
+      "raw_label": "EV",
+      "sheet": 2,
+      "anchor_utm": [
+        415120.0,
+        5143530.0
+      ],
+      "id": "R02-002"
+    },
+    {
+      "bank_notes": "Rivière de l'Aigle upstream of km 8 (upper of two adjacent EV labels); label EV at (415090, 5143960) with bent black leader going east to (415400, 5143900) then south to river bend at (415380, 5143740) east of cabins.",
+      "center_utm": [
+        415380,
+        5143740
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          415360,
+          5143700
+        ],
+        [
+          415440,
+          5143750
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          415380,
+          5143740
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 2,
+      "anchor_utm": [
+        415400.0,
+        5143725.0
+      ],
+      "id": "R02-003"
+    },
+    {
+      "bank_notes": "Rivière Désert just downstream of km 20 / Pont de l'Aigle; inverted label R1 at (420800, 5143680) on river right (west) bank beside bend.",
+      "center_utm": [
+        421050,
+        5143680
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          420920,
+          5143850
+        ],
+        [
+          420950,
+          5143520
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [],
+      "raw_label": "R1",
+      "sheet": 2,
+      "anchor_utm": [
+        420935.0,
+        5143685.0
+      ],
+      "id": "R02-004"
+    },
+    {
+      "bank_notes": "Short R1 just upstream of km 32.",
+      "center_utm": [
+        406515,
+        5131265
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          406500,
+          5131255
+        ],
+        [
+          406530,
+          5131275
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          406515,
+          5131265
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        406515.0,
+        5131265.0
+      ],
+      "id": "R03-005"
+    },
+    {
+      "bank_notes": "Upstream rapid of a pair sharing a single 'R1' label with a forked leader.",
+      "center_utm": [
+        407620,
+        5132410
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          407595,
+          5132385
+        ],
+        [
+          407655,
+          5132445
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          407620,
+          5132400
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        407625.0,
+        5132415.0
+      ],
+      "id": "R03-006"
+    },
+    {
+      "bank_notes": "Downstream rapid of a pair sharing a single 'R1' label with a forked leader (~140 m downstream of previous R1).",
+      "center_utm": [
+        407720,
+        5132555
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          407700,
+          5132525
+        ],
+        [
+          407740,
+          5132585
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          407730,
+          5132565
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        407720.0,
+        5132555.0
+      ],
+      "id": "R03-007"
+    },
+    {
+      "bank_notes": "Swift (EV) at narrow river bend upstream of Rapides Johnson; no cross-river hatch bars drawn.",
+      "center_utm": [
+        407835,
+        5132930
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          407835,
+          5132930
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 3,
+      "anchor_utm": [
+        407835.0,
+        5132930.0
+      ],
+      "id": "R03-008"
+    },
+    {
+      "bank_notes": "Rapides Johnson — upstream R1 (lower branch of forked left-side 'R1' label).",
+      "center_utm": [
+        408320,
+        5133565
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          408315,
+          5133555
+        ],
+        [
+          408325,
+          5133575
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408320,
+          5133565
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        408320.0,
+        5133565.0
+      ],
+      "id": "R03-009"
+    },
+    {
+      "bank_notes": "Rapides Johnson — R2-3 drop immediately downstream of upstream R1.",
+      "center_utm": [
+        408335,
+        5133670
+      ],
+      "grade": "R2-3",
+      "hatch_pts_utm": [
+        [
+          408330,
+          5133650
+        ],
+        [
+          408340,
+          5133690
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408335,
+          5133670
+        ]
+      ],
+      "raw_label": "R2-3",
+      "sheet": 3,
+      "anchor_utm": [
+        408335.0,
+        5133670.0
+      ],
+      "id": "R03-010"
+    },
+    {
+      "bank_notes": "Rapides Johnson — R2 drop immediately downstream of R2-3.",
+      "center_utm": [
+        408345,
+        5133740
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          408340,
+          5133725
+        ],
+        [
+          408350,
+          5133760
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408345,
+          5133740
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 3,
+      "anchor_utm": [
+        408345.0,
+        5133742.5
+      ],
+      "id": "R03-011"
+    },
+    {
+      "bank_notes": "Rapides Johnson — downstream R1 immediately below R2 (upper branch of forked left-side 'R1' label).",
+      "center_utm": [
+        408350,
+        5133795
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          408345,
+          5133785
+        ],
+        [
+          408355,
+          5133805
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408345,
+          5133795
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        408350.0,
+        5133795.0
+      ],
+      "id": "R03-012"
+    },
+    {
+      "bank_notes": "Lower branch of forked 'EV' label, pointing just downstream of Rapides Johnson above the small island; no cross-river hatch bars drawn.",
+      "center_utm": [
+        408370,
+        5133870
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408370,
+          5133870
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 3,
+      "anchor_utm": [
+        408370.0,
+        5133870.0
+      ],
+      "id": "R03-013"
+    },
+    {
+      "bank_notes": "R1 immediately downstream of the small island below Rapides Johnson (east-side 'R1' label).",
+      "center_utm": [
+        408615,
+        5134145
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          408600,
+          5134130
+        ],
+        [
+          408625,
+          5134160
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408615,
+          5134145
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 3,
+      "anchor_utm": [
+        408612.5,
+        5134145.0
+      ],
+      "id": "R03-014"
+    },
+    {
+      "bank_notes": "Upper branch of forked 'EV' label, pointing just upstream of km 28; no cross-river hatch bars drawn.",
+      "center_utm": [
+        408755,
+        5134495
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          408755,
+          5134495
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 3,
+      "anchor_utm": [
+        408755.0,
+        5134495.0
+      ],
+      "id": "R03-015"
+    },
+    {
+      "bank_notes": "Unrated rapid ('R?') between km 28 and km 24, co-located with '?' uncertain campsite; no heavy cross-river hatch bars drawn.",
+      "center_utm": [
+        410015,
+        5136390
+      ],
+      "grade": "R?",
+      "hatch_pts_utm": [],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          410020,
+          5136385
+        ]
+      ],
+      "raw_label": "R?",
+      "sheet": 3,
+      "anchor_utm": [
+        410020.0,
+        5136385.0
+      ],
+      "id": "R03-016"
+    },
+    {
+      "bank_notes": "Immediately upstream of Chute-2m (Cascade de l'Aigle) near km 52, matching narrative 'une chute précédée d'un R1 au km 52'.",
+      "center_utm": [
+        398365,
+        5119850
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          398340,
+          5119840
+        ],
+        [
+          398390,
+          5119860
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          398360,
+          5119850
+        ]
+      ],
+      "raw_label": "R1",
+      "sheet": 4,
+      "anchor_utm": [
+        398365.0,
+        5119850.0
+      ],
+      "id": "R04-017"
+    },
+    {
+      "bank_notes": "Cascade de l'Aigle (2 m waterfall); 'P à D' (portage on river right) printed directly beneath label.",
+      "center_utm": [
+        398425,
+        5119875
+      ],
+      "grade": "Chute-2m",
+      "hatch_pts_utm": [
+        [
+          398410,
+          5119870
+        ],
+        [
+          398440,
+          5119885
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          398420,
+          5119875
+        ]
+      ],
+      "raw_label": "Chute-2m P à D",
+      "sheet": 4,
+      "anchor_utm": [
+        398425.0,
+        5119877.5
+      ],
+      "id": "R04-018"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou immediately downstream of Barrage; EH = high water (eaux hautes); bracketed by two leader lines with 4 cross-river hatch ticks (~150 m).",
+      "center_utm": [
+        398375,
+        5125485
+      ],
+      "grade": "R3-4",
+      "hatch_pts_utm": [
+        [
+          398300,
+          5125490
+        ],
+        [
+          398450,
+          5125480
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          398290,
+          5125490
+        ],
+        [
+          398450,
+          5125480
+        ]
+      ],
+      "raw_label": "R3-4 EH",
+      "sheet": 4,
+      "anchor_utm": [
+        398375.0,
+        5125485.0
+      ],
+      "id": "R04-019"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou; EH = high water (eaux hautes); 3 cross-river hatch ticks (~100 m).",
+      "center_utm": [
+        398790,
+        5125430
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [
+        [
+          398740,
+          5125430
+        ],
+        [
+          398840,
+          5125430
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          398790,
+          5125430
+        ]
+      ],
+      "raw_label": "R3 EH",
+      "sheet": 4,
+      "anchor_utm": [
+        398790.0,
+        5125430.0
+      ],
+      "id": "R04-020"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou; stacked vertical label 'R1' / 'EH' (high water).",
+      "center_utm": [
+        399240,
+        5125480
+      ],
+      "grade": "R1",
+      "hatch_pts_utm": [
+        [
+          399200,
+          5125470
+        ],
+        [
+          399280,
+          5125485
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          399240,
+          5125480
+        ]
+      ],
+      "raw_label": "R1 EH",
+      "sheet": 4,
+      "anchor_utm": [
+        399240.0,
+        5125477.5
+      ],
+      "id": "R04-021"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou; 4 diagonal cross-river hatch ticks (~170 m).",
+      "center_utm": [
+        399710,
+        5125490
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          399630,
+          5125520
+        ],
+        [
+          399790,
+          5125460
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          399690,
+          5125500
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 4,
+      "anchor_utm": [
+        399710.0,
+        5125490.0
+      ],
+      "id": "R04-022"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou; short drop with leader and hatch ticks.",
+      "center_utm": [
+        400060,
+        5125370
+      ],
+      "grade": "R3",
+      "hatch_pts_utm": [
+        [
+          400040,
+          5125380
+        ],
+        [
+          400080,
+          5125360
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          400060,
+          5125370
+        ]
+      ],
+      "raw_label": "R3",
+      "sheet": 4,
+      "anchor_utm": [
+        400060.0,
+        5125370.0
+      ],
+      "id": "R04-023"
+    },
+    {
+      "bank_notes": "On tributary Rivière du Hibou just upstream of confluence pool at Auberge Black Rollway; bold cross-river tick/bar across south-flowing narrows.",
+      "center_utm": [
+        400220,
+        5125300
+      ],
+      "grade": "R5",
+      "hatch_pts_utm": [
+        [
+          400205,
+          5125305
+        ],
+        [
+          400235,
+          5125295
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          400220,
+          5125300
+        ]
+      ],
+      "raw_label": "R5",
+      "sheet": 4,
+      "anchor_utm": [
+        400220.0,
+        5125300.0
+      ],
+      "id": "R04-024"
+    },
+    {
+      "bank_notes": "At Thompson vehicle access; 3 clear horizontal cross-river hatch ticks (~130 m).",
+      "center_utm": [
+        401120,
+        5125830
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          401100,
+          5125770
+        ],
+        [
+          401140,
+          5125890
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          401120,
+          5125830
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 4,
+      "anchor_utm": [
+        401120.0,
+        5125830.0
+      ],
+      "id": "R04-025"
+    },
+    {
+      "bank_notes": "Left (NW) channel beside small island just upstream of campsite 2B; opposite right (SE) channel is labelled R1-2.",
+      "center_utm": [
+        402750,
+        5128260
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          402730,
+          5128245
+        ],
+        [
+          402775,
+          5128275
+        ]
+      ],
+      "is_alternate_arm": true,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          402750,
+          5128260
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 4,
+      "anchor_utm": [
+        402752.5,
+        5128260.0
+      ],
+      "id": "R04-026"
+    },
+    {
+      "bank_notes": "Right (SE) channel beside small island just upstream of campsite 2B; opposite left (NW) channel is labelled EV.",
+      "center_utm": [
+        402800,
+        5128220
+      ],
+      "grade": "R1-2",
+      "hatch_pts_utm": [
+        [
+          402765,
+          5128200
+        ],
+        [
+          402830,
+          5128245
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          402800,
+          5128220
+        ]
+      ],
+      "raw_label": "R1-2",
+      "sheet": 4,
+      "anchor_utm": [
+        402797.5,
+        5128222.5
+      ],
+      "id": "R04-027"
+    },
+    {
+      "bank_notes": "Long swift (~310 m) immediately downstream of campsite 2B island; bracketed by two leader lines from right-side 'EV' label with 5 crisp cross-river hatch ticks.",
+      "center_utm": [
+        402970,
+        5128410
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          402860,
+          5128320
+        ],
+        [
+          403080,
+          5128505
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          402850,
+          5128310
+        ],
+        [
+          403090,
+          5128510
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 4,
+      "anchor_utm": [
+        402970.0,
+        5128412.5
+      ],
+      "id": "R04-028"
+    },
+    {
+      "bank_notes": "Upstream rapid of Rapides Canyon; 2–3 crisp cross-river hatch ticks (~100 m).",
+      "center_utm": [
+        404210,
+        5129530
+      ],
+      "grade": "R2",
+      "hatch_pts_utm": [
+        [
+          404170,
+          5129500
+        ],
+        [
+          404250,
+          5129560
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          404210,
+          5129530
+        ]
+      ],
+      "raw_label": "R2",
+      "sheet": 4,
+      "anchor_utm": [
+        404210.0,
+        5129530.0
+      ],
+      "id": "R04-029"
+    },
+    {
+      "bank_notes": "Downstream rapid of Rapides Canyon immediately above GB campsite / Canyon access; 2–3 cross-river hatch ticks (~90 m).",
+      "center_utm": [
+        404340,
+        5129635
+      ],
+      "grade": "R1-2",
+      "hatch_pts_utm": [
+        [
+          404300,
+          5129610
+        ],
+        [
+          404380,
+          5129655
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          404340,
+          5129640
+        ]
+      ],
+      "raw_label": "R1-2",
+      "sheet": 4,
+      "anchor_utm": [
+        404340.0,
+        5129632.5
+      ],
+      "id": "R04-030"
+    },
+    {
+      "bank_notes": "Short swift downstream of Rapides Canyon and immediately upstream of km 36 marker.",
+      "center_utm": [
+        404650,
+        5129740
+      ],
+      "grade": "EV",
+      "hatch_pts_utm": [
+        [
+          404630,
+          5129710
+        ],
+        [
+          404670,
+          5129760
+        ]
+      ],
+      "is_alternate_arm": false,
+      "labelled_length_m": null,
+      "leader_pts_utm": [
+        [
+          404650,
+          5129740
+        ]
+      ],
+      "raw_label": "EV",
+      "sheet": 4,
+      "anchor_utm": [
+        404650.0,
+        5129735.0
+      ],
+      "id": "R04-031"
+    }
+  ],
+  "km_markers": [
+    {
+      "km": 16,
+      "pt_utm": [
+        421350,
+        5141490
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 12,
+      "pt_utm": [
+        420310,
+        5140320
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 8,
+      "pt_utm": [
+        421370,
+        5137410
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 4,
+      "pt_utm": [
+        422850,
+        5135270
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        425110,
+        5137420
+      ],
+      "sheet": 1
+    },
+    {
+      "km": 12,
+      "pt_utm": [
+        413940,
+        5141530
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 8,
+      "pt_utm": [
+        415540,
+        5143990
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 4,
+      "pt_utm": [
+        417460,
+        5145360
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 0,
+      "pt_utm": [
+        419880,
+        5144550
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 20,
+      "pt_utm": [
+        420120,
+        5144480
+      ],
+      "sheet": 2
+    },
+    {
+      "km": 36,
+      "pt_utm": [
+        404700,
+        5129770
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 32,
+      "pt_utm": [
+        406785,
+        5131515
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 28,
+      "pt_utm": [
+        408725,
+        5134625
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 24,
+      "pt_utm": [
+        410015,
+        5137265
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 20,
+      "pt_utm": [
+        411395,
+        5138475
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 16,
+      "pt_utm": [
+        412755,
+        5139895
+      ],
+      "sheet": 3
+    },
+    {
+      "km": 52,
+      "pt_utm": [
+        398420,
+        5119870
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 48,
+      "pt_utm": [
+        399570,
+        5122390
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 44,
+      "pt_utm": [
+        400480,
+        5124420
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 40,
+      "pt_utm": [
+        402170,
+        5127300
+      ],
+      "sheet": 4
+    },
+    {
+      "km": 56,
+      "pt_utm": [
+        397615,
+        5117485
+      ],
+      "sheet": 5
+    },
+    {
+      "km": 60,
+      "pt_utm": [
+        397520,
+        5114915
+      ],
+      "sheet": 5
+    },
+    {
+      "km": 64,
+      "pt_utm": [
+        399140,
+        5113175
+      ],
+      "sheet": 5
+    },
+    {
+      "km": 68,
+      "pt_utm": [
+        401500,
+        5113240
+      ],
+      "sheet": 5
+    }
+  ],
+  "camps": [
+    {
+      "code": "?",
+      "notes": "uncertain: true — Upside-down campsite triangle at the northern edge of tile_01 (~E 420680, N 5142400) is truncated by the top border so its rating code is not readable; leader line clearly terminates on river right (west bank of north-south reach, ~170 m upstream of 16 km).",
+      "pt_utm": [
+        421320,
+        5141660
+      ],
+      "sheet": 1,
+      "id": "C01-001"
+    },
+    {
+      "code": "GA",
+      "notes": "Group campsite, quality A; leader points SE to river left (inner sandy point of meander bend south of Lac Pocknock).",
+      "pt_utm": [
+        420330,
+        5140950
+      ],
+      "sheet": 1,
+      "id": "C01-002"
+    },
+    {
+      "code": "5B",
+      "notes": "5-tent campsite, quality B; horizontal leader points straight W to river left (east bank at bend).",
+      "pt_utm": [
+        420570,
+        5140590
+      ],
+      "sheet": 1,
+      "id": "C01-003"
+    },
+    {
+      "code": "GB EB",
+      "notes": "Rivière Désert, river right (west bank) sandy point; 'EB' under triangle when viewed south-up (low water only); inverted triangle at (420460, 5139650).",
+      "pt_utm": [
+        421110,
+        5139880
+      ],
+      "sheet": 2,
+      "id": "C02-004"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière Désert, river left (east bank) sandy point; inverted triangle at (421840, 5138530).",
+      "pt_utm": [
+        421240,
+        5138800
+      ],
+      "sheet": 2,
+      "id": "C02-005"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite, quality B; leader points NE to river right (west bank, east of Lac Forget).",
+      "pt_utm": [
+        421140,
+        5138640
+      ],
+      "sheet": 1,
+      "id": "C01-006"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite, quality B; leader points WSW to river left (east bank).",
+      "pt_utm": [
+        421300,
+        5138310
+      ],
+      "sheet": 1,
+      "id": "C01-007"
+    },
+    {
+      "code": "3C",
+      "notes": "Rivière Désert, river right (west bank) sand beach; inverted triangle at (420920, 5137940).",
+      "pt_utm": [
+        421380,
+        5138180
+      ],
+      "sheet": 2,
+      "id": "C02-008"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite, quality B (triangle rotated 90° CW); leader points NNE to river right (south bank, inner point of bend).",
+      "pt_utm": [
+        422390,
+        5135970
+      ],
+      "sheet": 1,
+      "id": "C01-009"
+    },
+    {
+      "code": "GB",
+      "notes": "Group campsite, quality B (triangle rotated 90° CW); leader points SW to river left (northeast bank, right at/near mouth of Ruisseau McConnery).",
+      "pt_utm": [
+        422530,
+        5135940
+      ],
+      "sheet": 1,
+      "id": "C01-010"
+    },
+    {
+      "code": "3C",
+      "notes": "EB (low water only) printed beneath triangle (rotated 90° CW); 3-tent campsite, quality C; leader points SE to river left (northwest bank, near Canton de Maniwaki / opposite Ruisseau des Oblats).",
+      "pt_utm": [
+        423950,
+        5135540
+      ],
+      "sheet": 1,
+      "id": "C01-011"
+    },
+    {
+      "code": "3B",
+      "notes": "Rivière de l'Aigle; triangle at (413320, 5139680) with leader extending straight west to western map edge at (412980, 5139680).",
+      "pt_utm": [
+        412980,
+        5139680
+      ],
+      "sheet": 2,
+      "id": "C02-012"
+    },
+    {
+      "code": "5B",
+      "notes": "Rivière de l'Aigle, river right (SE bank) near west sheet edge; triangle at (413310, 5140110).",
+      "pt_utm": [
+        413020,
+        5140330
+      ],
+      "sheet": 2,
+      "id": "C02-013"
+    },
+    {
+      "code": "GA",
+      "notes": "Middle-right GA triangle (E 413790, N 5140190); leader points WNW to NE end of large sandy beach/spit just downstream of 5B.",
+      "pt_utm": [
+        413040,
+        5140455
+      ],
+      "sheet": 3,
+      "id": "C03-014"
+    },
+    {
+      "code": "4C",
+      "notes": "Leader points NW to river right (SE bank) on meander bend upstream of km 12.",
+      "pt_utm": [
+        413370,
+        5140845
+      ],
+      "sheet": 3,
+      "id": "C03-015"
+    },
+    {
+      "code": "GA",
+      "notes": "Top-right GA triangle (E 413270, N 5142230); leader points ESE to river left (north/inner bank) at tight bend just downstream of km 12 near km 11.5.",
+      "pt_utm": [
+        414195,
+        5141750
+      ],
+      "sheet": 3,
+      "id": "C03-016"
+    },
+    {
+      "code": "3B",
+      "notes": "Rivière de l'Aigle, river left (NW bank) beach; triangle at (413800, 5142750).",
+      "pt_utm": [
+        414470,
+        5142380
+      ],
+      "sheet": 2,
+      "id": "C02-017"
+    },
+    {
+      "code": "5B",
+      "notes": "Rivière de l'Aigle, river right (SE bank) sandy point; triangle at (414990, 5142070).",
+      "pt_utm": [
+        414530,
+        5142510
+      ],
+      "sheet": 2,
+      "id": "C02-018"
+    },
+    {
+      "code": "4B",
+      "notes": "Rivière de l'Aigle, river right (SE bank); triangle at (415470, 5142450).",
+      "pt_utm": [
+        414710,
+        5142810
+      ],
+      "sheet": 2,
+      "id": "C02-019"
+    },
+    {
+      "code": "3B",
+      "notes": "Rivière de l'Aigle, sandy inside lobe of tight westward meander bend; triangle at (415300, 5142870).",
+      "pt_utm": [
+        414850,
+        5143080
+      ],
+      "sheet": 2,
+      "id": "C02-020"
+    },
+    {
+      "code": "3B",
+      "notes": "Rivière de l'Aigle, river right (east bank) just upstream of km 8; triangle at (416190, 5143600).",
+      "pt_utm": [
+        415530,
+        5143910
+      ],
+      "sheet": 2,
+      "id": "C02-021"
+    },
+    {
+      "code": "GC",
+      "notes": "Rivière de l'Aigle, river left (west bank) just downstream of km 8; triangle at (415280, 5144240).",
+      "pt_utm": [
+        415530,
+        5144080
+      ],
+      "sheet": 2,
+      "id": "C02-022"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière de l'Aigle, river left (NW bank); triangle at (415310, 5144640).",
+      "pt_utm": [
+        415730,
+        5144270
+      ],
+      "sheet": 2,
+      "id": "C02-023"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière de l'Aigle, river left (NE bank of bend); triangle at (415680, 5144800).",
+      "pt_utm": [
+        416090,
+        5144400
+      ],
+      "sheet": 2,
+      "id": "C02-024"
+    },
+    {
+      "code": "3C EH",
+      "notes": "Rivière de l'Aigle, river right (east bank); 'EH' printed below triangle (usable even at high water/flood); triangle at (416640, 5144270).",
+      "pt_utm": [
+        416150,
+        5144510
+      ],
+      "sheet": 2,
+      "id": "C02-025"
+    },
+    {
+      "code": "2B",
+      "notes": "Rivière de l'Aigle, river right (SE bank) sand beach; triangle at (416620, 5144740).",
+      "pt_utm": [
+        416300,
+        5145010
+      ],
+      "sheet": 2,
+      "id": "C02-026"
+    },
+    {
+      "code": "3B",
+      "notes": "Rivière de l'Aigle, river left (NW bank); triangle at (416060, 5145790).",
+      "pt_utm": [
+        416350,
+        5145210
+      ],
+      "sheet": 2,
+      "id": "C02-027"
+    },
+    {
+      "code": "GA",
+      "notes": "Rivière de l'Aigle, river left (north bank) sand point near km 4.5; triangle rotated 90 deg CW at (417240, 5146160).",
+      "pt_utm": [
+        417230,
+        5145690
+      ],
+      "sheet": 2,
+      "id": "C02-028"
+    },
+    {
+      "code": "GC",
+      "notes": "Rivière de l'Aigle, river left (NE bank of bend); upper rotated triangle at (418620, 5146050).",
+      "pt_utm": [
+        418200,
+        5145520
+      ],
+      "sheet": 2,
+      "id": "C02-029"
+    },
+    {
+      "code": "GC",
+      "notes": "Rivière de l'Aigle, inside sandy peninsula of hairpin bend; lower rotated triangle at (418620, 5145620).",
+      "pt_utm": [
+        418260,
+        5145340
+      ],
+      "sheet": 2,
+      "id": "C02-030"
+    },
+    {
+      "code": "2B",
+      "notes": "Rivière de l'Aigle, sandy bank on bend; rotated triangle at (418100, 5144840).",
+      "pt_utm": [
+        418450,
+        5145200
+      ],
+      "sheet": 2,
+      "id": "C02-031"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière de l'Aigle, river right (west/SW bank); bracketed with adjacent GB with warning: 'propriété privée, camping à vos risques, pâturage d'animaux'; triangle at (418070, 5144240).",
+      "pt_utm": [
+        418480,
+        5145040
+      ],
+      "sheet": 2,
+      "id": "C02-032"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière de l'Aigle, river right (south bank); bracketed with adjacent GB with warning: 'propriété privée, camping à vos risques, pâturage d'animaux'; triangle at (418600, 5144240).",
+      "pt_utm": [
+        418630,
+        5144980
+      ],
+      "sheet": 2,
+      "id": "C02-033"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière Désert, sandy beach just downstream of R1; inverted triangle at (421730, 5143350).",
+      "pt_utm": [
+        420970,
+        5143380
+      ],
+      "sheet": 2,
+      "id": "C02-034"
+    },
+    {
+      "code": "3B EB",
+      "notes": "Rivière Désert, river right (west bank) beach; 'EB' under triangle when viewed south-up (low water only); inverted triangle at (420670, 5142420).",
+      "pt_utm": [
+        421340,
+        5141800
+      ],
+      "sheet": 2,
+      "id": "C02-035"
+    },
+    {
+      "code": "GB",
+      "notes": "Rivière Désert, river left (east bank); inverted triangle at (421770, 5138980).",
+      "pt_utm": [
+        421310,
+        5139130
+      ],
+      "sheet": 2,
+      "id": "C02-036"
+    },
+    {
+      "code": "4C",
+      "notes": "White outlined triangle '4C' at NE sheet edge (rightmost tip slightly clipped by sheet neatline), paired side-by-side with unlabelled black canoe-carry square sharing vertical leader pointing due north to river bend.",
+      "pt_utm": [
+        405580,
+        5130890
+      ],
+      "sheet": 4,
+      "id": "C04-037"
+    },
+    {
+      "code": "GB",
+      "notes": "Labelled 'Johnson' below triangle; leader points to river right (east bank).",
+      "pt_utm": [
+        409245,
+        5135505
+      ],
+      "sheet": 3,
+      "id": "C03-038"
+    },
+    {
+      "code": "?",
+      "notes": "Triangle with '?' (uncertain existence per legend); leader points to river left (west bank) right at the R? rapid.",
+      "pt_utm": [
+        410000,
+        5136405
+      ],
+      "sheet": 3,
+      "id": "C03-039"
+    },
+    {
+      "code": "4B",
+      "notes": "Leader points east across bend to sand meander peninsula just downstream of km 24.",
+      "pt_utm": [
+        410415,
+        5137905
+      ],
+      "sheet": 3,
+      "id": "C03-040"
+    },
+    {
+      "code": "3B",
+      "notes": "Westernmost 3B triangle (E 409990, N 5139030); leader points SE to river left (NW bank) on meander bend.",
+      "pt_utm": [
+        410445,
+        5138595
+      ],
+      "sheet": 3,
+      "id": "C03-041"
+    },
+    {
+      "code": "3B",
+      "notes": "Middle 3B triangle (E 410860, N 5139290); bent leader goes south then west to river right (inner/south bank) opposite/just downstream of 1B.",
+      "pt_utm": [
+        410695,
+        5138690
+      ],
+      "sheet": 3,
+      "id": "C03-042"
+    },
+    {
+      "code": "2B",
+      "notes": "Upper 2B triangle (E 411140, N 5139650); leader runs south then SW to river left (north bank) upstream of km 20 meander cutoff.",
+      "pt_utm": [
+        410995,
+        5138585
+      ],
+      "sheet": 3,
+      "id": "C03-043"
+    },
+    {
+      "code": "2B",
+      "notes": "Lower 2B triangle (E 410910, N 5138080); leader points NE to river right (south bank) at entrance of km 20 cutoff.",
+      "pt_utm": [
+        411185,
+        5138395
+      ],
+      "sheet": 3,
+      "id": "C03-044"
+    },
+    {
+      "code": "5A",
+      "notes": "Upper 5A triangle (E 411430, N 5139290); vertical leader drops straight south to river left (north bank) at east end of km 20 meander cutoff.",
+      "pt_utm": [
+        411425,
+        5138565
+      ],
+      "sheet": 3,
+      "id": "C03-045"
+    },
+    {
+      "code": "2B",
+      "notes": "Mid-east 2B triangle (E 412090, N 5138420); leader points NNW to meander bend in the manually redrawn km 18 meander zone.",
+      "pt_utm": [
+        411955,
+        5138785
+      ],
+      "sheet": 3,
+      "id": "C03-046"
+    },
+    {
+      "code": "5A",
+      "notes": "East 5A triangle (E 412510, N 5138670); horizontal leader points west to river right (east bank) on outer meander loop upstream of bridge.",
+      "pt_utm": [
+        412105,
+        5138670
+      ],
+      "sheet": 3,
+      "id": "C03-047"
+    },
+    {
+      "code": "GC",
+      "notes": "Leader points SE to river left (NW bank) directly at the unlabelled road bridge.",
+      "pt_utm": [
+        412255,
+        5139140
+      ],
+      "sheet": 3,
+      "id": "C03-048"
+    },
+    {
+      "code": "3B",
+      "notes": "East 3B triangle (E 413280, N 5139700); horizontal leader points west to river right (east bank) just upstream of km 16.",
+      "pt_utm": [
+        412620,
+        5139720
+      ],
+      "sheet": 3,
+      "id": "C03-049"
+    },
+    {
+      "code": "3A",
+      "notes": "Vertical leader drops south to river left (north shore) at apex of large northward river bend.",
+      "pt_utm": [
+        412775,
+        5140930
+      ],
+      "sheet": 3,
+      "id": "C03-050"
+    },
+    {
+      "code": "organized_campground",
+      "notes": "Black square with white tent icon (no '$') labelled 'Cascade de l'Aigle', paired with canoe-carry access square; shared horizontal leader points to east (right) bank just below Chute-2m.",
+      "pt_utm": [
+        398470,
+        5119895
+      ],
+      "sheet": 4,
+      "id": "C04-051"
+    },
+    {
+      "code": "organized_campground_$",
+      "notes": "Black square with white tent icon + '$' (organized/possibly paid campground) at Auberge Black Rollway; horizontal leader points to east (right) bank just south/upstream of road bridge. Guide narrative notes the old Auberge Black Rollway is closed.",
+      "pt_utm": [
+        400440,
+        5124810
+      ],
+      "sheet": 4,
+      "id": "C04-052"
+    },
+    {
+      "code": "3C",
+      "notes": "White outlined triangle '3C'; straight NW leader points to river bank at sharp meander bend downstream of Thompson R2.",
+      "pt_utm": [
+        401380,
+        5126610
+      ],
+      "sheet": 4,
+      "id": "C04-053"
+    },
+    {
+      "code": "2B",
+      "notes": "White outlined triangle '2B'; straight SE leader points to NW (river left) bank right at downstream end of small island (between EV/R1-2 split and 310m EV swift).",
+      "pt_utm": [
+        402820,
+        5128295
+      ],
+      "sheet": 4,
+      "id": "C04-054"
+    },
+    {
+      "code": "GB",
+      "notes": "White outlined group campsite triangle 'GB' paired with 'Canyon' access icon; straight NW leader points to SE (river right) bank immediately downstream of Rapides Canyon (R1-2).",
+      "pt_utm": [
+        404400,
+        5129650
+      ],
+      "sheet": 4,
+      "id": "C04-055"
+    },
+    {
+      "code": "camping_amenage",
+      "notes": "Black square with white tent icon (organized campground, no '$' fee symbol) centered at ~[398470, 5115980], placed immediately right of the Lac Vert canoe-carry access icon ([398070, 5115980]) and sharing its horizontal black leader pointing west to [397535, 5115980] on Rivière de l'Aigle beside Lac Vert.",
+      "pt_utm": [
+        397535,
+        5115980
+      ],
+      "sheet": 5,
+      "id": "C05-056"
+    }
+  ],
+  "portages": [
+    {
+      "bank": "D",
+      "end_utm": [
+        398480,
+        5119910
+      ],
+      "length_m": null,
+      "notes": "Labelled 'P à D' directly beneath 'Chute-2m' (Cascade de l'Aigle); portage on river right (east bank) past the 2m waterfall; exact length not printed on map.",
+      "start_utm": [
+        398390,
+        5119855
+      ],
+      "trail_pts_utm": [
+        [
+          398390,
+          5119855
+        ],
+        [
+          398480,
+          5119910
+        ]
+      ],
+      "sheet": 4,
+      "anchor_utm": [
+        398390,
+        5119855
+      ],
+      "id": "P04-001"
+    }
+  ],
+  "access_points": [
+    {
+      "kind": "take_out",
+      "name": "Sortie Maniwaki (rue des Oblats)",
+      "notes": "Black square with white canoe-carry icon (located around E 425140, N 5136260); leader line points NW to the south bank (river right) of Rivière Désert on rue des Oblats, ~150 m upstream of the Route 105 bridge and near the historic Pythonga tugboat.",
+      "pt_utm": [
+        424790,
+        5136560
+      ],
+      "sheet": 1,
+      "id": "A01-001"
+    },
+    {
+      "kind": "bridge",
+      "name": "Pont routier Maniwaki (ouest)",
+      "notes": "Red road bridge crossing Rivière Désert on the west side of Maniwaki, ~380 m upstream of the rue des Oblats take-out.",
+      "pt_utm": [
+        424410,
+        5136450
+      ],
+      "sheet": 1,
+      "id": "A01-002"
+    },
+    {
+      "kind": "bridge",
+      "name": "Pont routier Maniwaki (Route 105 / est)",
+      "notes": "Main red highway bridge crossing Rivière Désert in Maniwaki, ~150 m downstream of the rue des Oblats take-out.",
+      "pt_utm": [
+        424910,
+        5136660
+      ],
+      "sheet": 1,
+      "id": "A01-003"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Pont de l'Aigle",
+      "notes": "Black square with white canoe-carry icon (rotated 90 deg CW at ~420240, 5145430) with leader pointing SSW to Pont de l'Aigle road bridge over Rivière Désert (river left/east bank).",
+      "pt_utm": [
+        419890,
+        5144880
+      ],
+      "sheet": 2,
+      "id": "A02-004"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Access (clipped at west sheet edge)",
+      "notes": "Right half of black square white canoe-carry icon visible at western sheet edge (E ~412960..413090, N ~5139350..5139600), likely serving bridge/road access on adjacent Carte 3 de 5.",
+      "pt_utm": [
+        413020,
+        5139440
+      ],
+      "sheet": 2,
+      "id": "A02-005"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Accès nord Canyon (near 4C)",
+      "notes": "Unlabelled black canoe-carry square near NE sheet border paired with campsite triangle '4C'; crisp vertical leader points due north to river bend.",
+      "pt_utm": [
+        405580,
+        5130890
+      ],
+      "sheet": 4,
+      "id": "A04-006"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Accès km 24 (unlabelled)",
+      "notes": "Black canoe-carry vehicle access icon on river right (east bank) just downstream of km 24, connected eastward to the forestry road by a heavy dashed access trail (410800,5137190 -> 410140,5137220 -> 410175,5137520).",
+      "pt_utm": [
+        410110,
+        5137450
+      ],
+      "sheet": 3,
+      "id": "A03-007"
+    },
+    {
+      "kind": "bridge_access",
+      "name": "Pont (unlabelled, near km 17.5)",
+      "notes": "Black canoe-carry vehicle access icon with leader pointing to unlabelled orange-road bridge across Rivière de l'Aigle; GC campsite is on opposite/NW bank at same bridge.",
+      "pt_utm": [
+        412265,
+        5139120
+      ],
+      "sheet": 3,
+      "id": "A03-008"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Cascade de l'Aigle",
+      "notes": "Black canoe-carry square paired side-by-side with organized campground square labelled 'Cascade de l'Aigle'; horizontal leader points to river right (east bank) just downstream of Chute-2m.",
+      "pt_utm": [
+        398470,
+        5119895
+      ],
+      "sheet": 4,
+      "id": "A04-009"
+    },
+    {
+      "kind": "bridge_access",
+      "name": "Pont Rouge",
+      "notes": "Black canoe-carry square with horizontal leader pointing to road bridge crossing Rivière de l'Aigle at Pont Rouge.",
+      "pt_utm": [
+        399380,
+        5121885
+      ],
+      "sheet": 4,
+      "id": "A04-010"
+    },
+    {
+      "kind": "bridge_access",
+      "name": "Auberge Black Rollway",
+      "notes": "Black canoe-carry square labelled 'Auberge Black Rollway' with leader pointing to road bridge immediately upstream of Rivière du Hibou confluence (narrative notes the former inn is closed).",
+      "pt_utm": [
+        400370,
+        5124880
+      ],
+      "sheet": 4,
+      "id": "A04-011"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Rivière du Hibou (Barrage)",
+      "notes": "Unlabelled black canoe-carry square on tributary Rivière du Hibou with leader pointing to road crossing immediately upstream of the Barrage (dam).",
+      "pt_utm": [
+        398250,
+        5125470
+      ],
+      "sheet": 4,
+      "id": "A04-012"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Thompson",
+      "notes": "Black canoe-carry square labelled 'Thompson' with horizontal leader pointing to east (river right) bank at downstream end of R2 rapid.",
+      "pt_utm": [
+        401140,
+        5125870
+      ],
+      "sheet": 4,
+      "id": "A04-013"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Canyon",
+      "notes": "Black canoe-carry square paired side-by-side with 'GB' campsite triangle above label 'Canyon'; shared leader points to east (river right) bank just downstream of Rapides Canyon (R1-2).",
+      "pt_utm": [
+        404400,
+        5129650
+      ],
+      "sheet": 4,
+      "id": "A04-014"
+    },
+    {
+      "kind": "vehicle_access",
+      "name": "Accès véhicule (Lac Vert / ~km 58.3)",
+      "notes": "Black square with white canoe-carry icon centered at ~[398070, 5115980]; crisp horizontal black leader points west across the road to the east bank of Rivière de l'Aigle near Lac Vert at [397535, 5115980]. Paired side-by-side with an organized campground (white tent) icon immediately to its right.",
+      "pt_utm": [
+        397535,
+        5115980
+      ],
+      "sheet": 5,
+      "id": "A05-015"
+    },
+    {
+      "kind": "vehicle_access_bridge",
+      "name": "Accès véhicule / Pont (~km 61)",
+      "notes": "Black square with white canoe-carry icon centered at ~[398225, 5114665]; straight black leader points SW directly to the road bridge over Rivière de l'Aigle at [397835, 5114320], immediately downstream of the NON RELEVÉ boundary (~km 61).",
+      "pt_utm": [
+        397835,
+        5114320
+      ],
+      "sheet": 5,
+      "id": "A05-016"
+    }
+  ],
+  "pois_hazards": [
+    {
+      "kind": "poi",
+      "label": "Bateau-remorqueur de drave « Pythonga »",
+      "notes": "Verbatim callout box (printed around E 424940, N 5133630, rotated 90° CW): \"On peut admirer le bateau-remorqueur de drave « Pythonga », près du point de sortie sur la rue des Oblats. Possibilité de visiter l'intérieur du bateau aux heures prévues. Très intéressant!\" Coordinates anchored at the referenced take-out area on rue des Oblats.",
+      "pt_utm": [
+        424790,
+        5136560
+      ],
+      "sheet": 1,
+      "id": "O01-001"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau McConnery",
+      "notes": "Named tributary entering river left (northeast bank) near campsite GB.",
+      "pt_utm": [
+        422540,
+        5135940
+      ],
+      "sheet": 1,
+      "id": "O01-002"
+    },
+    {
+      "kind": "tributary",
+      "label": "Ruisseau des Oblats",
+      "notes": "Named tributary entering river right (south bank) near Canton de Maniwaki, just upstream of campsite 3C EB.",
+      "pt_utm": [
+        423880,
+        5135480
+      ],
+      "sheet": 1,
+      "id": "O01-003"
+    },
+    {
+      "kind": "confluence",
+      "label": "Confluence Rivière Désert / Rivière Gatineau (Maniwaki)",
+      "notes": "Mouth of Rivière Désert entering Rivière Gatineau at 0 km, adjacent to Centre touristique de Maniwaki.",
+      "pt_utm": [
+        425110,
+        5137420
+      ],
+      "sheet": 1,
+      "id": "O01-004"
+    },
+    {
+      "kind": "cabin",
+      "label": "Chalet / cabin",
+      "notes": "Solid black house/chalet silhouette on west/north side of Rivière de l'Aigle bend near lower EV swift.",
+      "pt_utm": [
+        415260,
+        5143600
+      ],
+      "sheet": 2,
+      "id": "O02-005"
+    },
+    {
+      "kind": "cabin",
+      "label": "Chalet / cabin",
+      "notes": "Solid black house/chalet silhouette just north of first cabin on west bank of Rivière de l'Aigle near upper EV swift.",
+      "pt_utm": [
+        415280,
+        5143780
+      ],
+      "sheet": 2,
+      "id": "O02-006"
+    },
+    {
+      "kind": "water_quality",
+      "label": "Affleurement d'argile (km 4.5)",
+      "notes": "Verbatim boxed note (box centered at 417537, 5147142, inverted, no leader): \"Au kilomètre 4.5, l'eau de la rivière frappe un affleurement sous-marin d'argile, et devient trouble à partir de ce point. Suggestion: faire des provisions en eau.\" Anchored on river ~500 m upstream of 4 km marker.",
+      "pt_utm": [
+        417220,
+        5145580
+      ],
+      "sheet": 2,
+      "id": "O02-007"
+    },
+    {
+      "kind": "private_property",
+      "label": "Propriété privée / pâturage d'animaux",
+      "notes": "Verbatim warning bracketed beneath the two GB camps at (418480, 5145040) and (418630, 5144980): \"propriété privée / camping à vos risques / pâturage d'animaux\".",
+      "pt_utm": [
+        418550,
+        5145010
+      ],
+      "sheet": 2,
+      "id": "O02-008"
+    },
+    {
+      "kind": "confluence",
+      "label": "Confluence Rivière de l'Aigle / Rivière Désert",
+      "notes": "Mouth of Rivière de l'Aigle (0 km) joining Rivière Désert (~20 km above Maniwaki) just downstream of Pont de l'Aigle.",
+      "pt_utm": [
+        419880,
+        5144550
+      ],
+      "sheet": 2,
+      "id": "O02-009"
+    },
+    {
+      "kind": "cabin",
+      "label": "Chalet / cabin",
+      "notes": "Solid black house/chalet silhouette (inverted/south-up matching Rivière Désert text orientation) on west bank of Rivière Désert beside road.",
+      "pt_utm": [
+        420970,
+        5142710
+      ],
+      "sheet": 2,
+      "id": "O02-010"
+    },
+    {
+      "kind": "cabin",
+      "label": "Chalet / cabin",
+      "notes": "Solid black house/chalet silhouette (inverted/south-up matching Rivière Désert text orientation) on north bank of hairpin meander bend on Rivière Désert beside road.",
+      "pt_utm": [
+        420770,
+        5142170
+      ],
+      "sheet": 2,
+      "id": "O02-011"
+    },
+    {
+      "kind": "poi",
+      "label": "rochers baignade",
+      "notes": "Swimming rocks ('rochers baignade') with bent leader pointing to river left (NW bank) upstream of Pont des Ours Blancs.",
+      "pt_utm": [
+        405185,
+        5130435
+      ],
+      "sheet": 3,
+      "id": "O03-012"
+    },
+    {
+      "kind": "viewpoint",
+      "label": "Belvédère des Ours Blancs",
+      "notes": "Viewpoint marked with a black dot at leader endpoint on river left (north/west bank).",
+      "pt_utm": [
+        409035,
+        5135720
+      ],
+      "sheet": 3,
+      "id": "O03-013"
+    },
+    {
+      "kind": "viewpoint_trail",
+      "label": "Le Nid de l'Aigle",
+      "notes": "Dashed hiking trail loop on cliff overlooking river east bank (approx. E 398320..398460, N 5118380..5118820). Text box: 'Le « Nid de l'Aigle » est une courte randonnée qui mène en haut d'une falaise qui surplombe la rivière. Il faut marcher 400m vers le nord pour se rendre au départ du sentier. Le sentier fait 600m, avec un dénivelé d'environ 70m. Du haut de la falaise, on peut y avoir une vue d'ensemble de la rivière qui serpente dans la plaine.'",
+      "pt_utm": [
+        398450,
+        5118550
+      ],
+      "sheet": 4,
+      "id": "O04-014"
+    },
+    {
+      "kind": "dam",
+      "label": "Barrage",
+      "notes": "Dam ('Barrage') with heavy perpendicular bar across tributary Rivière du Hibou at road crossing, immediately upstream of R3-4 EH.",
+      "pt_utm": [
+        398270,
+        5125490
+      ],
+      "sheet": 4,
+      "id": "O04-015"
+    },
+    {
+      "kind": "tributary",
+      "label": "Rivière du Hibou",
+      "notes": "Annotated tributary entering Rivière de l'Aigle on river left (west bank) just north/downstream of Auberge Black Rollway bridge; contains a dam (Barrage), access point, and 6 rated rapids (R3-4 EH, R3 EH, R1 EH, R2, R3, R5).",
+      "pt_utm": [
+        400450,
+        5124970
+      ],
+      "sheet": 4,
+      "id": "O04-016"
+    },
+    {
+      "kind": "poi_swimming",
+      "label": "rochers baignade",
+      "notes": "Swimming rocks along river NE of km 36; two straight black leader lines from 'rochers baignade' point to the river near [405240, 5130490] and [405520, 5130930].",
+      "pt_utm": [
+        405380,
+        5130710
+      ],
+      "sheet": 4,
+      "id": "O04-017"
+    },
+    {
+      "kind": "survey_boundary",
+      "label": "NON RELEVÉ",
+      "notes": "Heavy black polyline bracketing the unsurveyed upstream reach of Rivière de l'Aigle above ~km 61 (from just upstream of the ~km 61 bridge east to Lac Michel / Lac de l'Aigle). Polyline runs from [398320, 5114045] NE to corner [401875, 5117480] and then east to [405895, 5117425], with bold text 'NON RELEVÉ' printed at ~[402550, 5117230].",
+      "pt_utm": [
+        398320,
+        5114045
+      ],
+      "sheet": 5,
+      "id": "O05-018"
+    }
+  ],
+  "route_arrows": [
+    {
+      "direction_deg": 180,
+      "pt_utm": [
+        420760,
+        5142170
+      ],
+      "sheet": 1
+    },
+    {
+      "direction_deg": 19,
+      "pt_utm": [
+        400420,
+        5123525
+      ],
+      "sheet": 4
+    },
+    {
+      "direction_deg": 39,
+      "pt_utm": [
+        402230,
+        5127060
+      ],
+      "sheet": 4
+    }
+  ]
+}

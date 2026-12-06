@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "sheets",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-assemetquagan-andre-faubert-2022","crs_epsg":26919,"datum":"NAD27","rotation_deg":0,"rms_m":1.85,"water_score":0.161,"water_margin":0.0904,"nts":"22B02"},"geometry":{"type":"Polygon","coordinates":[[[-66.99976247257824,48.249789982839879],[-66.863121831728208,48.249979080606309],[-66.86251541785559,48.130051463690499],[-66.998837385087811,48.129858674740596],[-66.99976247257824,48.249789982839879]]]}},
+{"type":"Feature","properties":{"sheet":2,"page":4,"guide_slug":"riviere-assemetquagan-andre-faubert-2022","crs_epsg":26919,"datum":"NAD27","rotation_deg":0,"rms_m":2.25,"water_score":0.292,"water_margin":0.0454,"nts":"22B03"},"geometry":{"type":"Polygon","coordinates":[[[-67.138358858709296,48.252519571691984],[-67.001727237892027,48.252183799186049],[-67.002139712697542,48.132386555893838],[-67.138453096424598,48.13271775126956],[-67.138358858709296,48.252519571691984]]]}},
+{"type":"Feature","properties":{"sheet":3,"page":5,"guide_slug":"riviere-assemetquagan-andre-faubert-2022","crs_epsg":26919,"datum":"NAD27","rotation_deg":0,"rms_m":2.23,"water_score":0.1977,"water_margin":0.0945,"nts":"22B03"},"geometry":{"type":"Polygon","coordinates":[[[-67.136618808158261,48.141221841955307],[-67.000253463914049,48.140948192782808],[-67.000533677702279,48.02108625605419],[-67.136582465420872,48.021355466823927],[-67.136618808158261,48.141221841955307]]]}}
+]
+}
