@@ -1,0 +1,5 @@
+# Stretches of the user's river line that cross a lake. On these the line is schematic (user, 2026-11-20):
+# nothing is snapped to it, nothing is flagged for sitting far from it, and banks are not computed.
+# Distances are km from the mouth along the line, read by eye from the sheet; good to a few hundred metres.
+name,sheet,from_dist_km,to_dist_km,reason
+Lac Félix,7,339.4,331.1,"From where the water widens about 700 m below the km 330 marker to the outlet at the head of the 'RII 250 m' rapid (its upstream leader lands at 331.06 km)."

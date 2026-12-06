@@ -1,0 +1,22 @@
+# Manual corrections to the automatic linking of map annotations (11_link_annotations.py).
+# One row per correction. Ids are those printed by scripts/annot_probe.py and in work/annot/review/<sheet>_table.csv.
+# Actions:
+#   kind     target = text id, value = rapid | camp_code | length | note | place | rescue | furniture
+#   drop     target = any object id (text, stroke, dot, picture): leave it out
+#   leader   target = stroke id, value = owner id (optionally @0 or @1 = which end is the target), or tick, or ignore
+#   ticks    target = stroke ids separated by spaces, value = rapid id
+#   target   target = owner id, value = dot id or "x;y" in page points: add a target the deck does not draw
+#   label    target = icon id (c... camp, i... portage), value = text id of its code or length
+#   trail    target = portage icon id, value = ids of the dashed pieces of its trail
+#   attach   target = note id, value = feature id, or none
+#   same_as  target = feature drawn in an inset, value = the same feature on the main map
+#   field    target = feature id, value = field=value
+sheet,action,target,value,reason
+7,target,i733,p648,"800 m portage: the Ashuanipi deck has no leader from this icon. De Mille page 11 draws it straight down to this dot, which lies on the short dashed trail."
+28,same_as,t2171.0,t2153.0.1,"Inset 'RIV 350m' is the main-map 'RIV 350m' (first rapid below the cabin, read on the page)."
+28,same_as,t2160.0,t2120.0,"Inset 'R4 250m' is the main-map 'RIII 250m' (the rapid just above the railway bridge). The two labels disagree on the grade."
+28,same_as,t2165.0.1,t2153.0.0,"Inset 'RIII 350m' is the main-map 'RIII 350m' (first rapid below the railway bridge)."
+28,same_as,t2165.0.0,t2126.0,"Inset 'RI 250m' is the main-map 'RI 250m' (last rapid of the section)."
+28,attach,t2184.0,t2120.0,"Inset note with an arrow to the left side of the rapid above the bridge."
+28,attach,t2175.0,t2120.0,"Inset note with an arrow to the left bank at the bridge, the end of the rapid above the bridge; the long warning note describes the same 20 m of lining."
+28,attach,t2182.0,t2120.0,"Warning about the bridge pier in high water: it describes how to pass the 250 m rapid above the bridge."

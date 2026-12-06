@@ -1,0 +1,43 @@
+# Printed UTM grid labels, read by eye from work/grid/sheetNN_lines.jpg (session A1, 2026-11-20).
+# v lines run down the page and are numbered v0, v1, ... from the left; h lines run across and are numbered h0, h1, ... from the top.
+# Two labels are recorded per axis so a misread shows up as a spacing that is not 1000 m per line.
+# v_axis / h_axis say which coordinate the lines carry (E = easting, N = northing). Values are metres, NAD83 UTM.
+# Sheets 1-29 are printed upside down (grid north points down the page), so eastings fall to the right and northings rise downward.
+# Ids 101-105 are Ashuanipi approach sheets A1-A5 (deck slides 5-9), read 2026-11-20. A1 is north-up and gridded in zone 20;
+# A2-A4 are turned a quarter (grid north points right, so v lines carry northings and h lines eastings); A5 is the same map as sheet 5.
+# note: where the full label ("661000 m E") sits on the frame instead of on a numbered line, the nearest two-digit label was used.
+sheet,zone,v_axis,v_i1,v_val1,v_i2,v_val2,h_axis,h_i1,h_val1,h_i2,h_val2,note
+1,19,E,8,661000,0,669000,N,0,5871000,11,5882000,full N label 5870000 is on the top frame
+2,19,E,8,666000,0,674000,N,0,5859000,11,5870000,
+3,19,E,8,664000,0,672000,N,0,5848000,11,5859000,full N label 5847000 is on the top frame
+4,19,E,8,662000,0,670000,N,0,5836000,11,5847000,full E label 661000 is on the right frame
+5,19,E,9,661000,0,670000,N,0,5825000,11,5836000,
+6,19,E,9,659000,0,668000,N,0,5813000,11,5824000,
+7,19,E,9,653000,0,662000,N,0,5801000,12,5813000,
+8,19,E,9,647000,0,656000,N,0,5790000,11,5801000,
+9,19,E,9,644000,0,653000,N,0,5778000,12,5790000,
+10,19,E,9,648000,0,657000,N,0,5767000,11,5778000,
+11,19,E,9,653000,0,662000,N,0,5755000,12,5767000,
+12,19,E,9,662000,0,671000,N,0,5746000,11,5757000,
+13,19,E,8,671000,0,679000,N,0,5737000,11,5748000,
+14,19,E,9,675000,0,684000,N,0,5725000,12,5737000,
+15,19,E,9,678000,0,687000,N,0,5714000,11,5725000,
+16,19,E,9,681000,0,690000,N,0,5702000,12,5714000,
+17,19,E,8,684000,0,692000,N,0,5691000,11,5702000,
+18,19,E,8,685000,0,693000,N,0,5680000,11,5691000,full N label 5679000 is on the top frame
+19,19,E,9,687000,0,696000,N,0,5668000,11,5679000,
+20,19,E,9,684000,0,693000,N,0,5657000,11,5668000,full N label 5656000 is on the top frame
+21,19,E,9,680000,0,689000,N,0,5645000,11,5656000,
+22,19,E,9,677000,0,686000,N,0,5633000,12,5645000,
+23,19,E,9,683000,0,692000,N,0,5622000,11,5633000,
+24,19,E,9,692000,0,701000,N,0,5612000,11,5623000,
+25,19,E,8,698000,0,706000,N,0,5601000,11,5612000,
+26,19,E,9,700000,0,709000,N,0,5589000,12,5601000,
+27,19,E,9,698000,0,707000,N,0,5578000,11,5589000,
+28,19,E,8,697000,0,705000,N,0,5567000,11,5578000,
+29,19,E,9,705000,0,714000,N,0,5563000,11,5574000,
+101,20,E,0,300000,8,308000,N,12,5820000,1,5831000,zone 20; full E label 299000 is on the left frame; label 32 (h0) sits on the top frame
+102,19,N,0,5822000,8,5830000,E,0,694000,12,706000,
+103,19,N,0,5823000,8,5831000,E,0,682000,12,694000,
+104,19,N,0,5825000,8,5833000,E,0,670000,12,682000,
+105,19,E,9,661000,0,670000,N,0,5825000,11,5836000,same base map as De Mille sheet 5

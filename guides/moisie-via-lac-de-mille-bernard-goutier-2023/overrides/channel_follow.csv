@@ -1,0 +1,14 @@
+# Rapids whose checked line (overrides/rapids_checked.gpkg) the channel line must run along.
+# These are places where the path search takes the wrong water (a dry gully, a rock shelf
+# beside a fall, the bank beside a chute) and the rapid's line was put right by hand after
+# looking at the guide's page and the image. One row per rapid, with the reason.
+# Only where the channel traced without the rapid is more than about 15 m off its checked line.
+# (R14-1208.0, R10-980.0, R09-890.0, R09-896.0 and R06-563.4 were listed at first: the channel
+# passes within 10 m of them unaided, and following two overlapping lines at the R09-890.0 ledge
+# tied the channel in a knot.)
+id,reason
+R14-1220.0,the path takes a nearly dry gully west of the island; the rapid is the main white cascade to the east
+R07-607.0,the path runs on the east bank beside the chute (cloud next to it)
+R11-1044.0,the path crosses the rock shelf south of the fall; the water goes over the fall
+R14-1226.0.1,the path goes round the white patch through the dark water north of it
+R14-1237.0.0,the path crosses a dry rock shelf 50 to 70 m from the fall

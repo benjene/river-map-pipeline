@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rivermaps"
+version = "0.1.0"
+description = "Multi-agent, GIS, LiDAR, and ML pipeline to georeference river paddling guides and extract verified river channels, rapids, portages, camps, and POIs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "pillow",
+    "shapely",
+    "geopandas",
+    "pyproj",
+    "rasterio",
+    "opencv-python-headless",
+    "scikit-image",
+    "pymupdf",
+    "matplotlib",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+rivermaps-scan = "rivermaps.catalog:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

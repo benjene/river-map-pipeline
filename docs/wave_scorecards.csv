@@ -1,0 +1,2 @@
+wave,date,guides_total,guides_passed,total_km,georef_auto_pct,georef_median_offset_m,channel_imagery_pct,channel_via_per_100km,route_gaps_count,rapids_total,rapids_auto_within_15m_pct,rapids_hand_pct,rapids_open_pct,dual_review_agree_pct,model_versions,top_failure_modes_retired
+wave_0_moisie_gold,2026-11-24,1,1,358.1,100.0,7.6,89.7,16.2,0,127,62.2,29.9,12.6,,classical_v0,"Baseline Gold Benchmark #1 (Goutier 2023 De Mille sheets 6-29; PPTX vectors; no LiDAR; no ambiguity gaps yet)"

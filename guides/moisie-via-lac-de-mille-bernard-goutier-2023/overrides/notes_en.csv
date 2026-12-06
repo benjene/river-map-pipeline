@@ -1,0 +1,16 @@
+# English wording of the French notes on the map sheets (user decision 2026-11-20: English only).
+# The French wording stays in logs/annot_text_log.csv, keyed by sheet and shape id.
+original,english
+cordelle,line it (cordelle)
+Cordelle par eau basse,Line in low water
+RII par eau haute ?,RII in high water?
+Ligne de transmisson Hydro-Québec,Hydro-Québec transmission line
+Camp,Cabin (camp)
+Beau camping,Nice campsite
+Superbe chute,Superb waterfall
+Portage à droite,Portage on the right
+Immenses trous au centre et à droite,Huge holes in the centre and on the right
+Cordelle 20m,Line 20 m
+Descendre collé sur la falaise à gauche,Run tight against the cliff on the left
+"Vagues de plus de 2 m de haut, éviter le train de vague à la fin du rapide à gauche)","Waves over 2 m high; avoid the wave train at the end of the rapid, on the left"
+"Attention eau haute (à 550 m3/s) Il y a un drossage sous le pont, dû au pilier sud. Il est préférable de traverser du côté gauche de la rivière juste avant le RIV de 250m (avant le pont), de descendre coller à gauche sur la falaise puis cordeller 20m et faire un bac sous le pont pour retourner du côté droit et descendre ou cordeler le dernier RIII.","Caution in high water (at 550 m3/s): the current pushes onto the south pier under the bridge. It is better to cross to the left side of the river just before the 250 m RIV (before the bridge), run tight against the cliff on the left, then line 20 m and ferry across under the bridge back to the right side, and run or line the last RIII."

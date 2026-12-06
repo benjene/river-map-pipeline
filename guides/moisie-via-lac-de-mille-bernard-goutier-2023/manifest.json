@@ -1,0 +1,33 @@
+{
+  "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+  "river": "Moisie",
+  "section": "Via Lac De Mille (sheets 6-29 checked; sheets 1-5 & Ashuanipi ash01-05 georeferenced)",
+  "author": "Bernard Goutier",
+  "year": 2023,
+  "source_url": "https://cartespleinair.org/cartes/moisie-via-lac-de-mille-bernard-goutier-2023",
+  "map_family": "F2_layered_toporama",
+  "guide_kind": "expedition_river",
+  "datum": "NAD83",
+  "utm_zones": [
+    "19N",
+    "20N"
+  ],
+  "grid_color": "black",
+  "grid_spacing_m": 1000,
+  "marks_burned_in": false,
+  "has_km_markers": true,
+  "km_direction": "from_mouth",
+  "qa_tier": "A",
+  "is_gold_benchmark": true,
+  "benchmark_stats": {
+    "sheets_georeferenced": 34,
+    "channel_km": 358.1,
+    "rapids_total": 127,
+    "rapids_on_channel": 122,
+    "rapids_side_channel": 5,
+    "rapids_hand_placed": 38,
+    "rapids_open": 16,
+    "channel_via_overrides": 58,
+    "channel_follow_overrides": 5
+  }
+}

@@ -1,0 +1,89 @@
+# Rapids placed by hand along their channel line, after looking at the guide's page,
+# the satellite image and the river line together (scripts/16_review_rapids.py makes the
+# pictures; logs/rapid_review/ holds the reviewers' tables the rows come from).
+# Positions are on the ruler of those pictures: metres along the channel line from the
+# centre of where the guide's marks put the rapid, + downstream.
+# action: from, to = the two ends of the stretch on the ruler;
+#         side = "from to metres compass": that part of the line moved sideways (N, NE, ...);
+#         shift, up, down = older relative forms; keep = no automatic move to white water.
+# Any row for a rapid switches the automatic move to white water off for it.
+id,action,value,reason
+R06-563.4,side,145 187 12 W,last 40 m drift to the east bank (review 2026-11-22 group 1)
+R06-574.0,from,40,the script had moved it onto the white sill of R06-569.0; its own feature is the faint reef across the pool at +46
+R06-574.0,to,50,as above
+R06-574.1,from,30,calm dark water above; broken water only at the foot of the arm and the confluence
+R06-574.1,to,95,as above
+R06-575.1,from,-20,the hatch ticks span -22..+93 (the labelled 100 m); the upper 45 m were on R06-574.1's confluence patch
+R06-575.1,to,95,as above
+R07-607.0,from,-125,the rapid is the 95 m speckled chute into the lake; the built line lay in the lake below it
+R07-607.0,to,-30,as above
+R07-607.0,side,-125 -30 38 W,the channel line runs on the east bank beside the chute (cloud next to it)
+R07-666.2,from,-135,the fall is the white just upstream of where the leaders were projected; built line was dark water below it
+R07-666.2,to,-55,as above
+R07-682.1,from,-500,the white tongue runs 60 to 80 m above the ring
+R07-682.1,to,450,white patch runs about 30 m past the built end
+R07-694.0,from,-105,broken water from -105 to +10; the lower half of the built line was on smooth water
+R07-694.0,to,10,as above
+R08-785.0,from,-45,dense white continues to +110
+R08-785.0,to,110,as above
+R08-799.0,from,-350,the first 100 m lay on R08-797.0 (marked separately) and then 200 m of dark pool; white runs -350..+400
+R08-799.0,to,400,as above
+R09-851.0,from,-150,the fall is the slide above the pool (ticks 1 and 2); the lower half was on the flat pool
+R09-851.0,to,0,as above
+R09-857.0,from,5,the white drop starts at the built end and runs 45 m down
+R09-857.0,to,50,as above
+R09-890.0,from,-60,the river-wide white band below RII 100 m
+R09-890.0,to,-15,as above
+R09-890.0,side,-60 -15 25 W,built stub covered only the east corner of the band
+R09-912.0,from,-10,the fall is the diagonal sheet plus the bright tongue: 55 m not a 20 m stub
+R09-912.0,to,45,as above
+R09-917.0,from,30,white tongue in the narrows; built line was in the flat pool above it
+R09-917.0,to,75,as above
+R09-921.0,from,108,the ledge is the white band across the neck 115 m below the built point (page draws the bar at that neck)
+R09-921.0,to,135,as above
+R09-925.0,from,-85,the bright cascade at the bend; 0..+82 was flat pool
+R09-925.0,to,5,as above
+R10-971.0.0,from,-25,the white cascade runs -25..+100
+R10-971.0.0,to,100,as above
+R10-980.0,from,-225,the first fall's white starts 27 m above the ring
+R10-980.0,to,198,as built
+R10-980.0,side,60 100 17 SW,the line left the narrow white slide across the tip of the rock shelf
+R11-1044.0,from,-10,the fall is one bright tongue about 100 m long; the 20 m stub covered only the lip
+R11-1044.0,to,90,as above
+R11-1049.1,from,30,the ledge is the oblique white band 20 m below the built stub; ends where R11-1049.0 begins
+R11-1049.1,to,65,as above
+R14-1208.0,from,-116,as built
+R14-1208.0,to,50,third hatch tick at +55; +50..+116 is flat pool
+R14-1208.0,side,-60 60 30 NE,the line went round the end of the white ledge band instead of across it
+R14-1220.0,via,679385 5731540,the channel line took a nearly dry gully west of the island; the rapid is the main white cascade to the east (along the river line)
+R14-1221.0,from,-150,white is continuous to -5; the built line was 85 m too far downstream
+R14-1221.0,to,-5,as above
+R14-1226.0.1,from,-100,the first 15 m lay on the bank edge; ticks start at -100
+R14-1237.0.0,from,-15,the SV is the big white fall at the bend; built line stopped above it
+R14-1237.0.0,to,110,as above
+R14-1245.0,from,-192,as built
+R14-1245.0,to,245,the third white drop (+195..+245) belongs to it; the last tick is below it
+R14-1306.0.1,from,-130,the upstream leader end was the campsite dot; ticks run -125..+210
+R14-1306.0.1,to,205,as above
+R20-1575.0,from,-242,as built
+R20-1575.0,to,330,three more hatch ticks past the downstream leader; label 700 m
+R21-1627.0,from,-65,white patches cross the narrows at -62..-42; the guide's tick is at -33
+R21-1627.0,to,-40,as above
+R21-1661.0,side,430 565 60 NW,the line cut across the point bar inside the bend
+R27-2046.0,from,0,-195..0 is flat pool; white from +50 to +250 (the labelled 250 m)
+R27-2046.0,to,250,as above
+R27-2056.0,from,110,a grade V cannot be the flat dark water of the marks; the cascade starts 20 m below the built end (both review rounds)
+R27-2056.0,to,240,as above
+R27-2076.0,from,-95,the four hatch ticks span -94..+68 and the label says 100 m; only the leaders reach +114
+R27-2076.0,to,70,as above
+R09-896.0,side,-20 60 25 E,the line bowed west round the white tongue (hazy image: the foam was not recognised)
+R09-897.0,from,-825,the first 40 m were a hook from the leader end on the bank to the channel
+R09-909.2,from,85,the ledge is the white drop at the foot of the west channel of the island; the stub sat in the flat pool at its head (white seen there by the script too)
+R09-909.2,to,115,as above
+R11-1044.0,side,10 70 12 NE,the channel line ran along the south-west edge of the white tongue
+R14-1220.0,from,-40,from the lip of the cascade; the stretch above is the lake
+R14-1220.0,to,105,about 145 m of the cascade for the labelled 125 m; R14-1221.0 takes the rest
+R14-1226.0.1,side,-10 90 18 NE,the line skirted the south-west edge of the white patch
+R14-1237.0.0,side,40 110 25 W,the sheet's channel line runs over the dry rock shelf; the water goes over the white fall to the south-west
+R14-1237.0.0,side,75 110 45 W,as above (70 m in all at the foot of the fall)
+R22-1712.0,side,430 620 30 W,along the edge of the sandbar inside the bend

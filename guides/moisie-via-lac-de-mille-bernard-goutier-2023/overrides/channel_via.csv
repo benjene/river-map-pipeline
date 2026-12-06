@@ -1,0 +1,64 @@
+# Points the channel line must pass, set by hand after looking at the line on the image
+# (scripts/18_check_channel.py pictures; the reviewers' tables in logs/channel_review/).
+# For places where the path search takes the wrong water and no rapid marks the right one.
+# Coordinates are UTM zone 19N (EPSG:26919), read off the pictures (good to about 10 m).
+# Each point is given to the leg of the route that runs nearest to it.
+easting,northing,reason
+689626,5684544,km 174.3 from km 0: the path took the narrow chute east of the small wooded island; the wide grey water runs west of it
+689640,5684277,as above (second point below the island)
+680771,5643020,km 122.5: the path took the narrow arm west of the tan bar; the 90 m wide dark channel is east of it
+696119,5621451,km 86.2: the path followed the north-east shore at the seam between a pale and a dark image; mid-river
+701168,5583469,km 36.3: the path ran along the east bank of the wide dark reach with a sharp corner; mid-water
+701119,5583201,as above
+708978,5569986,km 7.9: the path went behind the bars of the estuary along the south-east shore; the open water is north-west of them
+708716,5569703,as above
+679777,5731070,km 232.0: the path went round the upper white patch through the dark eddy bay north-east of it; the flow runs through the white patch (above rapid R14-1226.0.1)
+701080,5583075,km 35.6 (at the km 35 marker): the two legs met against the east bank of the wide dark reach and the line made a spike there; mid-water
+678599,5639198,km 117.4: the route on the base map took a narrow cut-off east of a wooded point and then the inner edge of the long sandbar; the river runs west round the point (round 2 review)
+678083,5638865,as above (the main river west of the long bar)
+678110,5638661,as above
+708913,5571373,km 15.3: the line stepped 60 m north and closed on the north-west bank of a reach 390 m wide (round 2 review); mid-river
+709142,5571671,as above
+700664,5582406,km 35.0: the line ran along one bank with a sharp corner (round 2 review); mid-river
+692281,5622863,km 91.0: the line ran lengthwise over a tan triangular bar in mid-river (round 2 review); the grey water south of the bar
+684289,5631096,km 104.5: the line cut the corner of a tan mid-river bar and followed its edge (round 2 review); the middle of the east channel
+684022,5710827,km 206.5: a hook to within 10 m of the east bank where the river leaves the pool (round 2 review); mid-river
+679856,5731028,km 231.9: the line stepped round the white patch along its south edge (round 2 review); through the white water
+681244,5729532,km 229.2: the line swung round a pale riffle to within 10 m of the east bank (round 2 review); through the middle
+687388,5708112,km 202.0: the line ran 10 m from the outer bank of a bend 80 m wide (round 2 review); mid-river
+649672,5787186,km 302.6: a hook at the head of the fall and the line 15 to 50 m west of the widest white tongue (round 2 review); through the white
+649747,5787073,as above
+691579,5668876,km 157.0: the line ran 8 to 17 m from the east bank for 380 m in water 110 to 160 m wide (round 2 review); mid-river
+691564,5668735,as above
+701252,5587778,km 41.0: the line ran along the south edge of the dark channel beside the shallows of the south bar (round 2 review); the middle of the dark channel
+701553,5587617,as above
+700814,5592718,km 47.5: the line ran along the edge of a shoal for 200 m (round 2 review); the dark channel west of it
+703317,5595635,km 51.8: the line ran 10 to 25 m from the outer bank of a bend 140 m wide (round 2 review); mid-river
+703228,5603127,km 62.5: the line ran along the east edge of the dark water in a reach 50 m wide (round 2 review); the middle
+661139,5812091,km 340.3: the line ran 8 to 16 m from the east bank of a river 80 m wide (round 2 review); mid-river
+661184,5812040,as above
+703762,5571755,km 20.5: the line ran 30 m from the north bank of a river 200 m wide (round 2 review); mid-river
+705085,5571464,km 19.0: the line swung from one third of the river to the other in diagonal steps (round 2 review); mid-river
+706015,5571198,as above
+702464,5572164,km 22.0: diagonal steps of 70 to 90 m across the river (round 2 review); mid-river
+703182,5571896,as above
+698245,5613140,km 77.5: the line ran along one bank (round 2 review); mid-river
+698379,5612128,as above
+697192,5618224,km 82.0: the line ran along one bank at the island (round 2 review); mid-river
+697537,5616369,km 80.5: the line ran 12 to 25 m from the north-east bank for 200 m (round 2 review); mid-river
+696077,5621700,km 86.6: the line ran 310 m along the edge of the brown bar (round 2 review); the middle of the water
+696130,5621555,as above
+696410,5621222,km 86.1: a right-angled hook at the seam between two images (round 2 review); straight through
+696960,5620409,km 85.2: the line ran along one bank (round 2 review); mid-river
+697346,5620140,as above
+683101,5644724,km 127.2: two wobbles of 30 to 45 m in a straight reach (round 2 review); mid-river
+683858,5644906,as above
+664697,5822336,km 356.5: the line crossed 65 m of a wooded spit from the east shore of the lake (round 2 review); west of its tip
+664855,5820744,km 355.0: a bulge in the narrows (round 2 review); straight through
+661393,5811824,km 340.0: a right-angled step under thin cloud, 45 m off the diagonal of dark water (round 2 review)
+703081,5595527,km 51.5: below the bend the line still ran along the outer (south) bank of the ruffled reach for 500 m (looked at after round 2); mid-river
+702787,5595468,as above
+702552,5595390,as above
+649924,5785688,km 300.5: the line went round the white of the ledge through the dark water west of it (R09-896.0, R09-890.0; looked at after round 2); through the white
+649924,5785607,as above
+699300,5579290,km 31.6: the line stepped to the west bank at R27-2060.0 (looked at after round 2); mid-river, where the rapid was checked

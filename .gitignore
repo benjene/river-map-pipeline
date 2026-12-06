@@ -1,0 +1,45 @@
+# Python / virtualenvs
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Heavy local caches & regenerable binaries (never commit!)
+data_cache/
+work/
+tmp/
+*.tif
+*.tiff
+*.vrt
+*.img
+*.pdf
+*.pptx
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+
+# Review images & contact sheets (regenerable from overrides + scripts)
+**/review_panels/
+**/channel_strips/
+**/grid_previews/
+**/tiles/
+*.png
+*.jpg
+*.jpeg
+!docs/assets/*.png
+!docs/assets/*.jpg
+
+# QGIS temp / backup files
+*.qgz~
+*.qgs~
+
+# Local config / secrets
+.env
+local_config.json
