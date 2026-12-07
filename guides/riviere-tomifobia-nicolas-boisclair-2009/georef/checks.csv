@@ -1,3 +1,3 @@
-sheet,page,ok,datum_detected,utm_zone,rotation_deg,n_crossings,fit_rms_m,water_score,water_margin,nts
-1,3,True,NAD83,18,270,130,2.03,0.2821,0.0905,31H01
-2,4,True,NAD83,18,0,130,1.74,0.8401,0.0716,31H01
+sheet,page,ok,quarantine_reason,georef_method,datum_detected,utm_zone,rotation_deg,n_crossings,fit_rms_m,water_score,water_margin,verify_whole_offset_m,verify_quad_max_offset_m,verify_quad_spread_m,verify_whole_ncc,internal_map_seam,chain_jump_km,nts
+1,3,True,,grid_lattice_subgrid_refined,NAD83,18,270,130,2.03,0.5244,0.3821,0.4,1.6,2.7,0.497,False,,31H01
+2,4,True,,grid_lattice_1to50k_match,NAD83,18,0,130,1.74,0.8552,0.1831,7.0,7.4,3.9,0.836,False,10.54,31H01

@@ -89,13 +89,34 @@ def render_channel_strips(
             pts = []
             for x, y in geom.coords:
                 c, r = sc.to_px(x, y)
-                pts.append((int(round(c)), int(round(r))))
+                pts.append((float(c), float(r)))
+            if not dashed:
+                for a, b in zip(pts[:-1], pts[1:]):
+                    cv2.line(img, (int(round(a[0])), int(round(a[1]))), (int(round(b[0])), int(round(b[1]))), color, thickness, cv2.LINE_AA)
+                return
+            # True segmented dashed line (renders crisply even on 2-vertex route_gaps LineStrings!)
+            dash_px, gap_px = 12.0, 8.0
+            cycle = dash_px + gap_px
+            carry = 0.0
             for a, b in zip(pts[:-1], pts[1:]):
-                if dashed:
-                    if ((a[0] + a[1]) // 8) % 2 == 0:
-                        cv2.line(img, a, b, color, thickness, cv2.LINE_AA)
-                else:
-                    cv2.line(img, a, b, color, thickness, cv2.LINE_AA)
+                dx, dy = b[0] - a[0], b[1] - a[1]
+                seg_len = math.hypot(dx, dy)
+                if seg_len < 1e-3:
+                    continue
+                ux, uy = dx / seg_len, dy / seg_len
+                pos = 0.0
+                while pos < seg_len:
+                    phase = (carry + pos) % cycle
+                    if phase < dash_px:
+                        step = min(dash_px - phase, seg_len - pos)
+                        p1 = (int(round(a[0] + ux * pos)), int(round(a[1] + uy * pos)))
+                        p2 = (int(round(a[0] + ux * (pos + step))), int(round(a[1] + uy * (pos + step))))
+                        cv2.line(img, p1, p2, color, thickness, cv2.LINE_AA)
+                        pos += step
+                    else:
+                        step = min(cycle - phase, seg_len - pos)
+                        pos += step
+                carry = (carry + seg_len) % cycle
 
         # Draw confirmed channel segments (cyan)
         for g in gdf_segs.geometry:
@@ -232,9 +253,15 @@ def render_rapid_cards(
             c, r = sc.to_px(x, y)
             return int(round(c * panel_px / sc.cols)), int(round(r * panel_px / sc.rows))
 
-        # Draw cyan channel + 50m/100m ruler with exact origin 0 at marks center (matches rapid_lines.csv!)
+        # Draw cyan channel + 50m/100m ruler with exact origin 0 at marks center (matches rapid_lines.csv & LiDAR sparkline 1:1!)
         if row["channel_relation"] == "main_route" and row.get("dist_km") is not None:
-            center_d = float(row["dist_km"]) * 1000.0
+            mc = row.get("marks_center_km")
+            if mc is not None and not (isinstance(mc, float) and math.isnan(mc)):
+                center_d = float(mc) * 1000.0
+            else:
+                bf = row.get("built_from_m")
+                bf_val = 0.0 if (bf is None or (isinstance(bf, float) and math.isnan(bf))) else float(bf)
+                center_d = float(row["dist_km"]) * 1000.0 - bf_val
         else:
             center_d = ref_ln.project(Point(cx, cy))
         r_lo = max(0.0, center_d - span)

@@ -1,51 +1,1854 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":6,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26919,"datum":"NAD83","rotation_deg":0,"rms_m":3.16,"water_score":0.7956,"water_margin":0.0905,"nts":"23J15"},"geometry":{"type":"Polygon","coordinates":[[[-66.629384414242992,54.994051784840273],[-66.477184141775581,54.991006506306917],[-66.484192913234708,54.879007356260978],[-66.6359632341197,54.882043518394923],[-66.629384414242992,54.994051784840273]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":7,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26919,"datum":"NAD83","rotation_deg":270,"rms_m":3.21,"water_score":0.7248,"water_margin":0.1986,"nts":"23J16"},"geometry":{"type":"Polygon","coordinates":[[[-66.289230178857409,55.031113915795132],[-66.294842108747204,54.947567422943202],[-66.496404792456332,54.951884697829861],[-66.491184287006575,55.035443972957083],[-66.289230178857409,55.031113915795132]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":8,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26919,"datum":"NAD83","rotation_deg":0,"rms_m":3.87,"water_score":0.8361,"water_margin":0.2482,"nts":"23O01"},"geometry":{"type":"Polygon","coordinates":[[[-66.299576685926269,55.090648177633028],[-66.146985121673524,55.087193188885287],[-66.15495305301674,54.975222345105728],[-66.307111026249899,54.978667796156273],[-66.299576685926269,55.090648177633028]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":9,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26919,"datum":"NAD83","rotation_deg":270,"rms_m":3.23,"water_score":0.7077,"water_margin":0.1771,"nts":"23O01"},"geometry":{"type":"Polygon","coordinates":[[[-65.959262112585435,55.120153820720418],[-65.965589828278567,55.036719273238845],[-66.167332635802197,55.041592763554057],[-66.161405201381129,55.125041744519081],[-65.959262112585435,55.120153820720418]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":10,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.63,"water_score":0.8095,"water_margin":0.1583,"nts":"23P04"},"geometry":{"type":"Polygon","coordinates":[[[-65.771813239008651,55.131768538417781],[-65.766048254170173,55.048247131185661],[-65.967999034813545,55.043489793235267],[-65.974194437956413,55.1269938587292],[-65.771813239008651,55.131768538417781]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":11,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":2.49,"water_score":0.7863,"water_margin":0.1356,"nts":"23P04"},"geometry":{"type":"Polygon","coordinates":[[[-65.579383442500841,55.136773844376812],[-65.574002444248151,55.053289259825377],[-65.77609750541427,55.048836766981637],[-65.781895553259588,55.132315916887698],[-65.579383442500841,55.136773844376812]]]}},
-{"type":"Feature","properties":{"sheet":7,"page":12,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":2.5,"water_score":0.8117,"water_margin":0.1718,"nts":"23P04"},"geometry":{"type":"Polygon","coordinates":[[[-65.677728378069986,55.238909278018241],[-65.524600523944841,55.242194852666444],[-65.517531933188963,55.130261328216825],[-65.670229318043226,55.126989755668042],[-65.677728378069986,55.238909278018241]]]}},
-{"type":"Feature","properties":{"sheet":8,"page":13,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":2.6,"water_score":0.6775,"water_margin":0.2406,"nts":"23P06"},"geometry":{"type":"Polygon","coordinates":[[[-65.380789453899013,55.319596272675412],[-65.375804875201169,55.236047992923247],[-65.578721936057221,55.231930487753893],[-65.584143385616557,55.315461688138612],[-65.380789453899013,55.319596272675412]]]}},
-{"type":"Feature","properties":{"sheet":9,"page":14,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.64,"water_score":0.7579,"water_margin":0.1393,"nts":"23P06"},"geometry":{"type":"Polygon","coordinates":[[[-65.397106432751556,55.360034494446708],[-65.243400588351818,55.362976735447354],[-65.23708317971186,55.25093864663495],[-65.390358045942477,55.248008014805059],[-65.397106432751556,55.360034494446708]]]}},
-{"type":"Feature","properties":{"sheet":10,"page":15,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.96,"water_score":0.8319,"water_margin":0.1715,"nts":"23P06"},"geometry":{"type":"Polygon","coordinates":[[[-65.282406097211734,55.465270061341371],[-65.128303996288651,55.468066098177978],[-65.122287710189099,55.356060405506135],[-65.275953016796961,55.353274946840379],[-65.282406097211734,55.465270061341371]]]}},
-{"type":"Feature","properties":{"sheet":11,"page":16,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.37,"water_score":0.7599,"water_margin":0.2349,"nts":"23P11"},"geometry":{"type":"Polygon","coordinates":[[[-65.16328352772004,55.570479212852725],[-65.008738148594333,55.573137546164816],[-65.003038077522078,55.461115618777974],[-65.157129151481655,55.458469402281708],[-65.16328352772004,55.570479212852725]]]}},
-{"type":"Feature","properties":{"sheet":12,"page":17,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.72,"water_score":0.7433,"water_margin":0.2097,"nts":"23P11"},"geometry":{"type":"Polygon","coordinates":[[[-65.171131787653039,55.673855255643268],[-65.016173785236603,55.676524217232199],[-65.010438470829826,55.564536899053898],[-65.164947267402269,55.561881467912379],[-65.171131787653039,55.673855255643268]]]}},
-{"type":"Feature","properties":{"sheet":13,"page":18,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.24,"water_score":0.7562,"water_margin":0.2156,"nts":"23P11"},"geometry":{"type":"Polygon","coordinates":[[[-65.176349709765063,55.777090369614619],[-65.020983477109652,55.779763711887199],[-65.015203477974694,55.66773015461478],[-65.17012555123236,55.665067025425486],[-65.176349709765063,55.777090369614619]]]}},
-{"type":"Feature","properties":{"sheet":14,"page":19,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.08,"water_score":0.7738,"water_margin":0.1937,"nts":"23P14"},"geometry":{"type":"Polygon","coordinates":[[[-65.084347463304624,55.882540547618184],[-64.92847260657139,55.885115558983976],[-64.922938959743419,55.773096308455045],[-65.07836391219422,55.770539160878556],[-65.084347463304624,55.882540547618184]]]}},
-{"type":"Feature","properties":{"sheet":15,"page":20,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.29,"water_score":0.8304,"water_margin":0.1737,"nts":"23P15"},"geometry":{"type":"Polygon","coordinates":[[[-64.739138610686226,55.912213463745907],[-64.735404182412992,55.828661759090082],[-64.941549150766221,55.825576266320027],[-64.94571869582704,55.909120140798578],[-64.739138610686226,55.912213463745907]]]}},
-{"type":"Feature","properties":{"sheet":16,"page":21,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.17,"water_score":0.848,"water_margin":0.07,"nts":"23P15"},"geometry":{"type":"Polygon","coordinates":[[[-64.807100919503426,56.014574591585109],[-64.650781325628714,56.016742148860217],[-64.646001945546985,55.904713478970095],[-64.801877117882725,55.902513431209094],[-64.807100919503426,56.014574591585109]]]}},
-{"type":"Feature","properties":{"sheet":17,"page":22,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.07,"water_score":0.8246,"water_margin":0.1001,"nts":"24A02"},"geometry":{"type":"Polygon","coordinates":[[[-64.812912022086664,56.117716765123568],[-64.656393404826787,56.119926213543941],[-64.651589187309298,56.007886131009933],[-64.807641148480869,56.005676391819918],[-64.812912022086664,56.117716765123568]]]}},
-{"type":"Feature","properties":{"sheet":18,"page":23,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.65,"water_score":0.8433,"water_margin":0.0492,"nts":"24A02"},"geometry":{"type":"Polygon","coordinates":[[[-64.819912348988396,56.220750812156339],[-64.662757788894027,56.22297715593696],[-64.657934474975505,56.110925334171363],[-64.814625259938126,56.108707750018077],[-64.819912348988396,56.220750812156339]]]}},
-{"type":"Feature","properties":{"sheet":19,"page":24,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.46,"water_score":0.8593,"water_margin":0.0676,"nts":"24A07"},"geometry":{"type":"Polygon","coordinates":[[[-64.822652232717488,56.324765939799292],[-64.665103695817251,56.326987153848002],[-64.660257418667555,56.21494865120939],[-64.817322785156932,56.212726187929839],[-64.822652232717488,56.324765939799292]]]}},
-{"type":"Feature","properties":{"sheet":20,"page":25,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.65,"water_score":0.8548,"water_margin":0.0998,"nts":"24A07"},"geometry":{"type":"Polygon","coordinates":[[[-64.829071281207405,56.427225901582169],[-64.671001923631025,56.429479822092098],[-64.666105988331324,56.317457178415239],[-64.823725978804333,56.315218260954495],[-64.829071281207405,56.427225901582169]]]}},
-{"type":"Feature","properties":{"sheet":21,"page":26,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":4.13,"water_score":0.8282,"water_margin":0.0642,"nts":"24A07"},"geometry":{"type":"Polygon","coordinates":[[[-64.837339382609031,56.527630764813765],[-64.679066375983226,56.529899824849338],[-64.67411125018134,56.417916676698646],[-64.831928512784529,56.415662382784397],[-64.837339382609031,56.527630764813765]]]}},
-{"type":"Feature","properties":{"sheet":22,"page":27,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.13,"water_score":0.8669,"water_margin":0.0536,"nts":"24A10"},"geometry":{"type":"Polygon","coordinates":[[[-64.8417799606747,56.630719335727647],[-64.682948303796678,56.632986357091035],[-64.677983643536123,56.520946483260836],[-64.836329209881683,56.518690443796601],[-64.8417799606747,56.630719335727647]]]}},
-{"type":"Feature","properties":{"sheet":23,"page":28,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.49,"water_score":0.812,"water_margin":0.1063,"nts":"24A10"},"geometry":{"type":"Polygon","coordinates":[[[-64.885713305686863,56.733449245851602],[-64.726374137798786,56.735781888483864],[-64.721286902935589,56.623784319832026],[-64.880113090173921,56.621471254348215],[-64.885713305686863,56.733449245851602]]]}},
-{"type":"Feature","properties":{"sheet":24,"page":29,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.36,"water_score":0.8308,"water_margin":0.1085,"nts":"24A15"},"geometry":{"type":"Polygon","coordinates":[[[-64.990471473919683,56.834699122674202],[-64.830736717355236,56.837164355115711],[-64.825263790414795,56.725193691925611],[-64.984549668907945,56.722738133775202],[-64.990471473919683,56.834699122674202]]]}},
-{"type":"Feature","properties":{"sheet":25,"page":30,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.43,"water_score":0.8097,"water_margin":0.1777,"nts":"24A14"},"geometry":{"type":"Polygon","coordinates":[[[-65.104948214702475,56.936312785017002],[-64.944729584860553,56.938937639323299],[-64.938932846347001,56.826936936720074],[-65.098659991063911,56.824316395858304],[-65.104948214702475,56.936312785017002]]]}},
-{"type":"Feature","properties":{"sheet":26,"page":31,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":90,"rms_m":3.0,"water_score":0.7719,"water_margin":0.2177,"nts":"24A14"},"geometry":{"type":"Polygon","coordinates":[[[-65.21497884920251,56.925909769194867],[-65.219918980104154,57.009430793096627],[-65.007289489456909,57.013022615142653],[-65.002801143292302,56.929488641548964],[-65.21497884920251,56.925909769194867]]]}},
-{"type":"Feature","properties":{"sheet":27,"page":32,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.29,"water_score":0.8045,"water_margin":0.2379,"nts":"24H03"},"geometry":{"type":"Polygon","coordinates":[[[-65.36964221687586,57.089715562022519],[-65.208865396195804,57.092668604363887],[-65.202254632948609,56.980694674908733],[-65.362539792707778,56.977768351043473],[-65.36964221687586,57.089715562022519]]]}},
-{"type":"Feature","properties":{"sheet":28,"page":33,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.2,"water_score":0.8478,"water_margin":0.1534,"nts":"24H03"},"geometry":{"type":"Polygon","coordinates":[[[-65.411201524134455,57.191907810081595],[-65.249981949872719,57.194922035456834],[-65.243202720036138,57.0829283937993],[-65.403905865454988,57.079929157249381],[-65.411201524134455,57.191907810081595]]]}},
-{"type":"Feature","properties":{"sheet":29,"page":34,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.81,"water_score":0.8437,"water_margin":0.1788,"nts":"24H03"},"geometry":{"type":"Polygon","coordinates":[[[-65.371516979293816,57.295921314930737],[-65.209776439682443,57.298878798271367],[-65.203086622462394,57.186908381757604],[-65.364332189753085,57.183957828630078],[-65.371516979293816,57.295921314930737]]]}},
-{"type":"Feature","properties":{"sheet":30,"page":35,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.57,"water_score":0.8476,"water_margin":0.1764,"nts":"24H06"},"geometry":{"type":"Polygon","coordinates":[[[-65.381359206144111,57.398839470670154],[-65.219229891598602,57.40181221974256],[-65.212482401508694,57.289856634584439],[-65.374110965184286,57.286895574027596],[-65.381359206144111,57.398839470670154]]]}},
-{"type":"Feature","properties":{"sheet":31,"page":36,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.21,"water_score":0.8067,"water_margin":0.1528,"nts":"24H06"},"geometry":{"type":"Polygon","coordinates":[[[-65.385773371824101,57.501375272047092],[-65.223111369446301,57.504357439794319],[-65.216344695470326,57.392332284802798],[-65.378473056506806,57.38936254791912],[-65.385773371824101,57.501375272047092]]]}},
-{"type":"Feature","properties":{"sheet":32,"page":37,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":4.29,"water_score":0.8312,"water_margin":0.2654,"nts":"24H11"},"geometry":{"type":"Polygon","coordinates":[[[-65.461660862692312,57.604129024566177],[-65.2985888154317,57.607217052952997],[-65.291559705189201,57.495267330756086],[-65.454119000502217,57.492186919033216],[-65.461660862692312,57.604129024566177]]]}},
-{"type":"Feature","properties":{"sheet":33,"page":38,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.21,"water_score":0.7544,"water_margin":0.2674,"nts":"24H12"},"geometry":{"type":"Polygon","coordinates":[[[-65.613547642859814,57.673295682210536],[-65.450174493777482,57.676572667953579],[-65.442641035949194,57.564634247433325],[-65.605508531231905,57.561366224269015],[-65.613547642859814,57.673295682210536]]]}},
-{"type":"Feature","properties":{"sheet":34,"page":39,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.24,"water_score":0.8273,"water_margin":0.2719,"nts":"24H12"},"geometry":{"type":"Polygon","coordinates":[[[-65.608889768464465,57.776490035943866],[-65.445069978725172,57.779777800496227],[-65.437575719838222,57.667843514679909],[-65.600863725569468,57.664583527617602],[-65.608889768464465,57.776490035943866]]]}},
-{"type":"Feature","properties":{"sheet":35,"page":40,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":2.74,"water_score":0.8651,"water_margin":0.1826,"nts":"24H13"},"geometry":{"type":"Polygon","coordinates":[[[-65.64273275127168,57.878160666380822],[-65.478716507818149,57.881485013526117],[-65.471032413738897,57.769550678830576],[-65.634544896797081,57.766236501938153],[-65.64273275127168,57.878160666380822]]]}},
-{"type":"Feature","properties":{"sheet":36,"page":41,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.5,"water_score":0.8044,"water_margin":0.1819,"nts":"24H13"},"geometry":{"type":"Polygon","coordinates":[[[-65.639480797267751,57.981684989051239],[-65.474749393777714,57.985010892004595],[-65.467065959870808,57.873082285931467],[-65.631265067669275,57.869770083470328],[-65.639480797267751,57.981684989051239]]]}},
-{"type":"Feature","properties":{"sheet":37,"page":42,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":4.11,"water_score":0.8068,"water_margin":0.1912,"nts":"24I04"},"geometry":{"type":"Polygon","coordinates":[[[-65.696314790932718,58.083680516211885],[-65.531034646356204,58.087087162692569],[-65.523158559069742,57.975135427900348],[-65.687901871235454,57.971749211070723],[-65.696314790932718,58.083680516211885]]]}},
-{"type":"Feature","properties":{"sheet":38,"page":43,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":90,"rms_m":2.5,"water_score":0.8769,"water_margin":0.1919,"nts":"24I04"},"geometry":{"type":"Polygon","coordinates":[[[-65.873057218806807,58.071474661388756],[-65.879793869084907,58.154929039512304],[-65.66046973390435,58.15969131167391],[-65.654251409605322,58.076229276211635],[-65.873057218806807,58.071474661388756]]]}},
-{"type":"Feature","properties":{"sheet":39,"page":44,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.43,"water_score":0.8263,"water_margin":0.2381,"nts":"24I04"},"geometry":{"type":"Polygon","coordinates":[[[-65.950827128958807,58.255427685317436],[-65.784866095815815,58.25916982458638],[-65.776136627612345,58.147283926804398],[-65.941561185041948,58.143554845022472],[-65.950827128958807,58.255427685317436]]]}},
-{"type":"Feature","properties":{"sheet":40,"page":45,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":90,"rms_m":3.03,"water_score":0.6387,"water_margin":0.2189,"nts":"24I05"},"geometry":{"type":"Polygon","coordinates":[[[-66.063926030185385,58.24409363033611],[-66.071140332348477,58.327480064789036],[-65.850801078942325,58.33258933712635],[-65.844095915913158,58.249166768528802],[-66.063926030185385,58.24409363033611]]]}},
-{"type":"Feature","properties":{"sheet":41,"page":46,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.91,"water_score":0.5193,"water_margin":0.0743,"nts":"24I05"},"geometry":{"type":"Polygon","coordinates":[[[-65.866978722907604,58.406671004331457],[-65.860219465962501,58.323229085591798],[-66.080568792694621,58.318106735664479],[-66.087847320685285,58.401525320497399],[-65.866978722907604,58.406671004331457]]]}},
-{"type":"Feature","properties":{"sheet":42,"page":47,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.61,"water_score":0.4062,"water_margin":0.0891,"nts":"24I05"},"geometry":{"type":"Polygon","coordinates":[[[-66.083861775422079,58.502440800237551],[-65.916778362037931,58.506367525141023],[-65.907512140724549,58.394463522928682],[-66.074074532725092,58.3905703434841],[-66.083861775422079,58.502440800237551]]]}},
-{"type":"Feature","properties":{"sheet":43,"page":48,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.5,"water_score":0.772,"water_margin":0.0361,"nts":"24I12"},"geometry":{"type":"Polygon","coordinates":[[[-66.028122291753874,58.605643483361114],[-65.860544747665188,58.609489074517946],[-65.851447747785485,58.49761496108087],[-66.018474690355248,58.493779036874059],[-66.028122291753874,58.605643483361114]]]}},
-{"type":"Feature","properties":{"sheet":44,"page":49,"guide_slug":"rivieres-de-pas-et-george-bernard-goutier-2024","crs_epsg":26920,"datum":"NAD83","rotation_deg":0,"rms_m":3.94,"water_score":0.719,"water_margin":0.0501,"nts":"24I12"},"geometry":{"type":"Polygon","coordinates":[[[-66.038689529512752,58.707698011472125],[-65.870758981567405,58.711556399425106],[-65.861570814980155,58.599619603643937],[-66.028969105779353,58.595804168222649],[-66.038689529512752,58.707698011472125]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 6,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26919,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.16,
+        "water_score": 0.7956,
+        "water_margin": 0.0905,
+        "nts": "23J15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.62938441424299,
+              54.99405178484027
+            ],
+            [
+              -66.47718414177558,
+              54.99100650630692
+            ],
+            [
+              -66.48419291323471,
+              54.87900735626098
+            ],
+            [
+              -66.6359632341197,
+              54.88204351839492
+            ],
+            [
+              -66.62938441424299,
+              54.99405178484027
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 7,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26919,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.21,
+        "water_score": 0.7248,
+        "water_margin": 0.1986,
+        "nts": "23J16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.28923017885741,
+              55.03111391579513
+            ],
+            [
+              -66.2948421087472,
+              54.9475674229432
+            ],
+            [
+              -66.49640479245633,
+              54.95188469782986
+            ],
+            [
+              -66.49118428700658,
+              55.03544397295708
+            ],
+            [
+              -66.28923017885741,
+              55.03111391579513
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 8,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26919,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.87,
+        "water_score": 0.8361,
+        "water_margin": 0.2482,
+        "nts": "23O01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.29957668592627,
+              55.09064817763303
+            ],
+            [
+              -66.14698512167352,
+              55.08719318888529
+            ],
+            [
+              -66.15495305301674,
+              54.97522234510573
+            ],
+            [
+              -66.3071110262499,
+              54.97866779615627
+            ],
+            [
+              -66.29957668592627,
+              55.09064817763303
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 9,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26919,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.23,
+        "water_score": 0.7077,
+        "water_margin": 0.1771,
+        "nts": "23O01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.95926211258544,
+              55.12015382072042
+            ],
+            [
+              -65.96558982827857,
+              55.036719273238845
+            ],
+            [
+              -66.1673326358022,
+              55.04159276355406
+            ],
+            [
+              -66.16140520138113,
+              55.12504174451908
+            ],
+            [
+              -65.95926211258544,
+              55.12015382072042
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 10,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.63,
+        "water_score": 0.8095,
+        "water_margin": 0.1583,
+        "nts": "23P04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.77181323900865,
+              55.13176853841778
+            ],
+            [
+              -65.76604825417017,
+              55.04824713118566
+            ],
+            [
+              -65.96799903481354,
+              55.04348979323527
+            ],
+            [
+              -65.97419443795641,
+              55.1269938587292
+            ],
+            [
+              -65.77181323900865,
+              55.13176853841778
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 11,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.49,
+        "water_score": 0.7863,
+        "water_margin": 0.1356,
+        "nts": "23P04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.57938344250084,
+              55.13677384437681
+            ],
+            [
+              -65.57400244424815,
+              55.05328925982538
+            ],
+            [
+              -65.77609750541427,
+              55.04883676698164
+            ],
+            [
+              -65.78189555325959,
+              55.1323159168877
+            ],
+            [
+              -65.57938344250084,
+              55.13677384437681
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "page": 12,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 2.5,
+        "water_score": 0.8117,
+        "water_margin": 0.1718,
+        "nts": "23P04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.67772837806999,
+              55.23890927801824
+            ],
+            [
+              -65.52460052394484,
+              55.242194852666444
+            ],
+            [
+              -65.51753193318896,
+              55.130261328216825
+            ],
+            [
+              -65.67022931804323,
+              55.12698975566804
+            ],
+            [
+              -65.67772837806999,
+              55.23890927801824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "page": 13,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.6,
+        "water_score": 0.6775,
+        "water_margin": 0.2406,
+        "nts": "23P06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.38078945389901,
+              55.31959627267541
+            ],
+            [
+              -65.37580487520117,
+              55.23604799292325
+            ],
+            [
+              -65.57872193605722,
+              55.23193048775389
+            ],
+            [
+              -65.58414338561656,
+              55.31546168813861
+            ],
+            [
+              -65.38078945389901,
+              55.31959627267541
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "page": 14,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.64,
+        "water_score": 0.7579,
+        "water_margin": 0.1393,
+        "nts": "23P06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.39710643275156,
+              55.36003449444671
+            ],
+            [
+              -65.24340058835182,
+              55.362976735447354
+            ],
+            [
+              -65.23708317971186,
+              55.25093864663495
+            ],
+            [
+              -65.39035804594248,
+              55.24800801480506
+            ],
+            [
+              -65.39710643275156,
+              55.36003449444671
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "page": 15,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.96,
+        "water_score": 0.8319,
+        "water_margin": 0.1715,
+        "nts": "23P06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.28240609721173,
+              55.46527006134137
+            ],
+            [
+              -65.12830399628865,
+              55.46806609817798
+            ],
+            [
+              -65.1222877101891,
+              55.356060405506135
+            ],
+            [
+              -65.27595301679696,
+              55.35327494684038
+            ],
+            [
+              -65.28240609721173,
+              55.46527006134137
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "page": 16,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.37,
+        "water_score": 0.7599,
+        "water_margin": 0.2349,
+        "nts": "23P11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.16328352772004,
+              55.570479212852725
+            ],
+            [
+              -65.00873814859433,
+              55.573137546164816
+            ],
+            [
+              -65.00303807752208,
+              55.461115618777974
+            ],
+            [
+              -65.15712915148166,
+              55.45846940228171
+            ],
+            [
+              -65.16328352772004,
+              55.570479212852725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 12,
+        "page": 17,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.72,
+        "water_score": 0.7433,
+        "water_margin": 0.2097,
+        "nts": "23P11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.17113178765304,
+              55.67385525564327
+            ],
+            [
+              -65.0161737852366,
+              55.6765242172322
+            ],
+            [
+              -65.01043847082983,
+              55.5645368990539
+            ],
+            [
+              -65.16494726740227,
+              55.56188146791238
+            ],
+            [
+              -65.17113178765304,
+              55.67385525564327
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 13,
+        "page": 18,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.24,
+        "water_score": 0.7562,
+        "water_margin": 0.2156,
+        "nts": "23P11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.17634970976506,
+              55.77709036961462
+            ],
+            [
+              -65.02098347710965,
+              55.7797637118872
+            ],
+            [
+              -65.0152034779747,
+              55.66773015461478
+            ],
+            [
+              -65.17012555123236,
+              55.665067025425486
+            ],
+            [
+              -65.17634970976506,
+              55.77709036961462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 14,
+        "page": 19,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.08,
+        "water_score": 0.7738,
+        "water_margin": 0.1937,
+        "nts": "23P14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.08434746330462,
+              55.882540547618184
+            ],
+            [
+              -64.92847260657139,
+              55.885115558983976
+            ],
+            [
+              -64.92293895974342,
+              55.773096308455045
+            ],
+            [
+              -65.07836391219422,
+              55.770539160878556
+            ],
+            [
+              -65.08434746330462,
+              55.882540547618184
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 15,
+        "page": 20,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.29,
+        "water_score": 0.8304,
+        "water_margin": 0.1737,
+        "nts": "23P15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.73913861068623,
+              55.91221346374591
+            ],
+            [
+              -64.73540418241299,
+              55.82866175909008
+            ],
+            [
+              -64.94154915076622,
+              55.82557626632003
+            ],
+            [
+              -64.94571869582704,
+              55.90912014079858
+            ],
+            [
+              -64.73913861068623,
+              55.91221346374591
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 16,
+        "page": 21,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.17,
+        "water_score": 0.848,
+        "water_margin": 0.07,
+        "nts": "23P15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.80710091950343,
+              56.01457459158511
+            ],
+            [
+              -64.65078132562871,
+              56.01674214886022
+            ],
+            [
+              -64.64600194554698,
+              55.904713478970095
+            ],
+            [
+              -64.80187711788273,
+              55.902513431209094
+            ],
+            [
+              -64.80710091950343,
+              56.01457459158511
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 17,
+        "page": 22,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.07,
+        "water_score": 0.8246,
+        "water_margin": 0.1001,
+        "nts": "24A02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.81291202208666,
+              56.11771676512357
+            ],
+            [
+              -64.65639340482679,
+              56.11992621354394
+            ],
+            [
+              -64.6515891873093,
+              56.00788613100993
+            ],
+            [
+              -64.80764114848087,
+              56.00567639181992
+            ],
+            [
+              -64.81291202208666,
+              56.11771676512357
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 18,
+        "page": 23,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.65,
+        "water_score": 0.8433,
+        "water_margin": 0.0492,
+        "nts": "24A02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.8199123489884,
+              56.22075081215634
+            ],
+            [
+              -64.66275778889403,
+              56.22297715593696
+            ],
+            [
+              -64.6579344749755,
+              56.11092533417136
+            ],
+            [
+              -64.81462525993813,
+              56.10870775001808
+            ],
+            [
+              -64.8199123489884,
+              56.22075081215634
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 19,
+        "page": 24,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.46,
+        "water_score": 0.8593,
+        "water_margin": 0.0676,
+        "nts": "24A07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.82265223271749,
+              56.32476593979929
+            ],
+            [
+              -64.66510369581725,
+              56.326987153848
+            ],
+            [
+              -64.66025741866756,
+              56.21494865120939
+            ],
+            [
+              -64.81732278515693,
+              56.21272618792984
+            ],
+            [
+              -64.82265223271749,
+              56.32476593979929
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 20,
+        "page": 25,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.65,
+        "water_score": 0.8548,
+        "water_margin": 0.0998,
+        "nts": "24A07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.8290712812074,
+              56.42722590158217
+            ],
+            [
+              -64.67100192363102,
+              56.4294798220921
+            ],
+            [
+              -64.66610598833132,
+              56.31745717841524
+            ],
+            [
+              -64.82372597880433,
+              56.315218260954495
+            ],
+            [
+              -64.8290712812074,
+              56.42722590158217
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 21,
+        "page": 26,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 4.13,
+        "water_score": 0.8282,
+        "water_margin": 0.0642,
+        "nts": "24A07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.83733938260903,
+              56.527630764813765
+            ],
+            [
+              -64.67906637598323,
+              56.52989982484934
+            ],
+            [
+              -64.67411125018134,
+              56.417916676698646
+            ],
+            [
+              -64.83192851278453,
+              56.4156623827844
+            ],
+            [
+              -64.83733938260903,
+              56.527630764813765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 22,
+        "page": 27,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.13,
+        "water_score": 0.8669,
+        "water_margin": 0.0536,
+        "nts": "24A10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.8417799606747,
+              56.63071933572765
+            ],
+            [
+              -64.68294830379668,
+              56.632986357091035
+            ],
+            [
+              -64.67798364353612,
+              56.520946483260836
+            ],
+            [
+              -64.83632920988168,
+              56.5186904437966
+            ],
+            [
+              -64.8417799606747,
+              56.63071933572765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 23,
+        "page": 28,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.49,
+        "water_score": 0.812,
+        "water_margin": 0.1063,
+        "nts": "24A10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.88571330568686,
+              56.7334492458516
+            ],
+            [
+              -64.72637413779879,
+              56.735781888483864
+            ],
+            [
+              -64.72128690293559,
+              56.623784319832026
+            ],
+            [
+              -64.88011309017392,
+              56.621471254348215
+            ],
+            [
+              -64.88571330568686,
+              56.7334492458516
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 24,
+        "page": 29,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.36,
+        "water_score": 0.8308,
+        "water_margin": 0.1085,
+        "nts": "24A15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -64.99047147391968,
+              56.8346991226742
+            ],
+            [
+              -64.83073671735524,
+              56.83716435511571
+            ],
+            [
+              -64.8252637904148,
+              56.72519369192561
+            ],
+            [
+              -64.98454966890795,
+              56.7227381337752
+            ],
+            [
+              -64.99047147391968,
+              56.8346991226742
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 25,
+        "page": 30,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.43,
+        "water_score": 0.8097,
+        "water_margin": 0.1777,
+        "nts": "24A14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.10494821470247,
+              56.936312785017
+            ],
+            [
+              -64.94472958486055,
+              56.9389376393233
+            ],
+            [
+              -64.938932846347,
+              56.826936936720074
+            ],
+            [
+              -65.09865999106391,
+              56.824316395858304
+            ],
+            [
+              -65.10494821470247,
+              56.936312785017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 26,
+        "page": 31,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 3.0,
+        "water_score": 0.7719,
+        "water_margin": 0.2177,
+        "nts": "24A14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.21497884920251,
+              56.92590976919487
+            ],
+            [
+              -65.21991898010415,
+              57.00943079309663
+            ],
+            [
+              -65.00728948945691,
+              57.01302261514265
+            ],
+            [
+              -65.0028011432923,
+              56.929488641548964
+            ],
+            [
+              -65.21497884920251,
+              56.92590976919487
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 27,
+        "page": 32,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.29,
+        "water_score": 0.8045,
+        "water_margin": 0.2379,
+        "nts": "24H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.36964221687586,
+              57.08971556202252
+            ],
+            [
+              -65.2088653961958,
+              57.09266860436389
+            ],
+            [
+              -65.20225463294861,
+              56.98069467490873
+            ],
+            [
+              -65.36253979270778,
+              56.97776835104347
+            ],
+            [
+              -65.36964221687586,
+              57.08971556202252
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 28,
+        "page": 33,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.2,
+        "water_score": 0.8478,
+        "water_margin": 0.1534,
+        "nts": "24H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.41120152413446,
+              57.191907810081595
+            ],
+            [
+              -65.24998194987272,
+              57.194922035456834
+            ],
+            [
+              -65.24320272003614,
+              57.0829283937993
+            ],
+            [
+              -65.40390586545499,
+              57.07992915724938
+            ],
+            [
+              -65.41120152413446,
+              57.191907810081595
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 29,
+        "page": 34,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.81,
+        "water_score": 0.8437,
+        "water_margin": 0.1788,
+        "nts": "24H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.37151697929382,
+              57.29592131493074
+            ],
+            [
+              -65.20977643968244,
+              57.29887879827137
+            ],
+            [
+              -65.2030866224624,
+              57.186908381757604
+            ],
+            [
+              -65.36433218975309,
+              57.18395782863008
+            ],
+            [
+              -65.37151697929382,
+              57.29592131493074
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 30,
+        "page": 35,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.57,
+        "water_score": 0.8476,
+        "water_margin": 0.1764,
+        "nts": "24H06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.38135920614411,
+              57.398839470670154
+            ],
+            [
+              -65.2192298915986,
+              57.40181221974256
+            ],
+            [
+              -65.2124824015087,
+              57.28985663458444
+            ],
+            [
+              -65.37411096518429,
+              57.2868955740276
+            ],
+            [
+              -65.38135920614411,
+              57.398839470670154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 31,
+        "page": 36,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.21,
+        "water_score": 0.8067,
+        "water_margin": 0.1528,
+        "nts": "24H06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.3857733718241,
+              57.50137527204709
+            ],
+            [
+              -65.2231113694463,
+              57.50435743979432
+            ],
+            [
+              -65.21634469547033,
+              57.3923322848028
+            ],
+            [
+              -65.3784730565068,
+              57.38936254791912
+            ],
+            [
+              -65.3857733718241,
+              57.50137527204709
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 32,
+        "page": 37,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 4.29,
+        "water_score": 0.8312,
+        "water_margin": 0.2654,
+        "nts": "24H11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.46166086269231,
+              57.60412902456618
+            ],
+            [
+              -65.2985888154317,
+              57.607217052953
+            ],
+            [
+              -65.2915597051892,
+              57.495267330756086
+            ],
+            [
+              -65.45411900050222,
+              57.492186919033216
+            ],
+            [
+              -65.46166086269231,
+              57.60412902456618
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 33,
+        "page": 38,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.21,
+        "water_score": 0.7544,
+        "water_margin": 0.2674,
+        "nts": "24H12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.61354764285981,
+              57.67329568221054
+            ],
+            [
+              -65.45017449377748,
+              57.67657266795358
+            ],
+            [
+              -65.4426410359492,
+              57.564634247433325
+            ],
+            [
+              -65.6055085312319,
+              57.561366224269015
+            ],
+            [
+              -65.61354764285981,
+              57.67329568221054
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 34,
+        "page": 39,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.24,
+        "water_score": 0.8273,
+        "water_margin": 0.2719,
+        "nts": "24H12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.60888976846446,
+              57.776490035943866
+            ],
+            [
+              -65.44506997872517,
+              57.77977780049623
+            ],
+            [
+              -65.43757571983822,
+              57.66784351467991
+            ],
+            [
+              -65.60086372556947,
+              57.6645835276176
+            ],
+            [
+              -65.60888976846446,
+              57.776490035943866
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 35,
+        "page": 40,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 2.74,
+        "water_score": 0.8651,
+        "water_margin": 0.1826,
+        "nts": "24H13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.64273275127168,
+              57.87816066638082
+            ],
+            [
+              -65.47871650781815,
+              57.88148501352612
+            ],
+            [
+              -65.4710324137389,
+              57.769550678830576
+            ],
+            [
+              -65.63454489679708,
+              57.76623650193815
+            ],
+            [
+              -65.64273275127168,
+              57.87816066638082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 36,
+        "page": 41,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.5,
+        "water_score": 0.8044,
+        "water_margin": 0.1819,
+        "nts": "24H13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.63948079726775,
+              57.98168498905124
+            ],
+            [
+              -65.47474939377771,
+              57.985010892004595
+            ],
+            [
+              -65.46706595987081,
+              57.87308228593147
+            ],
+            [
+              -65.63126506766928,
+              57.86977008347033
+            ],
+            [
+              -65.63948079726775,
+              57.98168498905124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 37,
+        "page": 42,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 4.11,
+        "water_score": 0.8068,
+        "water_margin": 0.1912,
+        "nts": "24I04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.69631479093272,
+              58.083680516211885
+            ],
+            [
+              -65.5310346463562,
+              58.08708716269257
+            ],
+            [
+              -65.52315855906974,
+              57.97513542790035
+            ],
+            [
+              -65.68790187123545,
+              57.97174921107072
+            ],
+            [
+              -65.69631479093272,
+              58.083680516211885
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 38,
+        "page": 43,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 2.5,
+        "water_score": 0.8769,
+        "water_margin": 0.1919,
+        "nts": "24I04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.8730572188068,
+              58.071474661388756
+            ],
+            [
+              -65.8797938690849,
+              58.154929039512304
+            ],
+            [
+              -65.66046973390435,
+              58.15969131167391
+            ],
+            [
+              -65.65425140960532,
+              58.076229276211635
+            ],
+            [
+              -65.8730572188068,
+              58.071474661388756
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 39,
+        "page": 44,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.43,
+        "water_score": 0.8263,
+        "water_margin": 0.2381,
+        "nts": "24I04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.9508271289588,
+              58.255427685317436
+            ],
+            [
+              -65.78486609581581,
+              58.25916982458638
+            ],
+            [
+              -65.77613662761235,
+              58.1472839268044
+            ],
+            [
+              -65.94156118504195,
+              58.14355484502247
+            ],
+            [
+              -65.9508271289588,
+              58.255427685317436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 40,
+        "page": 45,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 3.03,
+        "water_score": 0.6387,
+        "water_margin": 0.2189,
+        "nts": "24I05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.06392603018539,
+              58.24409363033611
+            ],
+            [
+              -66.07114033234848,
+              58.327480064789036
+            ],
+            [
+              -65.85080107894233,
+              58.33258933712635
+            ],
+            [
+              -65.84409591591316,
+              58.2491667685288
+            ],
+            [
+              -66.06392603018539,
+              58.24409363033611
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 41,
+        "page": 46,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.91,
+        "water_score": 0.5193,
+        "water_margin": 0.0743,
+        "nts": "24I05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.8669787229076,
+              58.40667100433146
+            ],
+            [
+              -65.8602194659625,
+              58.3232290855918
+            ],
+            [
+              -66.08056879269462,
+              58.31810673566448
+            ],
+            [
+              -66.08784732068528,
+              58.4015253204974
+            ],
+            [
+              -65.8669787229076,
+              58.40667100433146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 42,
+        "page": 47,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.61,
+        "water_score": 0.4062,
+        "water_margin": 0.0891,
+        "nts": "24I05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.08386177542208,
+              58.50244080023755
+            ],
+            [
+              -65.91677836203793,
+              58.50636752514102
+            ],
+            [
+              -65.90751214072455,
+              58.39446352292868
+            ],
+            [
+              -66.07407453272509,
+              58.3905703434841
+            ],
+            [
+              -66.08386177542208,
+              58.50244080023755
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 43,
+        "page": 48,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.5,
+        "water_score": 0.772,
+        "water_margin": 0.0361,
+        "nts": "24I12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.02812229175387,
+              58.60564348336111
+            ],
+            [
+              -65.86054474766519,
+              58.609489074517946
+            ],
+            [
+              -65.85144774778549,
+              58.49761496108087
+            ],
+            [
+              -66.01847469035525,
+              58.49377903687406
+            ],
+            [
+              -66.02812229175387,
+              58.60564348336111
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 44,
+        "page": 49,
+        "guide_slug": "rivieres-de-pas-et-george-bernard-goutier-2024",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 3.94,
+        "water_score": 0.719,
+        "water_margin": 0.0501,
+        "nts": "24I12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.03868952951275,
+              58.707698011472125
+            ],
+            [
+              -65.8707589815674,
+              58.711556399425106
+            ],
+            [
+              -65.86157081498015,
+              58.59961960364394
+            ],
+            [
+              -66.02896910577935,
+              58.59580416822265
+            ],
+            [
+              -66.03868952951275,
+              58.707698011472125
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

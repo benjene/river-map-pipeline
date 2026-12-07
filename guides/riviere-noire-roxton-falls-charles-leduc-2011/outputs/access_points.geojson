@@ -1,10 +1,78 @@
 {
-"type": "FeatureCollection",
-"name": "access_points",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"A01-001","sheet":1,"kind":"put_in","name":"Boscobel","river_side":"left","dist_km":1.876,"notes":"Black rounded-square paddler icon (at ~[703720, 5041150]) with leader pointing to the river at the Boscobel road bridge."},"geometry":{"type":"Point","coordinates":[-72.402252029205073,45.50072738324215]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"A01-002","sheet":1,"kind":"access","name":"Pont du chemin de Béthanie","river_side":"right","dist_km":7.084,"notes":"Black rounded-square paddler icon (at ~[701020, 5044550]) with leader pointing to river right immediately upstream of the Chemin de Béthanie road bridge (bridge crossing at [700230, 5043770])."},"geometry":{"type":"Point","coordinates":[-72.435332518581291,45.51920789376674]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"A01-003","sheet":1,"kind":"take_out","name":"Camping de l'Île","river_side":"right","dist_km":16.835,"notes":"Black rounded-square paddler icon labelled 'Camping de l'Île' (at ~[694330, 5049270]) with leader pointing to river right at Camping de l'Île."},"geometry":{"type":"Point","coordinates":[-72.515088819260512,45.560217156908479]}}
-]
+  "type": "FeatureCollection",
+  "name": "access_points",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "A01-001",
+        "sheet": 1,
+        "kind": "put_in",
+        "name": "Boscobel",
+        "river_side": "left",
+        "dist_km": 1.875,
+        "notes": "Black rounded-square paddler icon (at ~[703720, 5041150]) with leader pointing to the river at the Boscobel road bridge."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.40225202920507,
+          45.50072738324215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "A01-002",
+        "sheet": 1,
+        "kind": "access",
+        "name": "Pont du chemin de Béthanie",
+        "river_side": "right",
+        "dist_km": 7.092,
+        "notes": "Black rounded-square paddler icon (at ~[701020, 5044550]) with leader pointing to river right immediately upstream of the Chemin de Béthanie road bridge (bridge crossing at [700230, 5043770])."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.43533251858129,
+          45.51920789376674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "A01-003",
+        "sheet": 1,
+        "kind": "take_out",
+        "name": "Camping de l'Île",
+        "river_side": "right",
+        "dist_km": 16.839,
+        "notes": "Black rounded-square paddler icon labelled 'Camping de l'Île' (at ~[694330, 5049270]) with leader pointing to river right at Camping de l'Île."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.51508881926051,
+          45.56021715690848
+        ]
+      }
+    }
+  ]
 }

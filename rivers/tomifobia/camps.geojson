@@ -1,10 +1,54 @@
 {
-"type": "FeatureCollection",
-"name": "camps",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"C01-001","sheet":1,"code":"GC","river_side":"right","dist_km":11.816,"notes":"Grand campement (white triangle 'GC'); leader points to river-right (east) bank near Mur / Beebe Junction, just downstream of km 30.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-72.139232777252246,45.025301692216701]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"C01-002","sheet":1,"code":"GC","river_side":"right","dist_km":23.237,"notes":"Grand campement (white triangle 'GC'); long leader points to river-right (east) bank ~400 m downstream of km 20 near Ticehurst Corners.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-72.094061392764274,45.083086418156256]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"C02-003","sheet":2,"code":"GC","river_side":"right","dist_km":23.23,"notes":"Grand campement (white triangle with bold 'GC' inside) with long horizontal leader line pointing west to Rivière Tomifobia near the MRC de Memphrémagog / MRC de Coaticook boundary and Ruisseau Ticehurst confluence.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-72.098224866693101,45.083921516858901]}}
-]
+  "type": "FeatureCollection",
+  "name": "camps",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "C01-001",
+        "sheet": 1,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 13.726,
+        "notes": "White triangle with 'GC' (grand campement) with leader pointing to the right (east) bank ~0.3 km downstream of km 30 / Beebe Junction access.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.13894561044717,
+          45.02418726065518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "C02-002",
+        "sheet": 2,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 25.862,
+        "notes": "Large white triangle with bold black border containing 'GC' (Grand Campement) placed east of Autoroute 55, with long black leader line running WSW across the MRC boundary to the river / bank near Ticehurst Corners.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.09822714425643,
+          45.083876565694936
+        ]
+      }
+    }
+  ]
 }

@@ -1,9 +1,98 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","crs_epsg":26918,"datum":"NAD27","rotation_deg":270,"rms_m":4.03,"water_score":0.5434,"water_margin":0.2548,"nts":"31I07"},"geometry":{"type":"Polygon","coordinates":[[[-72.600379205971123,46.419633126870771],[-72.602281075617526,46.376279063668392],[-72.76589945969765,46.379597947250211],[-72.764127027909097,46.422957005520502],[-72.600379205971123,46.419633126870771]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":4,"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":0.86,"water_score":0.664,"water_margin":0.0856,"nts":"31I07"},"geometry":{"type":"Polygon","coordinates":[[[-72.513062153033061,46.372762602555369],[-72.51501733397285,46.329238175229648],[-72.678871999571641,46.33256474303348],[-72.677046733323166,46.376094353087183],[-72.513062153033061,46.372762602555369]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 3,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "crs_epsg": 26918,
+        "datum": "NAD27",
+        "rotation_deg": 270,
+        "rms_m": 3.76,
+        "water_score": 0.611,
+        "water_margin": 0.3462,
+        "quad_max_offset_m": 7.1,
+        "internal_map_seam": false,
+        "nts": "31I07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.59904397170357,
+              46.453245084059375
+            ],
+            [
+              -72.60243281632951,
+              46.37616101454925
+            ],
+            [
+              -72.76604055706494,
+              46.37947611466624
+            ],
+            [
+              -72.76288204547704,
+              46.45656907625849
+            ],
+            [
+              -72.59904397170357,
+              46.453245084059375
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 4,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "crs_epsg": 26918,
+        "datum": "NAD27",
+        "rotation_deg": 270,
+        "rms_m": 2.7,
+        "water_score": 0.658,
+        "water_margin": 0.2098,
+        "quad_max_offset_m": 10.6,
+        "internal_map_seam": false,
+        "nts": "31I07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.5116367711847,
+              46.40652729371452
+            ],
+            [
+              -72.5151501048828,
+              46.32923328091172
+            ],
+            [
+              -72.6790417601019,
+              46.332675051757235
+            ],
+            [
+              -72.67575938097967,
+              46.409978328875994
+            ],
+            [
+              -72.5116367711847,
+              46.40652729371452
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

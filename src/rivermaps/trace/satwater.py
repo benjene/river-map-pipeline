@@ -394,6 +394,35 @@ class SatWater:
         j = np.unravel_index(int(np.argmax(win)), win.shape)
         return self.to_utm(d + j[1] + 0.5, a + j[0] + 0.5)
 
+    def snap_via_point(self, x: float, y: float, max_snap_m: float = 8.0) -> tuple[float, float] | None:
+        """Preserve an explicit reviewer `channel_via` coordinate if it is already on water;
+        otherwise snap at most `max_snap_m` (default 8 m) to the NEAREST water pixel — NEVER
+        jumping 40 m onto a gravel bar, bank, or bridge abutment!
+        """
+        c, r = self.to_px(x, y)
+        c0, r0 = int(round(c)), int(round(r))
+        if not (0 <= r0 < self.h and 0 <= c0 < self.w):
+            return None
+        if self.water[r0, c0]:
+            return (float(x), float(y))
+        k = max(1, int(math.ceil(max_snap_m / self.m)))
+        a, b = max(0, r0 - k), min(self.h, r0 + k + 1)
+        d, e = max(0, c0 - k), min(self.w, c0 + k + 1)
+        win = self.water[a:b, d:e]
+        if not win.any():
+            # Allow slight fallback onto low-cost map_water within max_snap_m
+            win_m = self.map_water[a:b, d:e]
+            if not win_m.any():
+                return None
+            ys, xs = np.nonzero(win_m)
+        else:
+            ys, xs = np.nonzero(win)
+        dd = (ys + a - r0) ** 2 + (xs + d - c0) ** 2
+        best_i = int(np.argmin(dd))
+        if math.sqrt(float(dd[best_i])) * self.m > max_snap_m + 1e-6:
+            return None
+        return self.to_utm(float(xs[best_i] + d) + 0.5, float(ys[best_i] + a) + 0.5)
+
     def trace(
         self,
         start_utm: tuple[float, float],

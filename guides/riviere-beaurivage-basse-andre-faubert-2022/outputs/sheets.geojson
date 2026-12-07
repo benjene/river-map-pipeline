@@ -1,8 +1,48 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","crs_epsg":26919,"datum":"NAD83","rotation_deg":0,"rms_m":1.04,"water_score":0.7752,"water_margin":0.2521,"nts":"21L11"},"geometry":{"type":"Polygon","coordinates":[[[-71.324723221430375,46.727518591524991],[-71.236192707234565,46.727490476190127],[-71.23603824041389,46.647847916603595],[-71.324438640159656,46.647878511676389],[-71.324723221430375,46.727518591524991]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 3,
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "crs_epsg": 26919,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 1.04,
+        "water_score": 0.7752,
+        "water_margin": 0.2521,
+        "nts": "21L11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.32472322143038,
+              46.72751859152499
+            ],
+            [
+              -71.23619270723457,
+              46.72749047619013
+            ],
+            [
+              -71.23603824041389,
+              46.647847916603595
+            ],
+            [
+              -71.32443864015966,
+              46.64787851167639
+            ],
+            [
+              -71.32472322143038,
+              46.72751859152499
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

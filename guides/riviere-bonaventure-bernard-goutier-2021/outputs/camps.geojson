@@ -1,43 +1,870 @@
 {
-"type": "FeatureCollection",
-"name": "camps",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C01-001","sheet":1,"code":"3C","river_side":"right","dist_km":2.544,"notes":"Single red-and-white tent icon on olive-green square (3 tents, quality C); black leader points to solid black dot on the SW shore (river-right / west bank) near the south end / outlet of Petit lac Bonaventure.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.573764493076709,48.790921360004099]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C02-002","sheet":2,"code":"GB","river_side":"right","dist_km":7.786,"notes":"Group campsite (>5 tents, quality B), double red-and-white tent icon on olive-green square on river-right (west) side, ~435 m downstream of the Sheet 01/02 overlap bar and ~300 m upstream of the 120 km dot.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.565005248333719,48.751862171615187]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C02-003","sheet":2,"code":"GB","river_side":"right","dist_km":9.499,"notes":"Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, ~70 m downstream of Mise à l’eau (Coupe-feu) put-in dot; the upstream leader of the southern 'Zone d’embâcle possible' also terminates on this dot.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.565713849331843,48.740132053254854]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C02-004","sheet":2,"code":"GB","river_side":"right","dist_km":12.463,"notes":"Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, sharing the exact same river dot with 'Mise à l’eau – Cime Aventure' within the RI-II 745 m section.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.553169180695249,48.722362492658903]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C03-005","sheet":3,"code":"GC","river_side":"right","dist_km":15.797,"notes":"Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 312743, N 5397065) with black dot-leader to river-right (West) bank; located upstream of the Sheet 02/03 overlap bar.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.537750214251133,48.699697485195117]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C03-006","sheet":3,"code":"GC","river_side":"left","dist_km":18.476,"notes":"Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 315219, N 5394895) with black dot-leader to river-left (East) bank on outside of bend ~0.7 km downstream of km 110.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.518148547246938,48.68250231049165]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C04-007","sheet":4,"code":"GB","river_side":"left","dist_km":26.26,"notes":"Group campsite (>5 tents, quality B), river-left (east bank), upstream of northern Sheet 3/4 overlap bar.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.497751509353932,48.633830718706861]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C04-008","sheet":4,"code":"GB","river_side":"right","dist_km":26.545,"notes":"Group campsite (>5 tents, quality B), river-right (west bank), immediately downstream of northern Sheet 3/4 overlap bar.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.497801268690068,48.631265417726105]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C04-009","sheet":4,"code":"GB","river_side":"left","dist_km":26.766,"notes":"Group campsite (>5 tents, quality B), river-left (east bank) on inside of river bend.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.495574850193321,48.629883143845099]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C04-010","sheet":4,"code":"GB","river_side":"right","dist_km":27.74,"notes":"Group campsite (>5 tents, quality B), river-right (west bank) at confluence of small west tributary, upstream of km 100.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.488936089310357,48.624061697697407]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C04-011","sheet":4,"code":"GB","river_side":"left","dist_km":33.017,"notes":"Group campsite (>5 tents, quality B), river-left (southeast bank) at small tributary confluence just downstream of second SIII ledge, near km 95.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.482161607747983,48.590540142018661]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C05-012","sheet":5,"code":"GA","river_side":"left","dist_km":43.194,"notes":"Group campsite (>5 tents), quality A (excellent); double red-and-white tent icon on olive-green square with leader dot on river-left (north) bank immediately upstream of the 85 km marker dot ([316787, 5378249]).","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.482431623227441,48.530441042463963]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C05-013","sheet":5,"code":"Plusieurs sites de camping possible","river_side":"right","dist_km":44.737,"notes":"Double red-and-white tent (group campsite) icon on olive-green square with white text box and two-pronged black bracket spanning ~2 km braided/gravel-bar reach along river-right (west/south) bank from upstream bracket tip [317018, 5378005] to downstream bracket tip [317762, 5376592]; pt_utm placed at river midpoint of the bracketed zone.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.470125175689802,48.523912887862409]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C06-014","sheet":6,"code":"GC","river_side":"right","dist_km":53.12,"notes":"Group campsite (>5 tents, quality C) with double red-and-white tent icon on olive-green square; black dot on river-right (west bank) immediately downstream of RI tick and directly opposite the km 75 dot.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.46123729576658,48.463766706439252]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C07-015","sheet":7,"code":"camping aménagé","river_side":"left","dist_km":62.04,"notes":"Black restrooms/tree/tent-picnic icon on white square (camping aménagé avec réservation, 6$/personne/nuit) with leader dot on river-left (east) bank, ~290 m upstream of Rivière Bonaventure Ouest confluence; no alphanumeric site code printed.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.503218279190833,48.423631570528649]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C07-016","sheet":7,"code":"GC","river_side":"right","dist_km":62.354,"notes":"Group campsite (>5 tents, quality C; double red-and-white tents on olive-green square) on river-right (west) bank at downstream corner of Rivière Bonaventure Ouest confluence; shares dot/location with Point de sortie, ambulance rendezvous #137, and Route d'évacuation.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.504075559387516,48.420445772432444]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C07-017","sheet":7,"code":"GA","river_side":"left","dist_km":66.706,"notes":"Group campsite (>5 tents, quality A / excellent; double red-and-white tents on olive-green square) on river-left (east) bank immediately at downstream corner of Rivière Reboul confluence.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.48737114172674,48.394751403718473]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C08-018","sheet":8,"code":"L'Arlequin","river_side":"left","dist_km":73.106,"notes":"Camping aménagé (black restrooms/tree/tent/picnic icon; avec réservation, 6$/personne/nuit). Solid black leader dot on river-left (east bank) inside sharp hairpin bend ~350 m upstream of 55 km marker.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.47681406149384,48.353734382997395]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C09-019","sheet":9,"code":"La Mésange","river_side":"left","dist_km":80.409,"notes":"Camping aménagé (avec réservation, 6$/personne/nuit); black restrooms/tree/tent icon beside boxed label 'La Mésange' with leader to black dot on river-left (east bank) at bend upstream of RI 1,8 KM.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.483299010372505,48.301345167385392]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C09-020","sheet":9,"code":"GC","river_side":"right","dist_km":80.783,"notes":"Group campsite (>5 tents, quality C); double red-and-white tent icon on olive-green square with leader to black dot on river-right (west bank) along upper section of RI 1,8 KM.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.487008675467337,48.29859264862732]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C10-021","sheet":10,"code":"GC","river_side":"right","dist_km":88.108,"notes":"Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square) with leader to dot on river-right (NW) bank.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.572493548776094,48.290061789278369]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C10-022","sheet":10,"code":"GB","river_side":"left","dist_km":88.666,"notes":"Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square) with leader to dot on river-left (east) bank opposite 40 km marker, near Mont Chauve. Two small base-topo building squares appear ~280 m downstream on east bank.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.572595969195305,48.285929522242682]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C10-023","sheet":10,"code":"Le Cardinal","river_side":"left","dist_km":91.198,"notes":"Camping aménagé (black restrooms/tent/picnic icon; avec réservation, 6$/personne/nuit) with leader to dot on river-left (east) bank.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.561239040250314,48.270194141243671]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-024","sheet":11,"code":"L'Hirondelle","river_side":"left","dist_km":98.731,"notes":"Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank near km 30 / Île des Trois Frères.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.582182317121962,48.214541773656677]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-025","sheet":11,"code":"GC","river_side":"left","dist_km":98.974,"notes":"Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-left (east) bank at Île des Trois Frères beside RI-II 300 M.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.583081679344332,48.212883945651157]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-026","sheet":11,"code":"GC","river_side":"right","dist_km":101.13,"notes":"Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-right (west) bank south of Montagne des Trois Frères.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.566100030399085,48.205238385303851]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-027","sheet":11,"code":"Le Pic-Bois","river_side":"right","dist_km":102.793,"notes":"Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-right (west) bank; shares river dot with Mise à l'eau (La Populaire).","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.563684212005668,48.190283866354847]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-028","sheet":11,"code":"Le Chardonneret","river_side":"left","dist_km":104.983,"notes":"Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (north/NE) bank immediately downstream of EV.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.536416385083498,48.188009800238959]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-029","sheet":11,"code":"GB","river_side":"left","dist_km":106.081,"notes":"Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square), river-left (inner NE) bank at bend below L'Île du Ruisseau Creux beside RI 145 m / EV.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.534878711015622,48.180026638733189]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-030","sheet":11,"code":"Le Geai Bleu","river_side":"left","dist_km":106.358,"notes":"Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (NE) bank downstream of GB.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.531291029395248,48.179026001029023]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C11-031","sheet":11,"code":"L'Aigle","river_side":"left","dist_km":108.014,"notes":"Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank downstream of Ruisseau Murphy in Sheet 11/12 overlap zone along Suite de R1 km.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.514942631042572,48.170459175812532]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C12-032","sheet":12,"code":"Le Bec Scie","river_side":"right","dist_km":110.043,"notes":"Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-right (south/west bank) just upstream of Mise à l'eau (La P'tite Vite).","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.501946776824568,48.159090710997894]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C12-033","sheet":12,"code":"Le Colibri","river_side":"left","dist_km":110.979,"notes":"Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); verbatim label 'Le Colibri — 6 plateformes de camping'; black dot on river-left (east bank) just south of Rivière Duval confluence.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.490906343407346,48.155218614294292]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C12-034","sheet":12,"code":"Le Faucon","river_side":"left","dist_km":111.896,"notes":"Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-left (east bank) just downstream of Rapide Duval (RII 950 m) at a small unnamed creek mouth.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.483907005844003,48.148675759995648]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C13-035","sheet":13,"code":"Le Balbuzard","river_side":"right","dist_km":118.054,"notes":"Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on the river-right peninsula inside the Rapide du Malin U-bend.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.463463773731618,48.101085264292074]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-bonaventure-bernard-goutier-2021","author":"Bernard Goutier","year":"2021","source_url":"https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021","survey_flow":"Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).","id":"C13-036","sheet":13,"code":"Le Goéland","river_side":"left","dist_km":123.997,"notes":"Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on river-right (west) bank opposite Île Formento just upstream of km 5.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-65.443671425315216,48.065840305753355]}}
-]
+  "type": "FeatureCollection",
+  "name": "camps",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C01-001",
+        "sheet": 1,
+        "code": "3C",
+        "river_side": "right",
+        "dist_km": 2.57,
+        "notes": "Single red-and-white tent icon on olive-green square (3 tents, quality C); black leader points to solid black dot on the SW shore (river-right / west bank) near the south end / outlet of Petit lac Bonaventure.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.57376449307671,
+          48.7909213600041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C02-002",
+        "sheet": 2,
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 7.809,
+        "notes": "Group campsite (>5 tents, quality B), double red-and-white tent icon on olive-green square on river-right (west) side, ~435 m downstream of the Sheet 01/02 overlap bar and ~300 m upstream of the 120 km dot.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.56500524833372,
+          48.75186217161519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C02-003",
+        "sheet": 2,
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 9.522,
+        "notes": "Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, ~70 m downstream of Mise à l’eau (Coupe-feu) put-in dot; the upstream leader of the southern 'Zone d’embâcle possible' also terminates on this dot.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.56571384933184,
+          48.740132053254854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C02-004",
+        "sheet": 2,
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 12.395,
+        "notes": "Group campsite (>5 tents, quality B), double tent icon on river-right (west) side, sharing the exact same river dot with 'Mise à l’eau – Cime Aventure' within the RI-II 745 m section.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.55316918069525,
+          48.7223624926589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C03-005",
+        "sheet": 3,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 15.732,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 312743, N 5397065) with black dot-leader to river-right (West) bank; located upstream of the Sheet 02/03 overlap bar.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.53775021425113,
+          48.69969748519512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C03-006",
+        "sheet": 3,
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 18.419,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square at ~E 315219, N 5394895) with black dot-leader to river-left (East) bank on outside of bend ~0.7 km downstream of km 110.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.51814854724694,
+          48.68250231049165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C04-007",
+        "sheet": 4,
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 25.742,
+        "notes": "Group campsite (>5 tents, quality B), river-left (east bank), upstream of northern Sheet 3/4 overlap bar.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.49775150935393,
+          48.63383071870686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C04-008",
+        "sheet": 4,
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 25.998,
+        "notes": "Group campsite (>5 tents, quality B), river-right (west bank), immediately downstream of northern Sheet 3/4 overlap bar.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.49780126869007,
+          48.631265417726105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C04-009",
+        "sheet": 4,
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 26.229,
+        "notes": "Group campsite (>5 tents, quality B), river-left (east bank) on inside of river bend.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.49557485019332,
+          48.6298831438451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C04-010",
+        "sheet": 4,
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 27.193,
+        "notes": "Group campsite (>5 tents, quality B), river-right (west bank) at confluence of small west tributary, upstream of km 100.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.48893608931036,
+          48.62406169769741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C04-011",
+        "sheet": 4,
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 32.467,
+        "notes": "Group campsite (>5 tents, quality B), river-left (southeast bank) at small tributary confluence just downstream of second SIII ledge, near km 95.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.48216160774798,
+          48.59054014201866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C05-012",
+        "sheet": 5,
+        "code": "GA",
+        "river_side": "left",
+        "dist_km": 42.632,
+        "notes": "Group campsite (>5 tents), quality A (excellent); double red-and-white tent icon on olive-green square with leader dot on river-left (north) bank immediately upstream of the 85 km marker dot ([316787, 5378249]).",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.48243162322744,
+          48.53044104246396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C05-013",
+        "sheet": 5,
+        "code": "Plusieurs sites de camping possible",
+        "river_side": "right",
+        "dist_km": 44.168,
+        "notes": "Double red-and-white tent (group campsite) icon on olive-green square with white text box and two-pronged black bracket spanning ~2 km braided/gravel-bar reach along river-right (west/south) bank from upstream bracket tip [317018, 5378005] to downstream bracket tip [317762, 5376592]; pt_utm placed at river midpoint of the bracketed zone.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.4701251756898,
+          48.52391288786241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C06-014",
+        "sheet": 6,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 52.559,
+        "notes": "Group campsite (>5 tents, quality C) with double red-and-white tent icon on olive-green square; black dot on river-right (west bank) immediately downstream of RI tick and directly opposite the km 75 dot.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.46123729576658,
+          48.46376670643925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C07-015",
+        "sheet": 7,
+        "code": "camping aménagé",
+        "river_side": "left",
+        "dist_km": 61.487,
+        "notes": "Black restrooms/tree/tent-picnic icon on white square (camping aménagé avec réservation, 6$/personne/nuit) with leader dot on river-left (east) bank, ~290 m upstream of Rivière Bonaventure Ouest confluence; no alphanumeric site code printed.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.50321827919083,
+          48.42363157052865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C07-016",
+        "sheet": 7,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 61.803,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tents on olive-green square) on river-right (west) bank at downstream corner of Rivière Bonaventure Ouest confluence; shares dot/location with Point de sortie, ambulance rendezvous #137, and Route d'évacuation.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.50407555938752,
+          48.420445772432444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C07-017",
+        "sheet": 7,
+        "code": "GA",
+        "river_side": "left",
+        "dist_km": 66.143,
+        "notes": "Group campsite (>5 tents, quality A / excellent; double red-and-white tents on olive-green square) on river-left (east) bank immediately at downstream corner of Rivière Reboul confluence.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.48737114172674,
+          48.39475140371847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C08-018",
+        "sheet": 8,
+        "code": "L'Arlequin",
+        "river_side": "right",
+        "dist_km": 72.428,
+        "notes": "Camping aménagé (black restrooms/tree/tent/picnic icon; avec réservation, 6$/personne/nuit). Solid black leader dot on river-left (east bank) inside sharp hairpin bend ~350 m upstream of 55 km marker.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.47681406149384,
+          48.353734382997395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C09-019",
+        "sheet": 9,
+        "code": "La Mésange",
+        "river_side": "left",
+        "dist_km": 79.745,
+        "notes": "Camping aménagé (avec réservation, 6$/personne/nuit); black restrooms/tree/tent icon beside boxed label 'La Mésange' with leader to black dot on river-left (east bank) at bend upstream of RI 1,8 KM.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.4832990103725,
+          48.30134516738539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C09-020",
+        "sheet": 9,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 80.118,
+        "notes": "Group campsite (>5 tents, quality C); double red-and-white tent icon on olive-green square with leader to black dot on river-right (west bank) along upper section of RI 1,8 KM.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.48700867546734,
+          48.29859264862732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C10-021",
+        "sheet": 10,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 87.471,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square) with leader to dot on river-right (NW) bank.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.5724935487761,
+          48.29006178927837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C10-022",
+        "sheet": 10,
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 87.953,
+        "notes": "Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square) with leader to dot on river-left (east) bank opposite 40 km marker, near Mont Chauve. Two small base-topo building squares appear ~280 m downstream on east bank.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.5725959691953,
+          48.28592952224268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C10-023",
+        "sheet": 10,
+        "code": "Le Cardinal",
+        "river_side": "left",
+        "dist_km": 90.426,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon; avec réservation, 6$/personne/nuit) with leader to dot on river-left (east) bank.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.56123904025031,
+          48.27019414124367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-024",
+        "sheet": 11,
+        "code": "L'Hirondelle",
+        "river_side": "left",
+        "dist_km": 97.962,
+        "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank near km 30 / Île des Trois Frères.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.58218231712196,
+          48.21454177365668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-025",
+        "sheet": 11,
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 98.196,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-left (east) bank at Île des Trois Frères beside RI-II 300 M.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.58308167934433,
+          48.21288394565116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-026",
+        "sheet": 11,
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 100.377,
+        "notes": "Group campsite (>5 tents, quality C; double red-and-white tent icon on olive-green square), river-right (west) bank south of Montagne des Trois Frères.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.56610003039908,
+          48.20523838530385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-027",
+        "sheet": 11,
+        "code": "Le Pic-Bois",
+        "river_side": "right",
+        "dist_km": 102.04,
+        "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-right (west) bank; shares river dot with Mise à l'eau (La Populaire).",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.56368421200567,
+          48.19028386635485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-028",
+        "sheet": 11,
+        "code": "Le Chardonneret",
+        "river_side": "left",
+        "dist_km": 104.251,
+        "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (north/NE) bank immediately downstream of EV.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.5364163850835,
+          48.18800980023896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-029",
+        "sheet": 11,
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 105.351,
+        "notes": "Group campsite (>5 tents, quality B; double red-and-white tent icon on olive-green square), river-left (inner NE) bank at bend below L'Île du Ruisseau Creux beside RI 145 m / EV.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.53487871101562,
+          48.18002663873319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-030",
+        "sheet": 11,
+        "code": "Le Geai Bleu",
+        "river_side": "left",
+        "dist_km": 105.627,
+        "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (NE) bank downstream of GB.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.53129102939525,
+          48.17902600102902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C11-031",
+        "sheet": 11,
+        "code": "L'Aigle",
+        "river_side": "left",
+        "dist_km": 107.286,
+        "notes": "Camping aménagé (black restrooms/tree/picnic-tent icon; réservation, 6$/personne/nuit), river-left (east) bank downstream of Ruisseau Murphy in Sheet 11/12 overlap zone along Suite de R1 km.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.51494263104257,
+          48.17045917581253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C12-032",
+        "sheet": 12,
+        "code": "Le Bec Scie",
+        "river_side": "right",
+        "dist_km": 109.313,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-right (south/west bank) just upstream of Mise à l'eau (La P'tite Vite).",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.50194677682457,
+          48.159090710997894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C12-033",
+        "sheet": 12,
+        "code": "Le Colibri",
+        "river_side": "left",
+        "dist_km": 110.249,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); verbatim label 'Le Colibri — 6 plateformes de camping'; black dot on river-left (east bank) just south of Rivière Duval confluence.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.49090634340735,
+          48.15521861429429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C12-034",
+        "sheet": 12,
+        "code": "Le Faucon",
+        "river_side": "left",
+        "dist_km": 111.164,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon, reservation required, 6$/personne/nuit); black dot on river-left (east bank) just downstream of Rapide Duval (RII 950 m) at a small unnamed creek mouth.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.483907005844,
+          48.14867575999565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C13-035",
+        "sheet": 13,
+        "code": "Le Balbuzard",
+        "river_side": "right",
+        "dist_km": 117.324,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on the river-right peninsula inside the Rapide du Malin U-bend.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.46346377373162,
+          48.101085264292074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "author": "Bernard Goutier",
+        "year": "2021",
+        "source_url": "https://cartespleinair.org/cartes/riviere-bonaventure-bernard-goutier-2021",
+        "survey_flow": "Lors du relevé en 2011 de Marc Gauthier, le niveau de 50m3s a semblé tout juste suffisant pour que la totalité de la rivière soit navigable et une seule série d'embâcles au km 117 ont nécessité un portage obligatoire (station CEHQ 010802).",
+        "id": "C13-036",
+        "sheet": 13,
+        "code": "Le Goéland",
+        "river_side": "left",
+        "dist_km": 123.257,
+        "notes": "Camping aménagé (black restrooms/tent/picnic icon; reservation required, $6/person/night per guide legend); black leader dot sits on river-right (west) bank opposite Île Formento just upstream of km 5.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.44367142531522,
+          48.065840305753355
+        ]
+      }
+    }
+  ]
 }

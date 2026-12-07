@@ -1,10 +1,78 @@
 {
-"type": "FeatureCollection",
-"name": "access_points",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","id":"A01-001","sheet":1,"kind":"put_in","name":"Départ","river_side":"left","dist_km":0.198,"notes":"Black pennant flag with base dot and leader pointing to the road bridge at the outlet of Lac Joseph (~km 14.8, Déléage access)."},"geometry":{"type":"Point","coordinates":[-75.861353981655583,46.42418913045978]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","id":"A01-002","sheet":1,"kind":"bridge","name":"Unlabeled bridge symbol","river_side":"left","dist_km":8.851,"notes":"Unlabeled black vector bridge symbol (>==< with splayed wing walls) drawn directly across the river channel (~km 6.3) between 'Chalet' and the lower 'RI' rapid. Note: the manifest legend summary tentatively described this as stacked double-wave chevrons for a Class I rapid, but close inspection shows a classic cartographic bridge icon, and the guide narrative explicitly confirms there are only two rapids ('les deux rapides de la section') between km 5 and km 15."},"geometry":{"type":"Point","coordinates":[-75.882058361636524,46.461200056696789]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","id":"A01-003","sheet":1,"kind":"take_out","name":"Arrivée","river_side":"left","dist_km":10.354,"notes":"Black pennant flag with base dot and leader pointing north to the Route 107 bridge at Sainte-Famille-d'Aumond (~km 4.9, immediately downstream of the 5 km marker and at the upstream start of the 'Non relevé' lower section)."},"geometry":{"type":"Point","coordinates":[-75.893374661286487,46.468311949844448]}}
-]
+  "type": "FeatureCollection",
+  "name": "access_points",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "id": "A01-001",
+        "sheet": 1,
+        "kind": "put_in",
+        "name": "Départ",
+        "river_side": "left",
+        "dist_km": 0.196,
+        "notes": "Black pennant flag with base dot and leader pointing to the road bridge at the outlet of Lac Joseph (~km 14.8, Déléage access)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86135398165558,
+          46.42418913045978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "id": "A01-002",
+        "sheet": 1,
+        "kind": "bridge",
+        "name": "Unlabeled bridge symbol",
+        "river_side": "left",
+        "dist_km": 8.847,
+        "notes": "Unlabeled black vector bridge symbol (>==< with splayed wing walls) drawn directly across the river channel (~km 6.3) between 'Chalet' and the lower 'RI' rapid. Note: the manifest legend summary tentatively described this as stacked double-wave chevrons for a Class I rapid, but close inspection shows a classic cartographic bridge icon, and the guide narrative explicitly confirms there are only two rapids ('les deux rapides de la section') between km 5 and km 15."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.88205836163652,
+          46.46120005669679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "id": "A01-003",
+        "sheet": 1,
+        "kind": "take_out",
+        "name": "Arrivée",
+        "river_side": "left",
+        "dist_km": 10.346,
+        "notes": "Black pennant flag with base dot and leader pointing north to the Route 107 bridge at Sainte-Famille-d'Aumond (~km 4.9, immediately downstream of the 5 km marker and at the upstream start of the 'Non relevé' lower section)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.89337466128649,
+          46.46831194984445
+        ]
+      }
+    }
+  ]
 }

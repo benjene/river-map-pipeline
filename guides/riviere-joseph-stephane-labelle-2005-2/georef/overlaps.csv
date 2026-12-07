@@ -1,1 +1,1 @@
-sheet_a,sheet_b,overlap_km2,dx_m,dy_m,offset_m,response
+sheet_a,sheet_b,status,cross_zone,overlap_km2,gap_km,dx_m,dy_m,offset_m,response

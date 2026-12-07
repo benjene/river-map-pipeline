@@ -1,21 +1,594 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":4,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.76,"water_score":0.7603,"water_margin":0.4486,"nts":"32I06"},"geometry":{"type":"Polygon","coordinates":[[[-73.011494205865063,50.25207184104255],[-73.148231959829431,50.254319120272484],[-73.143875993394104,50.366339599975987],[-73.006817766413718,50.364074192974961],[-73.011494205865063,50.25207184104255]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":5,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.55,"water_score":0.7432,"water_margin":0.4701,"nts":"32I03"},"geometry":{"type":"Polygon","coordinates":[[[-73.015934734626455,50.148152242052625],[-73.15233838740275,50.150389724906191],[-73.148005864171637,50.262410072155959],[-73.011294180295295,50.260166417423193],[-73.015934734626455,50.148152242052625]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":6,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":4.17,"water_score":0.4794,"water_margin":0.2373,"nts":"32I03"},"geometry":{"type":"Polygon","coordinates":[[[-72.976906100442989,50.044013100134777],[-73.113076731380787,50.046291413472709],[-73.108680205692153,50.158369582294767],[-72.972180414720768,50.156076755129831],[-72.976906100442989,50.044013100134777]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":7,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.12,"water_score":0.5264,"water_margin":0.2851,"nts":"32H14"},"geometry":{"type":"Polygon","coordinates":[[[-72.941162197569952,49.939983277267878],[-73.076942950887982,49.942298390699676],[-73.072464411676904,50.054405764672914],[-72.936373389171308,50.052082653316823],[-72.941162197569952,49.939983277267878]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":8,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.41,"water_score":0.6043,"water_margin":0.4017,"nts":"32H14"},"geometry":{"type":"Polygon","coordinates":[[[-72.989280572599327,49.837917397536884],[-73.124819241851199,49.840175791627459],[-73.120469398136365,49.952200308013047],[-72.984613322067631,49.949937606723445],[-72.989280572599327,49.837917397536884]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":9,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.14,"water_score":0.5382,"water_margin":0.317,"nts":"32H14"},"geometry":{"type":"Polygon","coordinates":[[[-72.993778709008325,49.734092241713149],[-73.129016075727549,49.736347561529527],[-73.12469151594054,49.848456836928911],[-72.989149767020294,49.846191357482581],[-72.993778709008325,49.734092241713149]]]}},
-{"type":"Feature","properties":{"sheet":7,"page":10,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.06,"water_score":0.563,"water_margin":0.3926,"nts":"32H10"},"geometry":{"type":"Polygon","coordinates":[[[-72.925823058741074,49.629603600093638],[-73.060846408471591,49.63193225488331],[-73.056378929559628,49.744048331781087],[-72.921044613175624,49.741711177072858],[-72.925823058741074,49.629603600093638]]]}},
-{"type":"Feature","properties":{"sheet":8,"page":11,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.46,"water_score":0.6384,"water_margin":0.4648,"nts":"32H10"},"geometry":{"type":"Polygon","coordinates":[[[-72.845366198399873,49.524590042437495],[-72.980006399621459,49.527024989988924],[-72.975374048612736,49.639122980072898],[-72.84041462137175,49.636698495044349],[-72.845366198399873,49.524590042437495]]]}},
-{"type":"Feature","properties":{"sheet":9,"page":12,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.61,"water_score":0.5029,"water_margin":0.3054,"nts":"32H07"},"geometry":{"type":"Polygon","coordinates":[[[-72.842242436283925,49.421471508786226],[-72.976631834494569,49.423888380026789],[-72.972005639718304,49.535903846805525],[-72.837315727065686,49.533446935468497],[-72.842242436283925,49.421471508786226]]]}},
-{"type":"Feature","properties":{"sheet":10,"page":13,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.93,"water_score":0.5484,"water_margin":0.3981,"nts":"32H07"},"geometry":{"type":"Polygon","coordinates":[[[-72.819325894018903,49.317759469752112],[-72.953446491120332,49.320201990784156],[-72.94878400785359,49.43231802528517],[-72.814361102543202,49.429865648781046],[-72.819325894018903,49.317759469752112]]]}},
-{"type":"Feature","properties":{"sheet":11,"page":14,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.86,"water_score":0.6,"water_margin":0.4207,"nts":"32H07"},"geometry":{"type":"Polygon","coordinates":[[[-72.791376665981048,49.214386783688212],[-72.925256397375634,49.216850849165745],[-72.920547676609033,49.328971839941254],[-72.786363629126782,49.326497811158568],[-72.791376665981048,49.214386783688212]]]}},
-{"type":"Feature","properties":{"sheet":12,"page":15,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.55,"water_score":0.7083,"water_margin":0.5638,"nts":"32H02"},"geometry":{"type":"Polygon","coordinates":[[[-72.745087657291819,49.110086371122478],[-72.878595804729372,49.112603295350041],[-72.873798052467507,49.224729824968868],[-72.739989010075504,49.222203218462866],[-72.745087657291819,49.110086371122478]]]}},
-{"type":"Feature","properties":{"sheet":13,"page":16,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.02,"water_score":0.7753,"water_margin":0.5612,"nts":"32H02"},"geometry":{"type":"Polygon","coordinates":[[[-72.638776589929819,49.004790162472801],[-72.772049652527343,49.007427712353305],[-72.767025157409179,49.119553043728978],[-72.633459209520183,49.116904667339334],[-72.638776589929819,49.004790162472801]]]}},
-{"type":"Feature","properties":{"sheet":14,"page":17,"guide_slug":"riviere-ouasiemsca-bernard-goutier-2016","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":2.52,"water_score":0.6533,"water_margin":0.4787,"nts":"32H02"},"geometry":{"type":"Polygon","coordinates":[[[-72.474687501843675,49.04864611449743],[-72.478921249608547,48.965002180162841],[-72.655348999470377,48.968725888390587],[-72.651415747654852,49.052377859506535],[-72.474687501843675,49.04864611449743]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 4,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.76,
+        "water_score": 0.7603,
+        "water_margin": 0.4486,
+        "nts": "32I06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.01149420586506,
+              50.25207184104255
+            ],
+            [
+              -73.14823195982943,
+              50.254319120272484
+            ],
+            [
+              -73.1438759933941,
+              50.36633959997599
+            ],
+            [
+              -73.00681776641372,
+              50.36407419297496
+            ],
+            [
+              -73.01149420586506,
+              50.25207184104255
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 5,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.55,
+        "water_score": 0.7432,
+        "water_margin": 0.4701,
+        "nts": "32I03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.01593473462646,
+              50.148152242052625
+            ],
+            [
+              -73.15233838740275,
+              50.15038972490619
+            ],
+            [
+              -73.14800586417164,
+              50.26241007215596
+            ],
+            [
+              -73.0112941802953,
+              50.26016641742319
+            ],
+            [
+              -73.01593473462646,
+              50.148152242052625
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 6,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 4.17,
+        "water_score": 0.4794,
+        "water_margin": 0.2373,
+        "nts": "32I03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.97690610044299,
+              50.04401310013478
+            ],
+            [
+              -73.11307673138079,
+              50.04629141347271
+            ],
+            [
+              -73.10868020569215,
+              50.15836958229477
+            ],
+            [
+              -72.97218041472077,
+              50.15607675512983
+            ],
+            [
+              -72.97690610044299,
+              50.04401310013478
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 7,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.12,
+        "water_score": 0.5264,
+        "water_margin": 0.2851,
+        "nts": "32H14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.94116219756995,
+              49.93998327726788
+            ],
+            [
+              -73.07694295088798,
+              49.942298390699676
+            ],
+            [
+              -73.0724644116769,
+              50.054405764672914
+            ],
+            [
+              -72.93637338917131,
+              50.05208265331682
+            ],
+            [
+              -72.94116219756995,
+              49.93998327726788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 8,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.41,
+        "water_score": 0.6043,
+        "water_margin": 0.4017,
+        "nts": "32H14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.98928057259933,
+              49.837917397536884
+            ],
+            [
+              -73.1248192418512,
+              49.84017579162746
+            ],
+            [
+              -73.12046939813636,
+              49.95220030801305
+            ],
+            [
+              -72.98461332206763,
+              49.949937606723445
+            ],
+            [
+              -72.98928057259933,
+              49.837917397536884
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 9,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.14,
+        "water_score": 0.5382,
+        "water_margin": 0.317,
+        "nts": "32H14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.99377870900832,
+              49.73409224171315
+            ],
+            [
+              -73.12901607572755,
+              49.73634756152953
+            ],
+            [
+              -73.12469151594054,
+              49.84845683692891
+            ],
+            [
+              -72.9891497670203,
+              49.84619135748258
+            ],
+            [
+              -72.99377870900832,
+              49.73409224171315
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "page": 10,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.06,
+        "water_score": 0.563,
+        "water_margin": 0.3926,
+        "nts": "32H10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.92582305874107,
+              49.62960360009364
+            ],
+            [
+              -73.06084640847159,
+              49.63193225488331
+            ],
+            [
+              -73.05637892955963,
+              49.74404833178109
+            ],
+            [
+              -72.92104461317562,
+              49.74171117707286
+            ],
+            [
+              -72.92582305874107,
+              49.62960360009364
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "page": 11,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.46,
+        "water_score": 0.6384,
+        "water_margin": 0.4648,
+        "nts": "32H10"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.84536619839987,
+              49.524590042437495
+            ],
+            [
+              -72.98000639962146,
+              49.527024989988924
+            ],
+            [
+              -72.97537404861274,
+              49.6391229800729
+            ],
+            [
+              -72.84041462137175,
+              49.63669849504435
+            ],
+            [
+              -72.84536619839987,
+              49.524590042437495
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "page": 12,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.61,
+        "water_score": 0.5029,
+        "water_margin": 0.3054,
+        "nts": "32H07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.84224243628393,
+              49.421471508786226
+            ],
+            [
+              -72.97663183449457,
+              49.42388838002679
+            ],
+            [
+              -72.9720056397183,
+              49.535903846805525
+            ],
+            [
+              -72.83731572706569,
+              49.5334469354685
+            ],
+            [
+              -72.84224243628393,
+              49.421471508786226
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "page": 13,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.93,
+        "water_score": 0.5484,
+        "water_margin": 0.3981,
+        "nts": "32H07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.8193258940189,
+              49.31775946975211
+            ],
+            [
+              -72.95344649112033,
+              49.320201990784156
+            ],
+            [
+              -72.94878400785359,
+              49.43231802528517
+            ],
+            [
+              -72.8143611025432,
+              49.429865648781046
+            ],
+            [
+              -72.8193258940189,
+              49.31775946975211
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "page": 14,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.86,
+        "water_score": 0.6,
+        "water_margin": 0.4207,
+        "nts": "32H07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.79137666598105,
+              49.21438678368821
+            ],
+            [
+              -72.92525639737563,
+              49.216850849165745
+            ],
+            [
+              -72.92054767660903,
+              49.328971839941254
+            ],
+            [
+              -72.78636362912678,
+              49.32649781115857
+            ],
+            [
+              -72.79137666598105,
+              49.21438678368821
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 12,
+        "page": 15,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.55,
+        "water_score": 0.7083,
+        "water_margin": 0.5638,
+        "nts": "32H02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.74508765729182,
+              49.11008637112248
+            ],
+            [
+              -72.87859580472937,
+              49.11260329535004
+            ],
+            [
+              -72.8737980524675,
+              49.22472982496887
+            ],
+            [
+              -72.7399890100755,
+              49.222203218462866
+            ],
+            [
+              -72.74508765729182,
+              49.11008637112248
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 13,
+        "page": 16,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.02,
+        "water_score": 0.7753,
+        "water_margin": 0.5612,
+        "nts": "32H02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.63877658992982,
+              49.0047901624728
+            ],
+            [
+              -72.77204965252734,
+              49.007427712353305
+            ],
+            [
+              -72.76702515740918,
+              49.11955304372898
+            ],
+            [
+              -72.63345920952018,
+              49.116904667339334
+            ],
+            [
+              -72.63877658992982,
+              49.0047901624728
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 14,
+        "page": 17,
+        "guide_slug": "riviere-ouasiemsca-bernard-goutier-2016",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.52,
+        "water_score": 0.6533,
+        "water_margin": 0.4787,
+        "nts": "32H02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.47468750184368,
+              49.04864611449743
+            ],
+            [
+              -72.47892124960855,
+              48.96500218016284
+            ],
+            [
+              -72.65534899947038,
+              48.96872588839059
+            ],
+            [
+              -72.65141574765485,
+              49.052377859506535
+            ],
+            [
+              -72.47468750184368,
+              49.04864611449743
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

@@ -1,31 +1,510 @@
 {
-"type": "FeatureCollection",
-"name": "km_markers",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":1,"km":16.0,"dist_km":71.341,"offset_from_channel_m":90.0},"geometry":{"type":"Point","coordinates":[-76.02429087462005,46.423027293604648]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":1,"km":12.0,"dist_km":75.489,"offset_from_channel_m":26.1},"geometry":{"type":"Point","coordinates":[-76.036565532378035,46.411845435100474]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":1,"km":8.0,"dist_km":79.777,"offset_from_channel_m":16.1},"geometry":{"type":"Point","coordinates":[-76.022663613060473,46.385554347833171]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":1,"km":4.0,"dist_km":84.043,"offset_from_channel_m":25.3},"geometry":{"type":"Point","coordinates":[-76.003014858522405,46.366833737813202]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":1,"km":0.0,"dist_km":88.152,"offset_from_channel_m":6.7},"geometry":{"type":"Point","coordinates":[-75.973931440586881,46.386151900214998]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":2,"km":12.0,"dist_km":54.553,"offset_from_channel_m":30.4},"geometry":{"type":"Point","coordinates":[-76.120193077667892,46.422084012404994]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":2,"km":8.0,"dist_km":59.115,"offset_from_channel_m":1.6},"geometry":{"type":"Point","coordinates":[-76.09961531306223,46.44419924904328]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":2,"km":4.0,"dist_km":63.044,"offset_from_channel_m":25.0},"geometry":{"type":"Point","coordinates":[-76.074896064107506,46.45653811821515]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":2,"km":0.0,"dist_km":67.125,"offset_from_channel_m":62.0},"geometry":{"type":"Point","coordinates":[-76.043280421876219,46.44920921891476]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":2,"km":20.0,"dist_km":67.225,"offset_from_channel_m":177.3},"geometry":{"type":"Point","coordinates":[-76.042305843476299,46.448790491848342]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":36.0,"dist_km":30.417,"offset_from_channel_m":30.9},"geometry":{"type":"Point","coordinates":[-76.238179984296096,46.314885198808376]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":32.0,"dist_km":34.625,"offset_from_channel_m":1.6},"geometry":{"type":"Point","coordinates":[-76.211083117409459,46.330806038726799]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":28.0,"dist_km":38.784,"offset_from_channel_m":67.8},"geometry":{"type":"Point","coordinates":[-76.187322537032998,46.358882931925059]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":24.0,"dist_km":42.825,"offset_from_channel_m":1.9},"geometry":{"type":"Point","coordinates":[-76.170236574162843,46.382979228992703]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":20.0,"dist_km":47.054,"offset_from_channel_m":52.0},"geometry":{"type":"Point","coordinates":[-76.152051143424501,46.393692156740755]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":3,"km":16.0,"dist_km":50.124,"offset_from_channel_m":52.7},"geometry":{"type":"Point","coordinates":[-76.135760537095194,46.407054335671852]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":4,"km":52.0,"dist_km":14.637,"offset_from_channel_m":26.8},"geometry":{"type":"Point","coordinates":[-76.317254980625393,46.224579661691429]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":4,"km":48.0,"dist_km":18.733,"offset_from_channel_m":58.5},"geometry":{"type":"Point","coordinates":[-76.303495222115018,46.247405723805471]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":4,"km":44.0,"dist_km":22.155,"offset_from_channel_m":41.8},"geometry":{"type":"Point","coordinates":[-76.292001061575633,46.266092446872328]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":4,"km":40.0,"dist_km":26.324,"offset_from_channel_m":42.0},"geometry":{"type":"Point","coordinates":[-76.270441068596696,46.292533070844669]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":5,"km":56.0,"dist_km":10.513,"offset_from_channel_m":76.9},"geometry":{"type":"Point","coordinates":[-76.326143381973239,46.203111600479318]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":5,"km":60.0,"dist_km":6.956,"offset_from_channel_m":4.2},"geometry":{"type":"Point","coordinates":[-76.327758696003727,46.180125715073579]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":5,"km":64.0,"dist_km":3.504,"offset_from_channel_m":17.3},"geometry":{"type":"Point","coordinates":[-76.30656642022926,46.164555444635575]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","sheet":5,"km":68.0,"dist_km":0.13,"offset_from_channel_m":3.3},"geometry":{"type":"Point","coordinates":[-76.275855761231924,46.16562757573034]}}
-]
+  "type": "FeatureCollection",
+  "name": "km_markers",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 1,
+        "km": 16.0,
+        "dist_km": 73.788,
+        "offset_from_channel_m": 91.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.02436077613166,
+          46.4229987854696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 1,
+        "km": 12.0,
+        "dist_km": 77.928,
+        "offset_from_channel_m": 26.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.03656780342266,
+          46.41185035216197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 1,
+        "km": 8.0,
+        "dist_km": 82.217,
+        "offset_from_channel_m": 15.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0226632272746,
+          46.38555570714336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 1,
+        "km": 4.0,
+        "dist_km": 86.459,
+        "offset_from_channel_m": 30.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.00290148764368,
+          46.36686988235514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 1,
+        "km": 0.0,
+        "dist_km": 90.557,
+        "offset_from_channel_m": 6.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.97393144340424,
+          46.386151902528376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 2,
+        "km": 12.0,
+        "dist_km": 56.39,
+        "offset_from_channel_m": 30.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.12019372141708,
+          46.422083607556715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 2,
+        "km": 8.0,
+        "dist_km": 60.999,
+        "offset_from_channel_m": 1.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.09961368095016,
+          46.444198919322325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 2,
+        "km": 4.0,
+        "dist_km": 65.109,
+        "offset_from_channel_m": 25.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.07489600191923,
+          46.45653839464256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 2,
+        "km": 0.0,
+        "dist_km": 69.585,
+        "offset_from_channel_m": 62.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04330428784492,
+          46.44920969710879
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 2,
+        "km": 20.0,
+        "dist_km": 69.692,
+        "offset_from_channel_m": 177.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.04228463454459,
+          46.44874027969534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 36.0,
+        "dist_km": 30.418,
+        "offset_from_channel_m": 30.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.23818197250833,
+          46.314877094893376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 32.0,
+        "dist_km": 34.628,
+        "offset_from_channel_m": 1.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.21108269063032,
+          46.33080573750351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 28.0,
+        "dist_km": 38.787,
+        "offset_from_channel_m": 67.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.18732298205516,
+          46.35888331078004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 24.0,
+        "dist_km": 42.823,
+        "offset_from_channel_m": 1.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.17023679713483,
+          46.382979312367716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 20.0,
+        "dist_km": 48.374,
+        "offset_from_channel_m": 52.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.15205138469362,
+          46.39369210003437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 3,
+        "km": 16.0,
+        "dist_km": 51.443,
+        "offset_from_channel_m": 52.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.13575639731602,
+          46.4070543593134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 4,
+        "km": 52.0,
+        "dist_km": 14.594,
+        "offset_from_channel_m": 26.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.31727671230956,
+          46.22458076127296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 4,
+        "km": 48.0,
+        "dist_km": 18.35,
+        "offset_from_channel_m": 58.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.30355221397595,
+          46.24748773146756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 4,
+        "km": 44.0,
+        "dist_km": 22.169,
+        "offset_from_channel_m": 41.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.29199929234598,
+          46.266091508319604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 4,
+        "km": 40.0,
+        "dist_km": 26.33,
+        "offset_from_channel_m": 41.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.27040474218374,
+          46.29254181369997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 5,
+        "km": 56.0,
+        "dist_km": 10.426,
+        "offset_from_channel_m": 76.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.32615170864804,
+          46.203108913958644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 5,
+        "km": 60.0,
+        "dist_km": 6.872,
+        "offset_from_channel_m": 3.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.32776542757489,
+          46.18012233641693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 5,
+        "km": 64.0,
+        "dist_km": 3.421,
+        "offset_from_channel_m": 17.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.30658684876433,
+          46.1645632717721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "sheet": 5,
+        "km": 68.0,
+        "dist_km": 0.0,
+        "offset_from_channel_m": 16.5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2756885397399,
+          46.165654162319825
+        ]
+      }
+    }
+  ]
 }

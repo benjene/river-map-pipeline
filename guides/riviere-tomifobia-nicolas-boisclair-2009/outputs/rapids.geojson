@@ -1,25 +1,2328 @@
 {
-"type": "FeatureCollection",
-"name": "rapids",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-002","sheet":1,"grade":"R2-3","grade_raw":"R2-3","labelled_length_m":null,"geom_length_m":285.6,"dist_km":6.555,"marks_from_m":-142.8,"marks_to_m":142.8,"built_from_m":-142.8,"built_to_m":142.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":4.04,"lidar_slope_m_km":14.16,"lidar_max_slope_m_km":39.46,"notes":"Lower R2-3 V-bracket reach at Stanstead Plain / Rock Island, downstream of DANGER and km 35.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.112525209237333,45.006023122539425],[-72.11276158354147,45.006032874421876],[-72.112859946265004,45.006029699167158],[-72.113120380205103,45.005954270812175],[-72.113358578961723,45.005931674082369],[-72.113579463918185,45.005876151914528],[-72.113880646546804,45.005883611838094],[-72.114062432919752,45.005921329503714],[-72.114682051082369,45.006159226371075],[-72.115640618508223,45.006818531200416]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-003","sheet":1,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":40.0,"dist_km":6.931,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.36,"lidar_slope_m_km":9.02,"lidar_max_slope_m_km":26.68,"notes":"Single-leader R3 rapid (label placed on right/north bank below canyon box), located between the two R2-3 reaches at Stanstead Plain.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.116583571970097,45.007256174343055],[-72.11668966024331,45.007297182117185],[-72.117005119658714,45.007455528489793]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-004","sheet":1,"grade":"R2-3","grade_raw":"R2-3","labelled_length_m":null,"geom_length_m":154.1,"dist_km":7.067,"marks_from_m":-77.0,"marks_to_m":77.0,"built_from_m":-77.0,"built_to_m":77.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.79,"lidar_slope_m_km":18.1,"lidar_max_slope_m_km":52.13,"notes":"Upper R2-3 V-bracket reach approaching the bike-path bridge between Stanstead Plain and Beebe Plain.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.117934883359467,45.0080038725553],[-72.118414599954434,45.008372384563017],[-72.11845915430159,45.008502524589495],[-72.118423588007076,45.009252548337599]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-005","sheet":1,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":40.0,"dist_km":7.223,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.36,"lidar_slope_m_km":8.99,"lidar_max_slope_m_km":18.28,"notes":"Sous le pont de la piste cyclable (revision note box adjacent on left/south bank); single horizontal leader points directly to the bike-path (former railway) bridge crossing.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.11842271109127,45.009271040400819],[-72.118405656131742,45.009630685189215]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-006","sheet":1,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":177.5,"dist_km":8.162,"marks_from_m":-88.7,"marks_to_m":88.7,"built_from_m":-88.7,"built_to_m":88.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":13.84,"lidar_slope_m_km":77.97,"lidar_max_slope_m_km":364.87,"notes":"Upstream V-bracket of shared 'EV' label, in the gorge downstream of the bike-path bridge and upstream of the Route 247 Beebe Plain bridge.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.124756951192282,45.011566231727656],[-72.124822903964073,45.011604422082456],[-72.125012633914565,45.011627536096761],[-72.125227513081313,45.011693911303539],[-72.125521974711958,45.01171667254895],[-72.125987452014726,45.011954041622943],[-72.12640300179298,45.012028813250986],[-72.126619034520743,45.012093398137807],[-72.126812956563015,45.012083099883966],[-72.126822862006136,45.012078397162455]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-007","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":354.2,"dist_km":9.994,"marks_from_m":-177.1,"marks_to_m":177.1,"built_from_m":-177.1,"built_to_m":177.1,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.51,"lidar_slope_m_km":7.1,"lidar_max_slope_m_km":39.06,"notes":"V-bracket around the hairpin river bend at Beebe.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.140382239004865,45.01004570273377],[-72.140316288401095,45.010133982813812],[-72.14022239209028,45.010615171275873],[-72.140095141820524,45.010793236971494],[-72.140049142138224,45.011034138462279],[-72.139798588315472,45.011428088900033],[-72.139736678930703,45.012065795442027],[-72.139771711872584,45.012340411719407],[-72.139757665196313,45.012663514869288],[-72.139885314311783,45.013142652015048]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-008","sheet":1,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":1039.5,"dist_km":10.381,"marks_from_m":-519.7,"marks_to_m":519.7,"built_from_m":-519.7,"built_to_m":519.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":4.52,"lidar_slope_m_km":4.35,"lidar_max_slope_m_km":59.87,"notes":"Downstream V-bracket of shared 'EV' label, running north from Beebe past Usine d'épuration des eaux to the access point just upstream of km 30.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.139960780736445,45.013425915417521],[-72.139928566159654,45.013881078960523],[-72.14008228347322,45.014195233900558],[-72.140067833645489,45.014589417969198],[-72.140050343664242,45.014656840481535],[-72.13997782238927,45.01474299585874],[-72.139784957961666,45.014862142480936],[-72.139598986777372,45.015091347733204],[-72.13947212813973,45.015196460537325],[-72.13944333293405,45.01526022477961],[-72.13943398656113,45.015509926470884],[-72.139487875567923,45.015602114278764],[-72.139727890327705,45.015786953216185],[-72.140002211396876,45.015921128825511],[-72.14121266733774,45.016842571891551],[-72.141277094688846,45.016931968768446],[-72.141281879642847,45.017037162883447],[-72.141238317790496,45.017132690068763],[-72.141096210863708,45.01722735150905],[-72.140959227079591,45.017252261974242],[-72.140452601254239,45.017240301651469],[-72.140360131288105,45.017254728972965],[-72.140130054558568,45.017387917177508],[-72.140053855284677,45.017472883471207],[-72.140028838240596,45.017827382294527],[-72.14005665823106,45.017890988063428],[-72.140175457882265,45.01800147186264],[-72.140213710256631,45.018097801610054],[-72.140183346003766,45.018563011295463],[-72.140114368682219,45.018650314975709],[-72.139743174246519,45.018895614677675],[-72.139493674176308,45.018991923645913],[-72.139122088899683,45.019236487996352],[-72.139047087012159,45.019321842266507],[-72.139009112605834,45.019857674951361],[-72.138897443277202,45.020077329940882],[-72.138874248028628,45.020398696997816],[-72.138769823562825,45.020584155236008],[-72.138743558840943,45.02101404856198]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-009","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":628.6,"dist_km":16.442,"marks_from_m":-314.3,"marks_to_m":314.3,"built_from_m":-314.3,"built_to_m":314.3,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.06,"lidar_slope_m_km":-0.1,"lidar_max_slope_m_km":74.97,"notes":"V-bracket rapid immediately below the Comestock Corners dam (barrage), spanning across the km 25 marker.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.13710694648988,45.051533100135259],[-72.13713613137827,45.051604365507856],[-72.137261723968422,45.051748557728494],[-72.137295545065868,45.051845445917188],[-72.137191939411082,45.052024433882593],[-72.137250607184129,45.052174806861458],[-72.137231065643135,45.052383753371458],[-72.13704419355355,45.052725272594145],[-72.136815010841502,45.052834810972591],[-72.136726889336998,45.052841852309051],[-72.136541266230083,45.052810957347724],[-72.136134558894838,45.0525094223092],[-72.136008835340363,45.052369991367257],[-72.135736341104661,45.052233198135013],[-72.135557067294073,45.052111277517952],[-72.135426008982833,45.052088132077259],[-72.135339329276718,45.052113657561812],[-72.135189686530879,45.052208084036046],[-72.135015259253251,45.052370917219456],[-72.134477906296468,45.052781780609671],[-72.134292731914613,45.052977679934251],[-72.134100206231324,45.053134658949723],[-72.133968043832709,45.053347706089006],[-72.133941036538275,45.053555937132941],[-72.134023150810762,45.053674938329642],[-72.134185636302846,45.053742863143661],[-72.134919060141939,45.053884894429927],[-72.135035854700362,45.053943713625038],[-72.13513792569691,45.054058263133278]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-010","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":40.0,"dist_km":17.303,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":5.46,"lidar_slope_m_km":136.51,"lidar_max_slope_m_km":233.44,"notes":"Single-leader R2 with short bold cross-river bar downstream of km 25.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.134934914953305,45.056027050402506],[-72.134846740365873,45.056067555818615],[-72.134554407221131,45.056263781929808]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-011","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":40.0,"dist_km":17.442,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.36,"lidar_slope_m_km":9.06,"lidar_max_slope_m_km":11.33,"notes":"Single-leader R1 with short bold cross-river bar approaching Tomifobia.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.13385594649705,45.056984197068715],[-72.133676129531949,45.057150978511714],[-72.133639535806168,45.057298662418567]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-012","sheet":1,"grade":"S3","grade_raw":"S3","labelled_length_m":null,"geom_length_m":40.0,"dist_km":17.685,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.01,"lidar_slope_m_km":0.3,"lidar_max_slope_m_km":-0.09,"notes":"Class III ledge with bold cross-river bar at Tomifobia, immediately upstream of the road bridge.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.132237682367986,45.058794813518467],[-72.131830902459029,45.059010148719906]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-013","sheet":1,"grade":"R2-3","grade_raw":"R2-3","labelled_length_m":null,"geom_length_m":40.0,"dist_km":18.133,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.22,"lidar_slope_m_km":5.46,"lidar_max_slope_m_km":12.47,"notes":"Single-leader R2-3 with bold cross-river bar downstream of Tomifobia bridge, immediately upstream of the 15 m Chute.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.12871376022855,45.057873709605104],[-72.128473275582067,45.057816089942477],[-72.128292156838398,45.057690021416036]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-014","sheet":1,"grade":"Chute","grade_raw":"Chute","labelled_length_m":null,"geom_length_m":40.0,"dist_km":18.502,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":1.96,"lidar_slope_m_km":48.97,"lidar_max_slope_m_km":82.7,"notes":"15 m waterfall at Tomifobia marked with bold cross-river bar immediately downstream of R2-3.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.125302514486847,45.058369829006885],[-72.125262922583886,45.058547550597822],[-72.125211717076084,45.058597805433671],[-72.125063117420382,45.058650869908256]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-015","sheet":1,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":40.0,"dist_km":21.024,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.04,"lidar_slope_m_km":-0.92,"lidar_max_slope_m_km":10.71,"notes":"Single-leader swift water (EV) between Tomifobia and km 20 (near Ruisseau Bay / Ruisseau Dufferin).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.109709865224175,45.072907670836329],[-72.109613248538835,45.073074058804956],[-72.109586888264616,45.073253008303098]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R02-016","sheet":2,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":40.0,"dist_km":24.916,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.3,"lidar_slope_m_km":57.46,"lidar_max_slope_m_km":86.92,"notes":"Short thick black leader line extending WNW from top-left of 'EV' label onto Rivière Tomifobia beside the railway/bike-path corridor, ~180 m downstream of the orange road crossing.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.089435108683304,45.096205381951314],[-72.089311242883056,45.096323070666209],[-72.089092389927828,45.096469224543767]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R02-017","sheet":2,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":92.5,"dist_km":26.059,"marks_from_m":-46.3,"marks_to_m":46.3,"built_from_m":-46.3,"built_to_m":46.3,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.33,"lidar_slope_m_km":25.14,"lidar_max_slope_m_km":75.02,"notes":"Short thick black SW-to-NE stroke immediately north of 'EV' label aligned with / pointing to the NE-trending river reach entering the eastward meander loop.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.082629233225887,45.103567885505868],[-72.081874373568084,45.104205996032846]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R02-018","sheet":2,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":40.0,"dist_km":27.359,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.0,"lidar_slope_m_km":-0.1,"lidar_max_slope_m_km":23.72,"notes":"Short thick black leader line extending ENE from 'R1' label onto Rivière Tomifobia right at/immediately upstream of the Boynton road bridge (~390 m upstream of 15 km marker).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.082544276093444,45.109747288985979],[-72.082798139852841,45.109754694465835],[-72.08302195804238,45.109669538671206]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","id":"R01-001","sheet":1,"grade":"EV-R1","grade_raw":"EV-R1","labelled_length_m":null,"geom_length_m":5077.8,"dist_km":2.887,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"side_channel","geom_source":"guide_marks_direct","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":8.47,"lidar_slope_m_km":1.67,"lidar_max_slope_m_km":478.4,"notes":"Long bracket reach from upstream road crossing (adjacent to NON RELEVÉ) past km 40 and Autoroute 55 down to Rock Island just upstream of the DANGER section.","flags":"side_channel","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.03542274257839,45.018475007365858],[-72.098476346847718,45.009185465594967]]}}
-]
+  "type": "FeatureCollection",
+  "name": "rapids",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-001",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV-R1",
+        "grade_raw": "EV-R1",
+        "labelled_length_m": null,
+        "geom_length_m": 7430.9,
+        "dist_km": 0.0,
+        "marks_center_km": 3.7154,
+        "marks_from_m": -3715.4,
+        "marks_to_m": 3715.4,
+        "built_from_m": -3715.4,
+        "built_to_m": 3715.4,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 20.2,
+        "lidar_slope_m_km": 2.72,
+        "lidar_max_slope_m_km": 83.06,
+        "notes": "Long bracketed reach from the upstream put-in bridge (~km 42) past Judd's Mills and Lac Cristal to Rock Island (~km 35.5); narrative rates km 40 to 36 as 'facile'. Note: the left bracket leg aligns with an upward stub touching the bottom of the 35 km oval (see sheet_notes).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.03598228622907,
+            45.02091159039046
+          ],
+          [
+            -72.03617074909245,
+            45.0210189472613
+          ],
+          [
+            -72.03662014368095,
+            45.021360993527196
+          ],
+          [
+            -72.03714500943191,
+            45.02182551166006
+          ],
+          [
+            -72.03742989458411,
+            45.02228239851649
+          ],
+          [
+            -72.03748791363749,
+            45.02233443316564
+          ],
+          [
+            -72.03760135234383,
+            45.02239829347799
+          ],
+          [
+            -72.03785886614403,
+            45.022478549727076
+          ],
+          [
+            -72.03818158921447,
+            45.02252633492257
+          ],
+          [
+            -72.03881367215388,
+            45.022497421657484
+          ],
+          [
+            -72.03896008970234,
+            45.02251018734448
+          ],
+          [
+            -72.03908749924138,
+            45.02255240343167
+          ],
+          [
+            -72.03965581695115,
+            45.02286997607406
+          ],
+          [
+            -72.039781098748,
+            45.022912460051046
+          ],
+          [
+            -72.04000799061839,
+            45.022878143423476
+          ],
+          [
+            -72.04035446266472,
+            45.02287123666491
+          ],
+          [
+            -72.04077327708067,
+            45.022811549958966
+          ],
+          [
+            -72.04129173798813,
+            45.02265579206972
+          ],
+          [
+            -72.04165897046633,
+            45.022424769932215
+          ],
+          [
+            -72.04174278076678,
+            45.02239944013382
+          ],
+          [
+            -72.04207148559054,
+            45.02237202145539
+          ],
+          [
+            -72.04224162608813,
+            45.02242780015005
+          ],
+          [
+            -72.0423068019817,
+            45.02247648101626
+          ],
+          [
+            -72.04233554623872,
+            45.02253704674582
+          ],
+          [
+            -72.0422950646769,
+            45.02288272150424
+          ],
+          [
+            -72.04231049744477,
+            45.02326138512917
+          ],
+          [
+            -72.04238199996435,
+            45.02338440039707
+          ],
+          [
+            -72.04276843686374,
+            45.023665575334995
+          ],
+          [
+            -72.04304193953183,
+            45.02380094784634
+          ],
+          [
+            -72.04340374113914,
+            45.02387938124348
+          ],
+          [
+            -72.043794248229,
+            45.02391333406644
+          ],
+          [
+            -72.04395549544029,
+            45.02398300569007
+          ],
+          [
+            -72.04404157207092,
+            45.02406462735725
+          ],
+          [
+            -72.04407832854693,
+            45.02433869293578
+          ],
+          [
+            -72.0440698006452,
+            45.02458923661346
+          ],
+          [
+            -72.04414343511677,
+            45.024747160288854
+          ],
+          [
+            -72.04424485103803,
+            45.02518151795708
+          ],
+          [
+            -72.04439274263228,
+            45.025390789857155
+          ],
+          [
+            -72.04450954255152,
+            45.025750147821626
+          ],
+          [
+            -72.04461029122787,
+            45.025936388315394
+          ],
+          [
+            -72.04466184783101,
+            45.02637293778686
+          ],
+          [
+            -72.04470810695534,
+            45.02649888674973
+          ],
+          [
+            -72.0449482120753,
+            45.02675476986359
+          ],
+          [
+            -72.04513172315626,
+            45.0268698418383
+          ],
+          [
+            -72.04545773415701,
+            45.02692387650314
+          ],
+          [
+            -72.04574828594654,
+            45.02703285801136
+          ],
+          [
+            -72.04650271026225,
+            45.02706213469808
+          ],
+          [
+            -72.04685209869187,
+            45.027159833254544
+          ],
+          [
+            -72.04722835967927,
+            45.0272158898338
+          ],
+          [
+            -72.04740075790036,
+            45.02734166814512
+          ],
+          [
+            -72.0475325664574,
+            45.02751971361101
+          ],
+          [
+            -72.0477809521747,
+            45.02777095900313
+          ],
+          [
+            -72.0481355273953,
+            45.02801964790352
+          ],
+          [
+            -72.0484648430985,
+            45.02814846157361
+          ],
+          [
+            -72.04884219342001,
+            45.02820283773555
+          ],
+          [
+            -72.04952925981736,
+            45.02825661305624
+          ],
+          [
+            -72.04960638495015,
+            45.028245427956726
+          ],
+          [
+            -72.04973748721008,
+            45.028139850489
+          ],
+          [
+            -72.0499791700512,
+            45.02812455898124
+          ],
+          [
+            -72.05081863377941,
+            45.02826173797064
+          ],
+          [
+            -72.05162714250359,
+            45.02852679297532
+          ],
+          [
+            -72.05190545708183,
+            45.02865475670919
+          ],
+          [
+            -72.05227231513538,
+            45.028725394227486
+          ],
+          [
+            -72.0524674271351,
+            45.02882250828911
+          ],
+          [
+            -72.05290469818341,
+            45.02886391829269
+          ],
+          [
+            -72.05327648471336,
+            45.02900682217534
+          ],
+          [
+            -72.05366600282507,
+            45.0290423406633
+          ],
+          [
+            -72.05402151945897,
+            45.02921046421566
+          ],
+          [
+            -72.0546983562307,
+            45.02928009292289
+          ],
+          [
+            -72.05553657128094,
+            45.02949912841832
+          ],
+          [
+            -72.05581313401653,
+            45.02954991029666
+          ],
+          [
+            -72.05683028362809,
+            45.02965141630127
+          ],
+          [
+            -72.05702042348443,
+            45.02963245242411
+          ],
+          [
+            -72.05735437659048,
+            45.02950627155286
+          ],
+          [
+            -72.05813767969336,
+            45.02937844902688
+          ],
+          [
+            -72.05854618307683,
+            45.02920370168922
+          ],
+          [
+            -72.05882117081775,
+            45.0291557847499
+          ],
+          [
+            -72.05928818117907,
+            45.02899720155101
+          ],
+          [
+            -72.05985399388156,
+            45.02893881515054
+          ],
+          [
+            -72.06006604278969,
+            45.028866298084
+          ],
+          [
+            -72.06030670621179,
+            45.028848287233
+          ],
+          [
+            -72.06056112696184,
+            45.028761195504494
+          ],
+          [
+            -72.06109936423165,
+            45.02864300686057
+          ],
+          [
+            -72.06144135579844,
+            45.028643222019
+          ],
+          [
+            -72.0624798591905,
+            45.0288714143692
+          ],
+          [
+            -72.06262039224573,
+            45.028869445602346
+          ],
+          [
+            -72.06315474524875,
+            45.02858120566522
+          ],
+          [
+            -72.06338301083404,
+            45.028539578700396
+          ],
+          [
+            -72.06368203156802,
+            45.02844215975521
+          ],
+          [
+            -72.06386748519897,
+            45.028414269881516
+          ],
+          [
+            -72.06418882364243,
+            45.02826408349797
+          ],
+          [
+            -72.06431117385083,
+            45.02816589040815
+          ],
+          [
+            -72.06434678637739,
+            45.02803121472793
+          ],
+          [
+            -72.06439269919802,
+            45.02797299288944
+          ],
+          [
+            -72.06472351005395,
+            45.027751278149516
+          ],
+          [
+            -72.06489665623042,
+            45.02769995173224
+          ],
+          [
+            -72.06524309871033,
+            45.0277200576149
+          ],
+          [
+            -72.06575337250793,
+            45.027808091297146
+          ],
+          [
+            -72.0662426176256,
+            45.02800866465684
+          ],
+          [
+            -72.06646501988679,
+            45.02806347421274
+          ],
+          [
+            -72.06687920141376,
+            45.02822057846547
+          ],
+          [
+            -72.06748051176366,
+            45.02848719251961
+          ],
+          [
+            -72.06776452795398,
+            45.02852639912603
+          ],
+          [
+            -72.0678587744967,
+            45.02852023078195
+          ],
+          [
+            -72.06798193512425,
+            45.02846897587358
+          ],
+          [
+            -72.06805923308974,
+            45.028384375779716
+          ],
+          [
+            -72.06806836722758,
+            45.02828291652611
+          ],
+          [
+            -72.06800591241287,
+            45.028192985106855
+          ],
+          [
+            -72.06785395785654,
+            45.02810887077609
+          ],
+          [
+            -72.06763406298133,
+            45.02805017326428
+          ],
+          [
+            -72.0673557672541,
+            45.027922164832795
+          ],
+          [
+            -72.06705936065651,
+            45.02782224098722
+          ],
+          [
+            -72.06684941035805,
+            45.02766819088318
+          ],
+          [
+            -72.06664658689044,
+            45.02758917023673
+          ],
+          [
+            -72.06640758527192,
+            45.027358220710326
+          ],
+          [
+            -72.06638679386906,
+            45.027081491860514
+          ],
+          [
+            -72.06644669555443,
+            45.026406352854416
+          ],
+          [
+            -72.06647338000575,
+            45.02630533888418
+          ],
+          [
+            -72.06653651061508,
+            45.02621614526534
+          ],
+          [
+            -72.06681024847788,
+            45.02597671286997
+          ],
+          [
+            -72.0670700838556,
+            45.02589740787568
+          ],
+          [
+            -72.06748535285374,
+            45.02560088603781
+          ],
+          [
+            -72.06773833839367,
+            45.02551109151921
+          ],
+          [
+            -72.06798035198878,
+            45.02549566520201
+          ],
+          [
+            -72.0682044833686,
+            45.02544618449078
+          ],
+          [
+            -72.06850318615844,
+            45.02544345269439
+          ],
+          [
+            -72.06883174435531,
+            45.025402314738116
+          ],
+          [
+            -72.0694772245051,
+            45.025430750991276
+          ],
+          [
+            -72.06990561998332,
+            45.02539894787194
+          ],
+          [
+            -72.07009716308663,
+            45.02541423206507
+          ],
+          [
+            -72.07042640013749,
+            45.02537438420722
+          ],
+          [
+            -72.07082655526717,
+            45.025374323192985
+          ],
+          [
+            -72.07123883112153,
+            45.02530208838412
+          ],
+          [
+            -72.07188145954397,
+            45.025292320753366
+          ],
+          [
+            -72.07242262209043,
+            45.02530959860556
+          ],
+          [
+            -72.07259377918143,
+            45.02525449903626
+          ],
+          [
+            -72.07277130065398,
+            45.025135712113546
+          ],
+          [
+            -72.07283488479814,
+            45.0250466653384
+          ],
+          [
+            -72.07286072430877,
+            45.02494537943352
+          ],
+          [
+            -72.07284841806486,
+            45.02464267831038
+          ],
+          [
+            -72.07300499088362,
+            45.02443756505837
+          ],
+          [
+            -72.07331279183974,
+            45.023513838651404
+          ],
+          [
+            -72.07334092594033,
+            45.02323052321283
+          ],
+          [
+            -72.07343636886698,
+            45.023078698197054
+          ],
+          [
+            -72.07353671606657,
+            45.02278224453265
+          ],
+          [
+            -72.07374346706405,
+            45.02262995838247
+          ],
+          [
+            -72.0740185601181,
+            45.02250378030337
+          ],
+          [
+            -72.07464902528827,
+            45.02209989083184
+          ],
+          [
+            -72.0748345854055,
+            45.02194154658147
+          ],
+          [
+            -72.07495537463336,
+            45.02176138636907
+          ],
+          [
+            -72.07535433595494,
+            45.02148865280959
+          ],
+          [
+            -72.07568154094035,
+            45.02115609754983
+          ],
+          [
+            -72.07569715699509,
+            45.02108983645035
+          ],
+          [
+            -72.07567233072155,
+            45.02099031323457
+          ],
+          [
+            -72.0755204691724,
+            45.02074662384012
+          ],
+          [
+            -72.07552787561156,
+            45.02038990518879
+          ],
+          [
+            -72.07524659167909,
+            45.020003027570354
+          ],
+          [
+            -72.07520747879616,
+            45.01966610307164
+          ],
+          [
+            -72.07525697464995,
+            45.0195755178842
+          ],
+          [
+            -72.07554104621852,
+            45.01930208821249
+          ],
+          [
+            -72.07610944987817,
+            45.018864976372384
+          ],
+          [
+            -72.07622656203681,
+            45.01861051723066
+          ],
+          [
+            -72.07624591556325,
+            45.01836091328466
+          ],
+          [
+            -72.07628478419792,
+            45.018263854214894
+          ],
+          [
+            -72.07648896738851,
+            45.01811073750026
+          ],
+          [
+            -72.07657638002024,
+            45.017919756898536
+          ],
+          [
+            -72.07665669496626,
+            45.017836137317104
+          ],
+          [
+            -72.07719880969954,
+            45.01747459051326
+          ],
+          [
+            -72.07754159583482,
+            45.017460611907445
+          ],
+          [
+            -72.07830702954197,
+            45.01754968245504
+          ],
+          [
+            -72.07860017592606,
+            45.017538760934535
+          ],
+          [
+            -72.0790129159954,
+            45.01746750409203
+          ],
+          [
+            -72.07915887627145,
+            45.017384615410855
+          ],
+          [
+            -72.0792479518019,
+            45.01723072853923
+          ],
+          [
+            -72.07928749559979,
+            45.01662213830257
+          ],
+          [
+            -72.07945667942096,
+            45.016457704037975
+          ],
+          [
+            -72.0795624431942,
+            45.01627674685855
+          ],
+          [
+            -72.07962157925408,
+            45.01593038526694
+          ],
+          [
+            -72.0797388838267,
+            45.015785651998975
+          ],
+          [
+            -72.0798016752474,
+            45.015623243632724
+          ],
+          [
+            -72.07998217886517,
+            45.01538934144222
+          ],
+          [
+            -72.08040785378347,
+            45.01508871863921
+          ],
+          [
+            -72.08063646619064,
+            45.014760755063875
+          ],
+          [
+            -72.08067993589529,
+            45.01437276246742
+          ],
+          [
+            -72.08075107625623,
+            45.01421306187391
+          ],
+          [
+            -72.0808122384576,
+            45.01372114618322
+          ],
+          [
+            -72.08088910242604,
+            45.01349019505607
+          ],
+          [
+            -72.08125196924,
+            45.013206116937006
+          ],
+          [
+            -72.08153884224728,
+            45.01308572957604
+          ],
+          [
+            -72.0818405285962,
+            45.012898327618075
+          ],
+          [
+            -72.08210455233144,
+            45.0126950057461
+          ],
+          [
+            -72.08230864393123,
+            45.01260746217854
+          ],
+          [
+            -72.08249628610297,
+            45.01248860441071
+          ],
+          [
+            -72.0828692501258,
+            45.01209778667551
+          ],
+          [
+            -72.0835269951443,
+            45.011654920694205
+          ],
+          [
+            -72.0841164600305,
+            45.01144410543836
+          ],
+          [
+            -72.0848075749084,
+            45.01133158702828
+          ],
+          [
+            -72.08499421833754,
+            45.01134300227856
+          ],
+          [
+            -72.08525861836398,
+            45.01141249989561
+          ],
+          [
+            -72.0855449229753,
+            45.0114480008191
+          ],
+          [
+            -72.0859503464699,
+            45.011458575839626
+          ],
+          [
+            -72.08623003992064,
+            45.0114197476494
+          ],
+          [
+            -72.08657676172196,
+            45.01141239540095
+          ],
+          [
+            -72.08670656845896,
+            45.0113732655916
+          ],
+          [
+            -72.08690308271274,
+            45.01127131221486
+          ],
+          [
+            -72.08728797916066,
+            45.011242329079586
+          ],
+          [
+            -72.08769835854477,
+            45.01107145204892
+          ],
+          [
+            -72.08825798976396,
+            45.01099426282257
+          ],
+          [
+            -72.08880474803125,
+            45.011010871897184
+          ],
+          [
+            -72.0892449629305,
+            45.01112739743389
+          ],
+          [
+            -72.089482187477,
+            45.01115909040884
+          ],
+          [
+            -72.09007718019588,
+            45.01115476619609
+          ],
+          [
+            -72.090543510454,
+            45.010995190002205
+          ],
+          [
+            -72.09117798596667,
+            45.010545067879946
+          ],
+          [
+            -72.09137591071584,
+            45.0104458107893
+          ],
+          [
+            -72.09150566413177,
+            45.010407188663805
+          ],
+          [
+            -72.0920168089603,
+            45.0103335659475
+          ],
+          [
+            -72.09219400545473,
+            45.01036519471433
+          ],
+          [
+            -72.09246422693235,
+            45.010505638569455
+          ],
+          [
+            -72.0926786656579,
+            45.01057269790847
+          ],
+          [
+            -72.09322175593366,
+            45.01060801062082
+          ],
+          [
+            -72.09346607289368,
+            45.01059703950732
+          ],
+          [
+            -72.09384871259033,
+            45.010642602139235
+          ],
+          [
+            -72.09404100756633,
+            45.01062781345343
+          ],
+          [
+            -72.0942636505794,
+            45.01057559669525
+          ],
+          [
+            -72.09448505624287,
+            45.010439116732904
+          ],
+          [
+            -72.09474706411032,
+            45.01015852859803
+          ],
+          [
+            -72.0947967687473,
+            45.010028435606266
+          ],
+          [
+            -72.0948882401664,
+            45.009546373296
+          ],
+          [
+            -72.09499651641548,
+            45.009362162833206
+          ],
+          [
+            -72.09512760791215,
+            45.00925844823363
+          ],
+          [
+            -72.09524319701478,
+            45.00919287808466
+          ],
+          [
+            -72.09553810780336,
+            45.00908784055982
+          ],
+          [
+            -72.09607814333418,
+            45.00897735994847
+          ],
+          [
+            -72.096421387213,
+            45.00886912330537
+          ],
+          [
+            -72.09676539337522,
+            45.00885750830114
+          ],
+          [
+            -72.09689662874494,
+            45.00882171294113
+          ],
+          [
+            -72.09710561387261,
+            45.008743520375205
+          ],
+          [
+            -72.09750618103676,
+            45.00847128743855
+          ],
+          [
+            -72.09775156553124,
+            45.00814876195842
+          ],
+          [
+            -72.09786659171253,
+            45.007930189799396
+          ],
+          [
+            -72.09790918195442,
+            45.00743229206887
+          ],
+          [
+            -72.09800342332147,
+            45.007280084326574
+          ],
+          [
+            -72.09803026359275,
+            45.00706948280871
+          ],
+          [
+            -72.09805698201858,
+            45.00702698724944
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-002",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2-3",
+        "grade_raw": "R2-3",
+        "labelled_length_m": null,
+        "geom_length_m": 224.2,
+        "dist_km": 8.501,
+        "marks_center_km": 8.6135,
+        "marks_from_m": -112.1,
+        "marks_to_m": 112.1,
+        "built_from_m": -112.1,
+        "built_to_m": 112.1,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 5.05,
+        "lidar_slope_m_km": 22.52,
+        "lidar_max_slope_m_km": 46.4,
+        "notes": "V-bracketed reach downstream of Stanstead Plain / Rock Island DANGER zone.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.11055959889667,
+            45.00560784007355
+          ],
+          [
+            -72.11057310955663,
+            45.00560818727993
+          ],
+          [
+            -72.11091595376017,
+            45.00563580717229
+          ],
+          [
+            -72.11118313477078,
+            45.00570093770372
+          ],
+          [
+            -72.111664801991,
+            45.00575299370103
+          ],
+          [
+            -72.11205537162363,
+            45.00594657580404
+          ],
+          [
+            -72.11223379568787,
+            45.005989525999546
+          ],
+          [
+            -72.11288911421236,
+            45.00600528028298
+          ],
+          [
+            -72.11327360487427,
+            45.00594225962084
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-003",
+        "sheet": 1,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 8.828,
+        "marks_center_km": 8.8478,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.3,
+        "lidar_slope_m_km": 7.43,
+        "lidar_max_slope_m_km": 12.92,
+        "notes": "Single long leader from upper 'R3' label east of Scierie, immediately downstream of the eastern R2-3.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.11448877595187,
+            45.006104057249054
+          ],
+          [
+            -72.11486339454017,
+            45.00626367418599
+          ],
+          [
+            -72.1149115496596,
+            45.00629996328666
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-004",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2-3",
+        "grade_raw": "R2-3",
+        "labelled_length_m": null,
+        "geom_length_m": 166.6,
+        "dist_km": 8.998,
+        "marks_center_km": 9.0808,
+        "marks_from_m": -83.3,
+        "marks_to_m": 83.3,
+        "built_from_m": -83.3,
+        "built_to_m": 83.3,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.28,
+        "lidar_slope_m_km": 7.71,
+        "lidar_max_slope_m_km": 33.59,
+        "notes": "V-bracketed reach between the upper R3 and the bike path bridge R3.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.1161129637844,
+            45.007089021359576
+          ],
+          [
+            -72.11628521856022,
+            45.00717625493023
+          ],
+          [
+            -72.1164674035072,
+            45.00721336649504
+          ],
+          [
+            -72.11671585881862,
+            45.00730760174147
+          ],
+          [
+            -72.11706382246129,
+            45.007487364375635
+          ],
+          [
+            -72.11730580615541,
+            45.00767170462316
+          ],
+          [
+            -72.11754488006575,
+            45.00778052016912
+          ],
+          [
+            -72.1177193870073,
+            45.00790961243565
+          ],
+          [
+            -72.11780988181515,
+            45.00795116538166
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-005",
+        "sheet": 1,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 9.231,
+        "marks_center_km": 9.2515,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.79,
+        "lidar_slope_m_km": 19.77,
+        "lidar_max_slope_m_km": 21.91,
+        "notes": "Sous le pont de la piste cyclable (per adjacent boxed revision note 'R3 : Sous le pont de la piste cyclable').",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.11841189345542,
+            45.00837485296621
+          ],
+          [
+            -72.1184569578036,
+            45.00845484605379
+          ],
+          [
+            -72.11844426119019,
+            45.00872840177571
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-006",
+        "sheet": 1,
+        "name": "",
+        "grade": "K",
+        "grade_raw": "canyon - suite de cascades",
+        "labelled_length_m": null,
+        "geom_length_m": 616.1,
+        "dist_km": 9.766,
+        "marks_center_km": 10.0739,
+        "marks_from_m": -308.0,
+        "marks_to_m": 308.0,
+        "built_from_m": -308.0,
+        "built_to_m": 308.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 17.28,
+        "lidar_slope_m_km": 28.04,
+        "lidar_max_slope_m_km": 157.74,
+        "notes": "Canyon : non relevé (unmapped series of cascades per adjacent boxed revision note).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.12142550810304,
+            45.01133419908007
+          ],
+          [
+            -72.1215671626199,
+            45.01133216459889
+          ],
+          [
+            -72.12183292991227,
+            45.01126681454261
+          ],
+          [
+            -72.12216758336729,
+            45.011237319671324
+          ],
+          [
+            -72.12229353307112,
+            45.01119146419145
+          ],
+          [
+            -72.12248261460512,
+            45.01107543469986
+          ],
+          [
+            -72.12263662011219,
+            45.01090603064395
+          ],
+          [
+            -72.12294761379528,
+            45.01067782441288
+          ],
+          [
+            -72.1229977227343,
+            45.010620959360836
+          ],
+          [
+            -72.1230782994819,
+            45.010391233584954
+          ],
+          [
+            -72.12318648666457,
+            45.01028008410151
+          ],
+          [
+            -72.12342279017564,
+            45.01015873662588
+          ],
+          [
+            -72.12386982072917,
+            45.0098674295264
+          ],
+          [
+            -72.12399805008337,
+            45.00984025807576
+          ],
+          [
+            -72.124191242159,
+            45.00985633945386
+          ],
+          [
+            -72.12432440823608,
+            45.00988957712786
+          ],
+          [
+            -72.12448325791095,
+            45.00996296338656
+          ],
+          [
+            -72.12468460593927,
+            45.010120491710445
+          ],
+          [
+            -72.1250168513794,
+            45.01060029733099
+          ],
+          [
+            -72.12507160734343,
+            45.01086278254576
+          ],
+          [
+            -72.12494810512496,
+            45.01103366615097
+          ],
+          [
+            -72.12493307453003,
+            45.01116589665853
+          ],
+          [
+            -72.12486838809116,
+            45.01132604356461
+          ],
+          [
+            -72.12491059447456,
+            45.01141875460044
+          ],
+          [
+            -72.12502767632704,
+            45.0114711922379
+          ],
+          [
+            -72.12522079228181,
+            45.011491333590556
+          ],
+          [
+            -72.12530383414753,
+            45.01152240927897
+          ],
+          [
+            -72.12572407273223,
+            45.0118301037964
+          ],
+          [
+            -72.12595935016869,
+            45.01194485502939
+          ],
+          [
+            -72.12613232574148,
+            45.01197681972686
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-007",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 521.7,
+        "dist_km": 11.692,
+        "marks_center_km": 11.9533,
+        "marks_from_m": -260.9,
+        "marks_to_m": 260.9,
+        "built_from_m": -260.9,
+        "built_to_m": 260.9,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 4.21,
+        "lidar_slope_m_km": 8.06,
+        "lidar_max_slope_m_km": 77.51,
+        "notes": "V-bracketed rapid reach curving around south side of Beebe up to the Beebe road bridge.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.13822545323146,
+            45.0081098521116
+          ],
+          [
+            -72.13859963383572,
+            45.00812143165937
+          ],
+          [
+            -72.1388146797743,
+            45.00818753818038
+          ],
+          [
+            -72.13900975403482,
+            45.00820460337634
+          ],
+          [
+            -72.13913661100223,
+            45.00824764255684
+          ],
+          [
+            -72.13951485534709,
+            45.008536189995255
+          ],
+          [
+            -72.13962228724674,
+            45.00868517137569
+          ],
+          [
+            -72.13983891864243,
+            45.00887620243069
+          ],
+          [
+            -72.13985216377475,
+            45.00919208482631
+          ],
+          [
+            -72.14021470916306,
+            45.0098767836217
+          ],
+          [
+            -72.1401676368406,
+            45.01077367667692
+          ],
+          [
+            -72.13997745497596,
+            45.01104100789309
+          ],
+          [
+            -72.13992782931076,
+            45.011171116151154
+          ],
+          [
+            -72.13977535946451,
+            45.01130448378763
+          ],
+          [
+            -72.13974144490963,
+            45.01136659243787
+          ],
+          [
+            -72.13970938100239,
+            45.01196461235229
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-008",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 1040.5,
+        "dist_km": 12.264,
+        "marks_center_km": 12.7844,
+        "marks_from_m": -520.2,
+        "marks_to_m": 520.2,
+        "built_from_m": -520.2,
+        "built_to_m": 520.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 5.93,
+        "lidar_slope_m_km": 5.7,
+        "lidar_max_slope_m_km": 60.25,
+        "notes": "V-bracketed swift-water reach from Beebe road bridge downstream to just upstream of Beebe Junction access / km 30.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.1396852932502,
+            45.012413857945155
+          ],
+          [
+            -72.13967596483458,
+            45.01258783360953
+          ],
+          [
+            -72.13976284781535,
+            45.01281323539872
+          ],
+          [
+            -72.13977404623684,
+            45.01295222051372
+          ],
+          [
+            -72.13984316012998,
+            45.013075865508846
+          ],
+          [
+            -72.1398633014526,
+            45.01324796978725
+          ],
+          [
+            -72.13993241586516,
+            45.01337161473641
+          ],
+          [
+            -72.13993718058413,
+            45.01358327972227
+          ],
+          [
+            -72.14002300638961,
+            45.01377347412887
+          ],
+          [
+            -72.1399797380478,
+            45.01463648188122
+          ],
+          [
+            -72.13993115279669,
+            45.01473038572355
+          ],
+          [
+            -72.13980193354303,
+            45.01483473814669
+          ],
+          [
+            -72.1396204591031,
+            45.015068349034586
+          ],
+          [
+            -72.13946797775758,
+            45.015201715902734
+          ],
+          [
+            -72.13944173350224,
+            45.01526630743899
+          ],
+          [
+            -72.13943497825397,
+            45.015516079683245
+          ],
+          [
+            -72.13949281516959,
+            45.01560722447481
+          ],
+          [
+            -72.13973415136907,
+            45.015791719498154
+          ],
+          [
+            -72.14000847839847,
+            45.0159258996019
+          ],
+          [
+            -72.14121896415415,
+            45.01684736514854
+          ],
+          [
+            -72.14128501886509,
+            45.01697182162978
+          ],
+          [
+            -72.14125700137149,
+            45.01710885479578
+          ],
+          [
+            -72.14108844988095,
+            45.01722994285673
+          ],
+          [
+            -72.14094997607444,
+            45.01725203019215
+          ],
+          [
+            -72.1403967363174,
+            45.01724658926844
+          ],
+          [
+            -72.14027174275525,
+            45.017294280959185
+          ],
+          [
+            -72.1400920923585,
+            45.0174188584681
+          ],
+          [
+            -72.14004096579146,
+            45.01751194069921
+          ],
+          [
+            -72.14002551304208,
+            45.01779927700555
+          ],
+          [
+            -72.14006033039973,
+            45.017896519062056
+          ],
+          [
+            -72.14017913096176,
+            45.01800700609414
+          ],
+          [
+            -72.1402092402572,
+            45.01807000731179
+          ],
+          [
+            -72.14018041960874,
+            45.018568779019155
+          ],
+          [
+            -72.1401075450715,
+            45.01865482431333
+          ],
+          [
+            -72.13973622711234,
+            45.01889991273009
+          ],
+          [
+            -72.13948644993809,
+            45.0189957093501
+          ],
+          [
+            -72.13911524153039,
+            45.019241012873444
+          ],
+          [
+            -72.13904414903293,
+            45.01932763486552
+          ],
+          [
+            -72.13901057362172,
+            45.019828362145454
+          ],
+          [
+            -72.13893995261986,
+            45.02002017533175
+          ],
+          [
+            -72.13893773402869,
+            45.020050911380764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-009",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 286.7,
+        "dist_km": 18.574,
+        "marks_center_km": 18.7177,
+        "marks_from_m": -143.3,
+        "marks_to_m": 143.3,
+        "built_from_m": -143.3,
+        "built_to_m": 143.3,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.03,
+        "lidar_slope_m_km": 3.58,
+        "lidar_max_slope_m_km": 29.39,
+        "notes": "V-bracketed rapid reach starting immediately downstream of the Comestock Corners dam (barrage) and spanning across the 25 km marker.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.13730472843251,
+            45.05056422765861
+          ],
+          [
+            -72.13719565973298,
+            45.05064081922646
+          ],
+          [
+            -72.13703111627636,
+            45.05080685464467
+          ],
+          [
+            -72.13698301666214,
+            45.05089380631146
+          ],
+          [
+            -72.13699704348811,
+            45.05127732498424
+          ],
+          [
+            -72.13709327759925,
+            45.0515357514459
+          ],
+          [
+            -72.13728184506034,
+            45.05176974242598
+          ],
+          [
+            -72.13731485400446,
+            45.05186566047707
+          ],
+          [
+            -72.13723073704412,
+            45.0523832878895
+          ],
+          [
+            -72.13703920332517,
+            45.05272330919393
+          ],
+          [
+            -72.13689100120328,
+            45.052806045341626
+          ],
+          [
+            -72.13675820005345,
+            45.052839062491685
+          ],
+          [
+            -72.13671083763896,
+            45.052833573439095
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-010",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 19.396,
+        "marks_center_km": 19.4164,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.21,
+        "lidar_slope_m_km": -5.19,
+        "lidar_max_slope_m_km": 5.49,
+        "notes": "Marked with single leader line and thick black cross-river bar just north of Comestock Corners.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.13501721924435,
+            45.054735198598145
+          ],
+          [
+            -72.13501443888222,
+            45.054768447695565
+          ],
+          [
+            -72.13493373039915,
+            45.054961601853364
+          ],
+          [
+            -72.13492059496299,
+            45.05508634818973
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-011",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 19.557,
+        "marks_center_km": 19.5775,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.56,
+        "lidar_slope_m_km": 14.1,
+        "lidar_max_slope_m_km": 26.74,
+        "notes": "Marked with single leader line and thick black cross-river bar south of Tomifobia.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.13453658269914,
+            45.05609006089647
+          ],
+          [
+            -72.13446832904548,
+            45.056263359197935
+          ],
+          [
+            -72.13436522217471,
+            45.05641272613203
+          ],
+          [
+            -72.13435297757526,
+            45.056423245400865
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-012",
+        "sheet": 1,
+        "name": "",
+        "grade": "S3",
+        "grade_raw": "S3",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 19.81,
+        "marks_center_km": 19.8302,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.0,
+        "lidar_slope_m_km": -0.03,
+        "lidar_max_slope_m_km": 5.6,
+        "notes": "Class III ledge (seuil) at Tomifobia marked with single leader line and thick black cross-river bar.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.13291234228662,
+            45.05799280932975
+          ],
+          [
+            -72.1328076791118,
+            45.05819603869374
+          ],
+          [
+            -72.13271397120268,
+            45.05832324689828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-013",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2-3",
+        "grade_raw": "R2-3",
+        "labelled_length_m": null,
+        "geom_length_m": 37.5,
+        "dist_km": 20.273,
+        "marks_center_km": 20.2931,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 17.5,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 3.03,
+        "lidar_slope_m_km": 80.79,
+        "lidar_max_slope_m_km": 126.78,
+        "notes": "Marked with single leader line from below and the western (upstream) of two closely spaced thick black cross-river bars east of Tomifobia, immediately upstream of Chute.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.12966180216738,
+            45.05830206231683
+          ],
+          [
+            -72.12946229953737,
+            45.0581787282959
+          ],
+          [
+            -72.12925733974959,
+            45.05814246427043
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-014",
+        "sheet": 1,
+        "name": "",
+        "grade": "Chute",
+        "grade_raw": "Chute",
+        "labelled_length_m": null,
+        "geom_length_m": 27.3,
+        "dist_km": 20.311,
+        "marks_center_km": 20.345,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -34.4,
+        "built_to_m": -7.1,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": -22.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 4.9,
+        "lidar_slope_m_km": 179.46,
+        "lidar_max_slope_m_km": 199.34,
+        "notes": "15 m waterfall at Tomifobia (per guide legend summary) marked with single leader line from above and the eastern (downstream) of two closely spaced thick black cross-river bars.",
+        "flags": "moved_to_lidar_drop:-27m",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.12925733974959,
+            45.05814246427043
+          ],
+          [
+            -72.12913829220217,
+            45.05812140071446
+          ],
+          [
+            -72.12896587572256,
+            45.05802025803778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R01-015",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 23.401,
+        "marks_center_km": 23.4215,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.17,
+        "lidar_slope_m_km": -4.22,
+        "lidar_max_slope_m_km": 2.89,
+        "notes": "Single short leader line pointing to river southwest of Ticehurst Corners between Tomifobia and km 20.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.10985972727416,
+            45.0726980174626
+          ],
+          [
+            -72.10981751142073,
+            45.07273130078165
+          ],
+          [
+            -72.1096453180887,
+            45.073021811500205
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R02-016",
+        "sheet": 2,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 27.555,
+        "marks_center_km": 27.5746,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.29,
+        "lidar_slope_m_km": 7.24,
+        "lidar_max_slope_m_km": 18.8,
+        "notes": "Short horizontal black leader pointing west from 'EV' label to the river channel just downstream (NE) of a road bridge; no cross-river hatch ticks drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.08914288604586,
+            45.09606556178785
+          ],
+          [
+            -72.08911723998546,
+            45.09642494178938
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R02-017",
+        "sheet": 2,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 201.5,
+        "dist_km": 28.763,
+        "marks_center_km": 28.864,
+        "marks_from_m": -100.7,
+        "marks_to_m": 100.7,
+        "built_from_m": -100.7,
+        "built_to_m": 100.7,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.52,
+        "lidar_slope_m_km": 12.53,
+        "lidar_max_slope_m_km": 70.84,
+        "notes": "Short thick SW-NE black stroke (~100 m) placed directly on the river bend NNW of the 'EV' label; no cross-river hatch ticks drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.08260760928789,
+            45.10368215203389
+          ],
+          [
+            -72.08246400613666,
+            45.10390204848064
+          ],
+          [
+            -72.08212159867097,
+            45.104108192189834
+          ],
+          [
+            -72.0814436470668,
+            45.104247843248395
+          ],
+          [
+            -72.08119260099039,
+            45.10424405049265
+          ],
+          [
+            -72.08110231229509,
+            45.10422400130636
+          ],
+          [
+            -72.08099035106785,
+            45.10415756845484
+          ],
+          [
+            -72.08085256348689,
+            45.103981062617066
+          ],
+          [
+            -72.08074876425884,
+            45.10390587537519
+          ],
+          [
+            -72.08062084417993,
+            45.10387198204005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "id": "R02-018",
+        "sheet": 2,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 30.392,
+        "marks_center_km": 30.4122,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.11,
+        "lidar_slope_m_km": 2.81,
+        "lidar_max_slope_m_km": 5.88,
+        "notes": "Short thick black leader pointing ENE from 'R1' label (west bank) to the river just upstream (south) of the Boynton road bridge; no cross-river hatch ticks drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.08260299879873,
+            45.10970425220612
+          ],
+          [
+            -72.08262919668405,
+            45.10968522770428
+          ],
+          [
+            -72.08275281057549,
+            45.10963450774627
+          ],
+          [
+            -72.08306285464613,
+            45.1095592223583
+          ]
+        ]
+      }
+    }
+  ]
 }

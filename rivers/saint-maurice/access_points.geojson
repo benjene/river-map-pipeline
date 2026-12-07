@@ -1,8 +1,78 @@
 {
-"type": "FeatureCollection",
-"name": "access_points",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","survey_flow":"Débit: moyen (relevé du 9 juillet 2005)","id":"A02-001","sheet":2,"kind":"take-out","name":"Arrivée (Trois-Rivières, between bridges)","river_side":"left","dist_km":13.507,"notes":"Uncertain exact river/flag dot location: 'Arrivée' was clipped off the bottom of tile_02.jpg because Sheet 02 tiles were rendered rotated 90° clockwise and cropped to E_true 682869..687729 (Arrivée falls at rotated tile Y ≈ 5131987, below tile min Y 5133613). Coordinate is the Sheet 02 PDF text-layer center in true EPSG:26918; guide legend states take-out is between bridges at Trois-Rivières."},"geometry":{"type":"Point","coordinates":[-72.537965732505384,46.372483105038263]}}
-]
+  "type": "FeatureCollection",
+  "name": "access_points",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "A01-001",
+        "sheet": 1,
+        "kind": "put_in",
+        "name": "Départ (aval du barrage La Gabelle)",
+        "river_side": "left",
+        "dist_km": 0.0,
+        "notes": "Black flag icon with dot at ~[675420, 5146650] and straight leader line pointing to east (river-left) bank immediately downstream of Barrage La Gabelle."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.7373554724831,
+          46.448064617761894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "A02-002",
+        "sheet": 2,
+        "kind": "take_out",
+        "name": "Arrivée",
+        "river_side": "right",
+        "dist_km": 18.652,
+        "notes": "Burned-in take-out symbol: black triangular flag on pole above black dot at [688970, 5138350] with 'Arrivée' label to its right ([689345, 5138362]), connected by a straight black leader line running SW to the river right at Pont Radisson ([687920, 5137550])."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.55693955086566,
+          46.36542015894127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "A02-003",
+        "sheet": 2,
+        "kind": "bridge",
+        "name": "Pont Duplessis",
+        "river_side": "right",
+        "dist_km": 20.626,
+        "notes": "Base NTS 1:50k topo map bridge (Route 138 / Chemin du Passage) crossing the lower Saint-Maurice River delta; coordinates mark the main western channel span (eastern channel span across Île Saint-Christophe / Cap-de-la-Madeleine is around [689760, 5137070])."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.53886369846785,
+          46.35684217745848
+        ]
+      }
+    }
+  ]
 }

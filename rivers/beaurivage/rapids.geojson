@@ -1,26 +1,2558 @@
 {
-"type": "FeatureCollection",
-"name": "rapids",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-001","sheet":1,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":403.4,"dist_km":2.613,"marks_from_m":-201.7,"marks_to_m":201.7,"built_from_m":-201.7,"built_to_m":201.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.18,"lidar_slope_m_km":0.45,"lidar_max_slope_m_km":18.15,"notes":"Swift section between 6 km and 5 km; bracketed by two leader lines.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.28964814620474,46.656254822541328],[-71.289592186946493,46.656442460050087],[-71.289285972822682,46.656751341069096],[-71.289016445081486,46.657143110658268],[-71.288906039232714,46.657398731454677],[-71.288759858158073,46.657644978167831],[-71.288616609252216,46.657820855593044],[-71.28840128414663,46.658262398112001],[-71.288046001367732,46.65880954354683],[-71.287833222291596,46.659038340297677],[-71.287672952512011,46.659352034480357],[-71.287492823072014,46.659541260414066]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-002","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":320.4,"dist_km":3.632,"marks_from_m":-160.2,"marks_to_m":160.2,"built_from_m":-160.2,"built_to_m":160.2,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.48,"lidar_slope_m_km":1.51,"lidar_max_slope_m_km":12.52,"notes":"Bracketed by two leader lines upstream of 4 km.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.281386563521721,46.662883703533311],[-71.280439782544391,46.663056727538773],[-71.280093107601004,46.663093211813575],[-71.279729573216514,46.663096594851844],[-71.279401775366551,46.663035349510018],[-71.278917312074171,46.663103361946256],[-71.278790103285957,46.663151792572151],[-71.278496912484428,46.663351599012401],[-71.278216467050655,46.663489741350723],[-71.277615989903154,46.66370526712813],[-71.277542041939583,46.663722958114377]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-003","sheet":1,"grade":"EV-R1","grade_raw":"EV-R1","labelled_length_m":null,"geom_length_m":844.5,"dist_km":4.302,"marks_from_m":-422.2,"marks_to_m":422.2,"built_from_m":-422.2,"built_to_m":422.2,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":1.17,"lidar_slope_m_km":1.38,"lidar_max_slope_m_km":20.25,"notes":"Upstream leader meets 4 km marker at [326100, 5170350]; downstream leader hits bend at [326830, 5170740].","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.273048940272631,46.664027885237729],[-71.272753221837718,46.664081056356402],[-71.272346042784747,46.664105892841292],[-71.271781328669334,46.664217672275271],[-71.270961838063954,46.66442195635306],[-71.270259101219565,46.664643002229212],[-71.269581578105687,46.664902764806207],[-71.268796001150889,46.66540288882458],[-71.268493313596011,46.66550691301304],[-71.268130031810074,46.665680408327873],[-71.267508061685788,46.665862982682327],[-71.26695063350283,46.666063405355487],[-71.266527928993867,46.666145667678499],[-71.266146277405824,46.66629096682091],[-71.265757570847086,46.666506693781727],[-71.265373728459011,46.666787351358579],[-71.265236138686774,46.666819859606861],[-71.264726205388968,46.666849446756459],[-71.26459279082664,46.666888366359899],[-71.26408025266754,46.6671577403188],[-71.263744434624641,46.667292170601129],[-71.263433085920525,46.667451117777382]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-004","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":251.4,"dist_km":5.477,"marks_from_m":-125.7,"marks_to_m":125.7,"built_from_m":-125.7,"built_to_m":125.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.34,"lidar_slope_m_km":1.36,"lidar_max_slope_m_km":8.3,"notes":"Downstream leader shares river vertex at [327070, 5171200] with next EV upstream leader.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.261583322764395,46.669784319804826],[-71.261297913739583,46.670509611519158],[-71.261324683922069,46.671156959097864],[-71.261389823690507,46.671464732921955],[-71.261388526025456,46.672016246357657]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-005","sheet":1,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":293.6,"dist_km":5.728,"marks_from_m":-146.8,"marks_to_m":146.8,"built_from_m":-146.8,"built_to_m":146.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.98,"lidar_slope_m_km":3.34,"lidar_max_slope_m_km":13.32,"notes":"Upstream leader meets preceding R1 at [327070, 5171200]; downstream leader hits river just below N 5171500.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.261388526025456,46.672016246357657],[-71.261387816158546,46.672317975741493],[-71.261197000921484,46.67273039695344],[-71.260963770365336,46.673096122307115],[-71.260359477330638,46.673933725872232],[-71.260195520709573,46.674104174716859],[-71.260047361207327,46.674457247123186]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-006","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":172.5,"dist_km":6.062,"marks_from_m":-266.3,"marks_to_m":266.3,"built_from_m":-266.3,"built_to_m":-93.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":1.0,"lidar_slope_m_km":5.8,"lidar_max_slope_m_km":28.68,"notes":"Spans from [327140, 5171510] to immediately upstream of K-4m bar at [326960, 5171940], encompassing the S3 ledge and 2 km marker.","flags":"open_question","qa_status":"open"},"geometry":{"type":"LineString","coordinates":[[-71.259969337475837,46.674814650226075],[-71.259962583722825,46.674861291827561],[-71.259978445642815,46.675178191134933],[-71.26001134999791,46.675239379688826],[-71.260192208603641,46.675402159251547],[-71.260634776454097,46.675702772696965],[-71.260873291113612,46.675918489491359],[-71.261001834014223,46.675966381982171],[-71.261173306625707,46.675974812800504]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-007","sheet":1,"grade":"S3","grade_raw":"S3","labelled_length_m":null,"geom_length_m":78.3,"dist_km":6.235,"marks_from_m":-39.1,"marks_to_m":39.1,"built_from_m":-39.1,"built_to_m":39.1,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.86,"lidar_slope_m_km":11.02,"lidar_max_slope_m_km":32.89,"notes":"Ledge inside the R2 stretch near 2 km; two parallel cross-river black bars drawn on the water at [327060, 5171650] and [327030, 5171700], with bent leader from 'S3' pointing to the upper bar.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.261173306625707,46.675974812800504],[-71.261253405225204,46.675978750930582],[-71.261586612607218,46.676030269809999],[-71.261790575741628,46.676152532785139],[-71.26190757146793,46.676365454462712]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-008","sheet":1,"grade":"K","grade_raw":"K-4m","labelled_length_m":null,"geom_length_m":60.0,"dist_km":6.619,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":60.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":30.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.77,"lidar_slope_m_km":46.14,"lidar_max_slope_m_km":79.26,"notes":"4 m drop height (narrative fiche technique lists K-5m and Portage: 1); thick black cross-river crest bar at Moulin Gosselin; boxed warning 'Danger cordelle à gauche' beside label.","flags":"placed_by_hand","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.262481980894933,46.678821128416274],[-71.262641659468883,46.678941877910887],[-71.2627298232089,46.679129544386633],[-71.262915984130103,46.679254900187907]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-009","sheet":1,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":83.8,"dist_km":6.679,"marks_from_m":-46.2,"marks_to_m":46.2,"built_from_m":-37.7,"built_to_m":46.2,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.53,"lidar_slope_m_km":30.2,"lidar_max_slope_m_km":47.85,"notes":"Immediately downstream of K-4m cascade at Moulin Gosselin; downstream leader meets next R2 upstream leader at [326910, 5172095].","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.262915984130103,46.679254900187907],[-71.262941565451356,46.679272125897256],[-71.263044704047843,46.679454619257776],[-71.263563797061664,46.679787412368832],[-71.263602146094584,46.679824574770706]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-010","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":117.0,"dist_km":6.776,"marks_from_m":-58.5,"marks_to_m":58.5,"built_from_m":-58.5,"built_to_m":58.5,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":1.09,"lidar_slope_m_km":9.32,"lidar_max_slope_m_km":18.67,"notes":"Short rapid between the two R3 drops downstream of Moulin Gosselin.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.263705511598303,46.679924741517922],[-71.263891598015775,46.680019600641238],[-71.264019571577109,46.680124802862785],[-71.264359282037574,46.68063931142833],[-71.264379735214035,46.68074180706661],[-71.26436132792648,46.680828324308202]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-011","sheet":1,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":78.8,"dist_km":6.907,"marks_from_m":-39.4,"marks_to_m":39.4,"built_from_m":-39.4,"built_to_m":39.4,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":1.44,"lidar_slope_m_km":18.23,"lidar_max_slope_m_km":37.19,"notes":"Boxed note 'Vagues à surf' immediately right of label; ends at the sharp westward bend where 'plage à eau basse' is marked.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.264336835447281,46.680946652876386],[-71.264353260842796,46.681339608751173],[-71.264388626119668,46.68147442107275],[-71.264496324670148,46.681636934988468]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-012","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":415.1,"dist_km":6.999,"marks_from_m":-207.5,"marks_to_m":207.5,"built_from_m":-207.5,"built_to_m":207.5,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.82,"lidar_slope_m_km":6.8,"lidar_max_slope_m_km":29.16,"notes":"Follows the sharp westward-then-northward meander bend; upstream leader routes around the south side of the bend via elbow [326510, 5172250] to [326810, 5172280]; downstream leader meets next R1 at [326660, 5172515].","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.264585049842424,46.68173513987167],[-71.264625326259477,46.681756074879232],[-71.264854137509573,46.681799638957749],[-71.265026170067728,46.681910988423496],[-71.265256511708799,46.681961758116223],[-71.265972995941539,46.681974670531538],[-71.266639261896344,46.681946235275426],[-71.267059310759308,46.682027801015991],[-71.267188989928982,46.682073668896173],[-71.267341064131884,46.682172468848457],[-71.267501821574967,46.682341452671579],[-71.267524063322242,46.682480316117548],[-71.267504645657112,46.682581943867888],[-71.26722312480122,46.682935023094473],[-71.266550927368442,46.68345986083763],[-71.266453378566908,46.683608521177028]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-013","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":371.1,"dist_km":7.415,"marks_from_m":-185.6,"marks_to_m":185.6,"built_from_m":-185.6,"built_to_m":185.6,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.42,"lidar_slope_m_km":6.53,"lidar_max_slope_m_km":15.67,"notes":"Shares upstream vertex [326660, 5172520] with preceding R2 and downstream vertex [326735, 5172860] with following R3.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.266447076412362,46.683614946613652],[-71.266246363791879,46.683771328013414],[-71.26617335918165,46.68385891008765],[-71.266087096045524,46.684298743912727],[-71.266000972649351,46.684489605610672],[-71.265905997180184,46.684927156230373],[-71.26583509486143,46.685086435176331],[-71.265732291261685,46.685913234638249],[-71.265739814222258,46.686093070250415],[-71.265810004476606,46.686545021474117],[-71.265823871957906,46.686857114593955]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-014","sheet":1,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":70.0,"dist_km":7.896,"marks_from_m":-60.3,"marks_to_m":60.3,"built_from_m":50.0,"built_to_m":120.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":85.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.81,"lidar_slope_m_km":11.6,"lidar_max_slope_m_km":26.38,"notes":"Short R3 on lower Beaurivage ~500 m upstream of the Chaudière confluence; shares upstream vertex with R1 and downstream vertex [326735, 5172985] with following R1.","flags":"placed_by_hand","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.265996031753929,46.687841014379771],[-71.266008485671222,46.688138987252664],[-71.266116573568624,46.688249443925486],[-71.266382323154943,46.688326522931334]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-015","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":1315.2,"dist_km":7.966,"marks_from_m":-682.5,"marks_to_m":682.5,"built_from_m":-632.7,"built_to_m":682.5,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":4.97,"lidar_slope_m_km":3.78,"lidar_max_slope_m_km":35.11,"notes":"Spans lower Beaurivage across the 0 km confluence onto Rivière Chaudière; downstream leader meets R2 upstream leader at vertex [325640, 5173760], ~40–80 m west of the Chaudière left bank near [325750, 5173760].","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.266382323154943,46.688326522931334],[-71.266383756715967,46.688326938724465],[-71.267077530917675,46.688754625882119],[-71.268879890889323,46.689983581038703],[-71.269202121272826,46.690284907987298],[-71.2693401155977,46.690533785715068],[-71.26947873018328,46.690709608080788],[-71.26995198500866,46.691110064642544],[-71.270258368584962,46.691416281910875],[-71.270569527632674,46.691939619679353],[-71.270881461189845,46.692316989898565],[-71.271593033380356,46.692789641423225],[-71.271771907377172,46.692840077857944],[-71.274175944756678,46.69279307034936],[-71.27467522258469,46.692765270561388],[-71.275012433804463,46.692809832956215],[-71.275970635460553,46.693133513220467],[-71.276375654258871,46.69324238746583],[-71.277051852097586,46.693515170333626],[-71.279213669949655,46.694921371575774],[-71.279235183036732,46.694964792437951]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-016","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":470.9,"dist_km":9.281,"marks_from_m":-235.5,"marks_to_m":235.5,"built_from_m":-235.5,"built_to_m":235.5,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.94,"lidar_slope_m_km":1.99,"lidar_max_slope_m_km":26.7,"notes":"On Rivière Chaudière; upstream leader meets preceding R1 leader at vertex [325640, 5173760] (~40–80 m west of Chaudière left bank near [325750, 5173760]); downstream leader meets following R1 at [325830, 5174200].","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.279235183036732,46.694964792437951],[-71.279260641606442,46.695016176551427],[-71.279263251210196,46.69530142129495],[-71.279110303456775,46.695794912296847],[-71.279123234628983,46.696082393280342],[-71.279184663144221,46.696318472775609],[-71.279187949606424,46.696817315648325],[-71.279109514816327,46.696903482292434],[-71.27746360426508,46.698108607104864],[-71.277289269307047,46.698347506757806],[-71.277261341748954,46.698482473522255],[-71.277270036976518,46.698689187304367]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-017","sheet":1,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":416.3,"dist_km":9.752,"marks_from_m":-208.2,"marks_to_m":208.2,"built_from_m":-208.2,"built_to_m":208.2,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.83,"lidar_slope_m_km":2.0,"lidar_max_slope_m_km":27.96,"notes":"On Rivière Chaudière from [325830, 5174200] down to the take-out at [325660, 5174610] just upstream of the railway bridge.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.277270036976518,46.698689187304367],[-71.27733396432204,46.700208877517511],[-71.277367102691883,46.700307952434059],[-71.278053278774365,46.700861314932183],[-71.278488063491736,46.701346519413754],[-71.279075374921916,46.701821089529439],[-71.279240258022227,46.701988811298875]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-018","sheet":1,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":436.9,"dist_km":10.168,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.82,"lidar_slope_m_km":1.88,"lidar_max_slope_m_km":24.6,"notes":"On Rivière Chaudière downstream of the recommended take-out, passing under the railway bridge.","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.280351056239994,46.703514608987703],[-71.280351813886014,46.703532593177897],[-71.280352571532774,46.703550577368041],[-71.280353329180244,46.703568561558107],[-71.280354086828453,46.703586545748109],[-71.280354844477387,46.703604529938048],[-71.280355602127045,46.703622514127922],[-71.280356359777443,46.703640498317732],[-71.280357117428551,46.703658482507464],[-71.280357875080398,46.703676466697139],[-71.28035863273297,46.703694450886736],[-71.280359390386252,46.703712435076284],[-71.280360148040288,46.703730419265753],[-71.280360905695034,46.703748403455165],[-71.280361663350519,46.703766387644507],[-71.280362421006728,46.703784371833784],[-71.280363178663649,46.70380235602299],[-71.280363936321322,46.703820340212133],[-71.280364693979706,46.703838324401211],[-71.280365451638815,46.703856308590218],[-71.280366209298663,46.703874292779155],[-71.280366966959235,46.703892276968041],[-71.280367724620532,46.70391026115685],[-71.280368482282555,46.703928245345594],[-71.280369239945315,46.703946229534274],[-71.280369997608787,46.703964213722891],[-71.280370755272997,46.703982197911444],[-71.280371512937919,46.704000182099911],[-71.280372270603593,46.704018166288321],[-71.280373028269977,46.704036150476675],[-71.280373785937087,46.704054134664958],[-71.280374543604935,46.704072118853176],[-71.280375301273494,46.704090103041324],[-71.280376058942807,46.704108087229407],[-71.280376816612829,46.704126071417413],[-71.280377574283577,46.704144055605369],[-71.280378331955049,46.70416203979326],[-71.28037908962726,46.704180023981081],[-71.28037984730021,46.704198008168824],[-71.280406747126847,46.704215471120577],[-71.280407504809901,46.704233455307865],[-71.28040826249368,46.704251439495096],[-71.280409020178197,46.704269423682256],[-71.280409777863426,46.704287407869337],[-71.280410535549393,46.704305392056376],[-71.280437435440348,46.704322854999468],[-71.280438193136447,46.704340839186052],[-71.280438950833258,46.704358823372552],[-71.280465850760336,46.704376286308182],[-71.280466608467265,46.704394270494227],[-71.280467366174932,46.704412254680207],[-71.280468123883324,46.704430238866117],[-71.28049502385592,46.704447701793889],[-71.28049578157443,46.704465685979351],[-71.280496539293679,46.704483670164741],[-71.280497297013653,46.704501654350061],[-71.280498054734352,46.704519638535317],[-71.280498812455775,46.704537622720508],[-71.280499570177923,46.704555606905629],[-71.280500327900796,46.704573591090686],[-71.280501085624408,46.704591575275685],[-71.280501843348731,46.7046095594606],[-71.280502601073806,46.704627543645465],[-71.280503358799578,46.704645527830266],[-71.280504116526103,46.704663512014982],[-71.280504874253339,46.704681496199647],[-71.280505631981313,46.704699480384235],[-71.280506389709998,46.704717464568766],[-71.280507147439437,46.704735448753233],[-71.280507905169586,46.704753432937629],[-71.280508662900459,46.704771417121954],[-71.280509420632072,46.704789401306222],[-71.280510178364395,46.704807385490412],[-71.280510936097471,46.704825369674552],[-71.280511693831258,46.704843353858607],[-71.28051245156577,46.704861338042605],[-71.28051320930102,46.704879322226539],[-71.280513967036995,46.704897306410402],[-71.280514724773681,46.704915290594208],[-71.280515482511106,46.704933274777936],[-71.28051624024927,46.704951258961607],[-71.28051699798813,46.704969243145207],[-71.280491613204219,46.704987748596579],[-71.280466228402986,46.705006254042573],[-71.280440843584415,46.705024759483194],[-71.280415458748493,46.70504326491843],[-71.280390073895248,46.705061770348273],[-71.280364689024651,46.705080275772737],[-71.280339304136731,46.705098781191815],[-71.280313919231475,46.705117286605507],[-71.28028853430888,46.70513579201382],[-71.280263149368935,46.705154297416755],[-71.28023776441168,46.705172802814296],[-71.280212379437074,46.705191308206466],[-71.280186994445131,46.705209813593243],[-71.280161609435865,46.705228318974648],[-71.280136224409247,46.705246824350667],[-71.280110839365292,46.7052653297213],[-71.280085454304015,46.705283835086547],[-71.280060069225399,46.705302340446416],[-71.280033926541435,46.705302861612374],[-71.280007783856746,46.705303382772357],[-71.279982398741993,46.705321888115549],[-71.279956256047186,46.705322409263935],[-71.279930113351639,46.705322930406332],[-71.279903970655369,46.705323451542768],[-71.279878585495112,46.705341956863663],[-71.279853200317504,46.705360462179165],[-71.279827815122559,46.705378967489288],[-71.279802429910276,46.705397472794019],[-71.279777044680657,46.705415978093363],[-71.279751659433714,46.70543448338735],[-71.279726274169434,46.70545298867593],[-71.279700888887817,46.705471493959138],[-71.279675503588848,46.705489999236953],[-71.279650118272542,46.705508504509389],[-71.279624732938927,46.705527009776453],[-71.279599347587961,46.705545515038125],[-71.279573962219658,46.705564020294403],[-71.279548576834017,46.70558252554531],[-71.279523191431025,46.705601030790838],[-71.27949780601071,46.705619536030973],[-71.279472420573057,46.705638041265729],[-71.279447035118082,46.705656546495092],[-71.279421649645755,46.705675051719091],[-71.279396264156091,46.705693556937689],[-71.27937087864909,46.705712062150916],[-71.279345493124765,46.705730567358749],[-71.279320107583089,46.70574907256119],[-71.279294722024076,46.705767577758266],[-71.279295479378888,46.705785561954585],[-71.279296236734424,46.705803546150825],[-71.279296994090686,46.705821530347009],[-71.279297751447672,46.705839514543122],[-71.279298508805383,46.705857498739157],[-71.279299266163818,46.705875482935141],[-71.279300023523007,46.705893467131062],[-71.279300780882892,46.705911451326905],[-71.279301538243516,46.705929435522691],[-71.279302295604865,46.705947419718406],[-71.279303052966952,46.705965403914057],[-71.27930381032975,46.705983388109637],[-71.279304567693273,46.706001372305153],[-71.279305325057535,46.706019356500605],[-71.279306082422522,46.706037340696],[-71.279306839788219,46.706055324891317],[-71.27930759715467,46.70607330908657],[-71.279308354521831,46.706091293281752],[-71.279309111889717,46.706109277476877],[-71.279309869258341,46.706127261671917],[-71.279310626627691,46.706145245866907],[-71.279311383997765,46.706163230061833],[-71.279312141368564,46.706181214256688],[-71.279312898740102,46.706199198451479],[-71.27931365611235,46.706217182646192],[-71.279314413485324,46.706235166840855],[-71.279315170859036,46.70625315103544],[-71.279315928233473,46.706271135229969],[-71.279316685608634,46.706289119424426],[-71.279317442984535,46.706307103618812],[-71.279318200361146,46.706325087813141],[-71.279318957738496,46.706343072007392],[-71.279319715116557,46.706361056201587],[-71.279320472495357,46.70637904039571],[-71.279321229874881,46.706397024589783],[-71.27932198725513,46.706415008783772],[-71.279322744636119,46.706432992977696],[-71.279323502017817,46.706450977171563],[-71.279324259400255,46.70646896136536],[-71.279325016783417,46.706486945559092],[-71.279325774167305,46.706504929752747],[-71.279326531551916,46.706522913946337],[-71.279327288937253,46.706540898139878],[-71.279328046323329,46.70655888233334],[-71.279328803710115,46.706576866526738],[-71.27932956109764,46.706594850720073],[-71.27933031848589,46.706612834913336],[-71.279331075874879,46.706630819106529],[-71.279331833264578,46.706648803299657],[-71.279332590655002,46.706666787492729],[-71.279333348046165,46.706684771685723],[-71.279334105438039,46.706702755878659],[-71.279334862830652,46.706720740071532],[-71.279335620224003,46.706738724264341],[-71.279336377618066,46.706756708457071],[-71.279337135012867,46.706774692649738],[-71.279337892408378,46.706792676842348],[-71.279338649804615,46.706810661034879],[-71.27933940720159,46.706828645227354],[-71.27934016459929,46.706846629419751],[-71.279340921997729,46.70686461361209],[-71.279341679396879,46.706882597804359],[-71.279342436796767,46.706900581996571],[-71.279343194197367,46.706918566188712],[-71.279343951598705,46.706936550380775],[-71.279344709000767,46.706954534572787],[-71.279345466403555,46.706972518764729],[-71.279346223807082,46.706990502956593],[-71.279346981211319,46.707008487148414],[-71.279347738616309,46.707026471340164]]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-beaurivage-basse-andre-faubert-2022","author":"André Faubert","year":"2022","source_url":"https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022","survey_flow":"Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)","id":"R01-019","sheet":1,"grade":"C","grade_raw":"Chute Chaudière","labelled_length_m":null,"geom_length_m":56.6,"dist_km":10.168,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"guide_point_stub","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":6.7,"lidar_slope_m_km":118.5,"lidar_max_slope_m_km":264.98,"notes":"Major waterfall/dam crest (~35 m) across Rivière Chaudière downstream of the take-out; crisp black line across river channel from [325520, 5175950] to [325690, 5175990].","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-71.281736647595622,46.714349541673784],[-71.282274759349846,46.7146987905356]]}}
-]
+  "type": "FeatureCollection",
+  "name": "rapids",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-001",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 403.4,
+        "dist_km": 2.613,
+        "marks_center_km": 2.8146,
+        "marks_from_m": -201.7,
+        "marks_to_m": 201.7,
+        "built_from_m": -201.7,
+        "built_to_m": 201.7,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.18,
+        "lidar_slope_m_km": 0.45,
+        "lidar_max_slope_m_km": 18.15,
+        "notes": "Swift section between 6 km and 5 km; bracketed by two leader lines.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.28964817100666,
+            46.65625482564336
+          ],
+          [
+            -71.28959222378238,
+            46.6564424235801
+          ],
+          [
+            -71.28928599051795,
+            46.65675129885369
+          ],
+          [
+            -71.28901648316143,
+            46.65714307292152
+          ],
+          [
+            -71.28890606758179,
+            46.6573986906372
+          ],
+          [
+            -71.28875989709991,
+            46.657644939595066
+          ],
+          [
+            -71.28861663817581,
+            46.657820813996985
+          ],
+          [
+            -71.28840129252572,
+            46.65826235020348
+          ],
+          [
+            -71.28804603156865,
+            46.658809500161716
+          ],
+          [
+            -71.28783326362961,
+            46.659038299299965
+          ],
+          [
+            -71.28767297234002,
+            46.65935198718261
+          ],
+          [
+            -71.28749280507814,
+            46.659541252625814
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-002",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 320.4,
+        "dist_km": 3.632,
+        "marks_center_km": 3.7921,
+        "marks_from_m": -160.2,
+        "marks_to_m": 160.2,
+        "built_from_m": -160.2,
+        "built_to_m": 160.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.48,
+        "lidar_slope_m_km": 1.51,
+        "lidar_max_slope_m_km": 12.52,
+        "notes": "Bracketed by two leader lines upstream of 4 km.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.2813865424654,
+            46.66288369286312
+          ],
+          [
+            -71.28043986619002,
+            46.663056707254505
+          ],
+          [
+            -71.28009320390264,
+            46.66309320989355
+          ],
+          [
+            -71.27972966490582,
+            46.66309660249369
+          ],
+          [
+            -71.27940186772206,
+            46.663035357167345
+          ],
+          [
+            -71.278917392163,
+            46.66310333150448
+          ],
+          [
+            -71.27879017740591,
+            46.663151752513826
+          ],
+          [
+            -71.27849698095221,
+            46.663351549065375
+          ],
+          [
+            -71.27821655487533,
+            46.66348972005403
+          ],
+          [
+            -71.27761606616119,
+            46.6637052259547
+          ],
+          [
+            -71.27754200331208,
+            46.66372294993389
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-003",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV-R1",
+        "grade_raw": "EV-R1",
+        "labelled_length_m": null,
+        "geom_length_m": 843.6,
+        "dist_km": 4.303,
+        "marks_center_km": 4.7244,
+        "marks_from_m": -421.8,
+        "marks_to_m": 421.8,
+        "built_from_m": -421.8,
+        "built_to_m": 421.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.16,
+        "lidar_slope_m_km": 1.38,
+        "lidar_max_slope_m_km": 19.9,
+        "notes": "Upstream leader meets 4 km marker at [326100, 5170350]; downstream leader hits bend at [326830, 5170740].",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.27304894232041,
+            46.664027890693234
+          ],
+          [
+            -71.2727533262749,
+            46.66408104343402
+          ],
+          [
+            -71.2723461409047,
+            46.66410586900801
+          ],
+          [
+            -71.27178142070967,
+            46.66421763728897
+          ],
+          [
+            -71.27096194596812,
+            46.66442194299304
+          ],
+          [
+            -71.27025919595894,
+            46.664642966231256
+          ],
+          [
+            -71.26958167410632,
+            46.66490272831835
+          ],
+          [
+            -71.26879608375465,
+            46.665402828582444
+          ],
+          [
+            -71.2684934194122,
+            46.665506887349245
+          ],
+          [
+            -71.26813012312617,
+            46.66568035903573
+          ],
+          [
+            -71.26750816173262,
+            46.66586294467229
+          ],
+          [
+            -71.26695072679298,
+            46.666063354999366
+          ],
+          [
+            -71.26652803078947,
+            46.66614562901729
+          ],
+          [
+            -71.26614637199982,
+            46.66629091573676
+          ],
+          [
+            -71.26582984535094,
+            46.66645495628888
+          ],
+          [
+            -71.26568769274225,
+            46.66648045661941
+          ],
+          [
+            -71.26530061969352,
+            46.666464869732074
+          ],
+          [
+            -71.26522615834078,
+            46.66648374699382
+          ],
+          [
+            -71.26470720098199,
+            46.66682414284902
+          ],
+          [
+            -71.26443490948404,
+            46.66697485499155
+          ],
+          [
+            -71.26345150553841,
+            46.66744272514939
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-004",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 251.5,
+        "dist_km": 5.483,
+        "marks_center_km": 5.6092,
+        "marks_from_m": -125.8,
+        "marks_to_m": 125.8,
+        "built_from_m": -125.8,
+        "built_to_m": 125.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.31,
+        "lidar_slope_m_km": 1.23,
+        "lidar_max_slope_m_km": 9.3,
+        "notes": "Downstream leader shares river vertex at [327070, 5171200] with next EV upstream leader.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26156699458183,
+            46.66977971949266
+          ],
+          [
+            -71.26129209711523,
+            46.670521700481565
+          ],
+          [
+            -71.26131761161533,
+            46.67113314392245
+          ],
+          [
+            -71.26137974941709,
+            46.67136898263764
+          ],
+          [
+            -71.26138225627025,
+            46.67201471119505
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-005",
+        "sheet": 1,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 293.5,
+        "dist_km": 5.735,
+        "marks_center_km": 5.8817,
+        "marks_from_m": -146.8,
+        "marks_to_m": 146.8,
+        "built_from_m": -146.8,
+        "built_to_m": 146.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.98,
+        "lidar_slope_m_km": 3.34,
+        "lidar_max_slope_m_km": 13.33,
+        "notes": "Upstream leader meets preceding R1 at [327070, 5171200]; downstream leader hits river just below N 5171500.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26138225627025,
+            46.67201471119505
+          ],
+          [
+            -71.2613834821609,
+            46.67233045015239
+          ],
+          [
+            -71.26116833495236,
+            46.67277206365148
+          ],
+          [
+            -71.26095159378187,
+            46.67310653852931
+          ],
+          [
+            -71.26037273742013,
+            46.67391523671747
+          ],
+          [
+            -71.26018649722265,
+            46.67411541554413
+          ],
+          [
+            -71.26004613020515,
+            46.67445568772295
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-006",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 171.6,
+        "dist_km": 6.069,
+        "marks_center_km": 6.3346,
+        "marks_from_m": -265.6,
+        "marks_to_m": 265.6,
+        "built_from_m": -265.6,
+        "built_to_m": -94.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.87,
+        "lidar_slope_m_km": 5.06,
+        "lidar_max_slope_m_km": 28.84,
+        "notes": "Spans from [327140, 5171510] to immediately upstream of K-4m bar at [326960, 5171940], encompassing the S3 ledge and 2 km marker.",
+        "flags": "split_around_nested",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.25996571125441,
+            46.67481454813841
+          ],
+          [
+            -71.25995735183805,
+            46.674873525427515
+          ],
+          [
+            -71.25997532638904,
+            46.67515751901235
+          ],
+          [
+            -71.26008132627112,
+            46.675305826564085
+          ],
+          [
+            -71.2606493336883,
+            46.67571345692004
+          ],
+          [
+            -71.26085076415505,
+            46.67590470857991
+          ],
+          [
+            -71.26097907182519,
+            46.67595302548521
+          ],
+          [
+            -71.26117263375725,
+            46.675960548927414
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-007",
+        "sheet": 1,
+        "name": "",
+        "grade": "S3",
+        "grade_raw": "S3",
+        "labelled_length_m": null,
+        "geom_length_m": 79.9,
+        "dist_km": 6.241,
+        "marks_center_km": 6.2806,
+        "marks_from_m": -40.0,
+        "marks_to_m": 40.0,
+        "built_from_m": -40.0,
+        "built_to_m": 40.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.18,
+        "lidar_slope_m_km": 14.81,
+        "lidar_max_slope_m_km": 34.76,
+        "notes": "Ledge inside the R2 stretch near 2 km; two parallel cross-river black bars drawn on the water at [327060, 5171650] and [327030, 5171700], with bent leader from 'S3' pointing to the upper bar.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26117263375725,
+            46.675960548927414
+          ],
+          [
+            -71.26123204628871,
+            46.675962858131086
+          ],
+          [
+            -71.26160056783857,
+            46.67603939441442
+          ],
+          [
+            -71.2617723210778,
+            46.67613939902178
+          ],
+          [
+            -71.26191848961534,
+            46.67637725904666
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-006b",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 279.6,
+        "dist_km": 6.321,
+        "marks_center_km": 6.3346,
+        "marks_from_m": -265.6,
+        "marks_to_m": 265.6,
+        "built_from_m": -14.0,
+        "built_to_m": 265.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 3.01,
+        "lidar_slope_m_km": 10.76,
+        "lidar_max_slope_m_km": 38.95,
+        "notes": "Spans from [327140, 5171510] to immediately upstream of K-4m bar at [326960, 5171940], encompassing the S3 ledge and 2 km marker.",
+        "flags": "split_around_nested",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26191848961534,
+            46.67637725904666
+          ],
+          [
+            -71.26237402883223,
+            46.67671029826655
+          ],
+          [
+            -71.26271913764438,
+            46.677077411364166
+          ],
+          [
+            -71.26276366639426,
+            46.67717296377428
+          ],
+          [
+            -71.2627571548171,
+            46.677311694345185
+          ],
+          [
+            -71.26258457468826,
+            46.677479885752966
+          ],
+          [
+            -71.262548478903,
+            46.677577141908586
+          ],
+          [
+            -71.26261349718033,
+            46.67792138692536
+          ],
+          [
+            -71.26262960532,
+            46.67831598135016
+          ],
+          [
+            -71.26260606538563,
+            46.6783809562291
+          ],
+          [
+            -71.26245989965973,
+            46.67855607391119
+          ],
+          [
+            -71.2624386262871,
+            46.67861883383423
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-008",
+        "sheet": 1,
+        "name": "",
+        "grade": "K",
+        "grade_raw": "K-4m",
+        "labelled_length_m": null,
+        "geom_length_m": 60.0,
+        "dist_km": 6.625,
+        "marks_center_km": 6.6249,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 60.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 30.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.78,
+        "lidar_slope_m_km": 46.37,
+        "lidar_max_slope_m_km": 82.32,
+        "notes": "4 m drop height (narrative fiche technique lists K-5m and Portage: 1); thick black cross-river crest bar at Moulin Gosselin; boxed warning 'Danger cordelle à gauche' beside label.",
+        "flags": "placed_by_hand",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.2624757239956,
+            46.67882233489387
+          ],
+          [
+            -71.2626524612709,
+            46.67895213147314
+          ],
+          [
+            -71.26271615982039,
+            46.67911249676302
+          ],
+          [
+            -71.26291755575494,
+            46.67925053233005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-009",
+        "sheet": 1,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 84.5,
+        "dist_km": 6.685,
+        "marks_center_km": 6.7232,
+        "marks_from_m": -46.3,
+        "marks_to_m": 46.3,
+        "built_from_m": -38.3,
+        "built_to_m": 46.3,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.56,
+        "lidar_slope_m_km": 30.22,
+        "lidar_max_slope_m_km": 46.89,
+        "notes": "Immediately downstream of K-4m cascade at Moulin Gosselin; downstream leader meets next R2 upstream leader at [326910, 5172095].",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26291755575494,
+            46.67925053233005
+          ],
+          [
+            -71.26292534079946,
+            46.67925586813125
+          ],
+          [
+            -71.26305790410971,
+            46.67946509223472
+          ],
+          [
+            -71.26357962217018,
+            46.67979769510107
+          ],
+          [
+            -71.26360864680683,
+            46.67982683785712
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-010",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 108.1,
+        "dist_km": 6.783,
+        "marks_center_km": 6.8374,
+        "marks_from_m": -54.0,
+        "marks_to_m": 54.0,
+        "built_from_m": -54.0,
+        "built_to_m": 54.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.81,
+        "lidar_slope_m_km": 7.52,
+        "lidar_max_slope_m_km": 16.53,
+        "notes": "Short rapid between the two R3 drops downstream of Moulin Gosselin.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26371079050278,
+            46.67992939692381
+          ],
+          [
+            -71.263716202849,
+            46.67993483126578
+          ],
+          [
+            -71.26390811338514,
+            46.68002863463025
+          ],
+          [
+            -71.26403223499554,
+            46.680136060185134
+          ],
+          [
+            -71.26431649046201,
+            46.68059481649893
+          ],
+          [
+            -71.26432677608928,
+            46.68076239907625
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-011",
+        "sheet": 1,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 79.3,
+        "dist_km": 6.912,
+        "marks_center_km": 6.9512,
+        "marks_from_m": -39.6,
+        "marks_to_m": 39.6,
+        "built_from_m": -39.6,
+        "built_to_m": 39.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.39,
+        "lidar_slope_m_km": 17.52,
+        "lidar_max_slope_m_km": 35.47,
+        "notes": "Boxed note 'Vagues à surf' immediately right of label; ends at the sharp westward bend where 'plage à eau basse' is marked.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26433788237323,
+            46.68094335099696
+          ],
+          [
+            -71.2643669635515,
+            46.68141715589982
+          ],
+          [
+            -71.2645030765662,
+            46.681636789571726
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-012",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 416.4,
+        "dist_km": 7.004,
+        "marks_center_km": 7.2126,
+        "marks_from_m": -208.2,
+        "marks_to_m": 208.2,
+        "built_from_m": -208.2,
+        "built_to_m": 208.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.72,
+        "lidar_slope_m_km": 6.53,
+        "lidar_max_slope_m_km": 36.33,
+        "notes": "Follows the sharp westward-then-northward meander bend; upstream leader routes around the south side of the bend via elbow [326510, 5172250] to [326810, 5172280]; downstream leader meets next R1 at [326660, 5172515].",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26459088444177,
+            46.681738818793406
+          ],
+          [
+            -71.2646360201748,
+            46.68175959920781
+          ],
+          [
+            -71.26482633926852,
+            46.6817875918606
+          ],
+          [
+            -71.2650368632284,
+            46.681914512435135
+          ],
+          [
+            -71.2652684815766,
+            46.68196297443589
+          ],
+          [
+            -71.26598577773525,
+            46.681974417281744
+          ],
+          [
+            -71.26660132995274,
+            46.6819442201106
+          ],
+          [
+            -71.2669304230492,
+            46.68200334302894
+          ],
+          [
+            -71.26713044751686,
+            46.682015495650504
+          ],
+          [
+            -71.26729038998374,
+            46.682092137659815
+          ],
+          [
+            -71.26749025110209,
+            46.68232191771233
+          ],
+          [
+            -71.26752160286073,
+            46.68242153810452
+          ],
+          [
+            -71.26751286925561,
+            46.68256153849304
+          ],
+          [
+            -71.2672380463958,
+            46.682916372544675
+          ],
+          [
+            -71.2670227593931,
+            46.68310894976488
+          ],
+          [
+            -71.26655992261432,
+            46.683450075022115
+          ],
+          [
+            -71.26645253844639,
+            46.68360198469956
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-013",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 369.0,
+        "dist_km": 7.424,
+        "marks_center_km": 7.6088,
+        "marks_from_m": -184.5,
+        "marks_to_m": 184.5,
+        "built_from_m": -184.5,
+        "built_to_m": 184.5,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.45,
+        "lidar_slope_m_km": 6.63,
+        "lidar_max_slope_m_km": 15.29,
+        "notes": "Shares upstream vertex [326660, 5172520] with preceding R2 and downstream vertex [326735, 5172860] with following R3.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26643263189263,
+            46.68363014515615
+          ],
+          [
+            -71.26617891218862,
+            46.68384822105499
+          ],
+          [
+            -71.26609137447814,
+            46.684287719915496
+          ],
+          [
+            -71.26600237166912,
+            46.684477826461546
+          ],
+          [
+            -71.26590889217292,
+            46.68491576833314
+          ],
+          [
+            -71.26583953939384,
+            46.685075453104375
+          ],
+          [
+            -71.26573226578014,
+            46.68590107930206
+          ],
+          [
+            -71.2657408049609,
+            46.68611675362828
+          ],
+          [
+            -71.26581200951964,
+            46.686568391028146
+          ],
+          [
+            -71.26582408258344,
+            46.68685697875877
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-014",
+        "sheet": 1,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 70.0,
+        "dist_km": 7.904,
+        "marks_center_km": 7.8536,
+        "marks_from_m": -60.3,
+        "marks_to_m": 60.3,
+        "built_from_m": 50.0,
+        "built_to_m": 120.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 85.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.82,
+        "lidar_slope_m_km": 11.71,
+        "lidar_max_slope_m_km": 32.02,
+        "notes": "Short R3 on lower Beaurivage ~500 m upstream of the Chaudière confluence; shares upstream vertex with R1 and downstream vertex [326735, 5172985] with following R1.",
+        "flags": "placed_by_hand",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26599563765915,
+            46.687841887702575
+          ],
+          [
+            -71.2660029812801,
+            46.68812823927964
+          ],
+          [
+            -71.26610510532502,
+            46.688241993934334
+          ],
+          [
+            -71.26638020583931,
+            46.688331980894816
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-015",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 1325.4,
+        "dist_km": 7.974,
+        "marks_center_km": 8.6114,
+        "marks_from_m": -687.6,
+        "marks_to_m": 687.6,
+        "built_from_m": -637.8,
+        "built_to_m": 687.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 4.99,
+        "lidar_slope_m_km": 3.77,
+        "lidar_max_slope_m_km": 38.72,
+        "notes": "Spans lower Beaurivage across the 0 km confluence onto Rivière Chaudière; downstream leader meets R2 upstream leader at vertex [325640, 5173760], ~40–80 m west of the Chaudière left bank near [325750, 5173760].",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.26638020583931,
+            46.688331980894816
+          ],
+          [
+            -71.2664096648075,
+            46.68834161703513
+          ],
+          [
+            -71.26690577517621,
+            46.68865944011737
+          ],
+          [
+            -71.26726285919408,
+            46.688854862392475
+          ],
+          [
+            -71.26751069834465,
+            46.68892289226502
+          ],
+          [
+            -71.26761180143947,
+            46.68910053808323
+          ],
+          [
+            -71.26888040727904,
+            46.68998422501258
+          ],
+          [
+            -71.2691066599648,
+            46.69024230153484
+          ],
+          [
+            -71.26923501899688,
+            46.690348423775426
+          ],
+          [
+            -71.26947956685764,
+            46.69071015153148
+          ],
+          [
+            -71.26995244831639,
+            46.69111072227826
+          ],
+          [
+            -71.27027698189494,
+            46.69144777063594
+          ],
+          [
+            -71.2705698809176,
+            46.69194030936212
+          ],
+          [
+            -71.27088229393013,
+            46.6923175307576
+          ],
+          [
+            -71.27159386478691,
+            46.692790181401236
+          ],
+          [
+            -71.27177298751933,
+            46.692840167681744
+          ],
+          [
+            -71.27417708267727,
+            46.692793047722255
+          ],
+          [
+            -71.27467635952905,
+            46.692765247948735
+          ],
+          [
+            -71.27501344625227,
+            46.69281003411204
+          ],
+          [
+            -71.27575172992734,
+            46.69306402299065
+          ],
+          [
+            -71.27646332204544,
+            46.69327282967226
+          ],
+          [
+            -71.27705279881937,
+            46.69351548210268
+          ],
+          [
+            -71.27925585529755,
+            46.69494557060542
+          ],
+          [
+            -71.27929626216324,
+            46.69501256653779
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-016",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 481.5,
+        "dist_km": 9.299,
+        "marks_center_km": 9.5398,
+        "marks_from_m": -240.8,
+        "marks_to_m": 240.8,
+        "built_from_m": -240.8,
+        "built_to_m": 240.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.91,
+        "lidar_slope_m_km": 1.9,
+        "lidar_max_slope_m_km": 33.14,
+        "notes": "On Rivière Chaudière; upstream leader meets preceding R1 leader at vertex [325640, 5173760] (~40–80 m west of Chaudière left bank near [325750, 5173760]); downstream leader meets following R1 at [325830, 5174200].",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.27929626216324,
+            46.69501256653779
+          ],
+          [
+            -71.27931143250285,
+            46.695037719419076
+          ],
+          [
+            -71.27934607211442,
+            46.69539136806463
+          ],
+          [
+            -71.27954347702865,
+            46.695562833226646
+          ],
+          [
+            -71.27921294926043,
+            46.69577150709849
+          ],
+          [
+            -71.2791480465977,
+            46.69586121759274
+          ],
+          [
+            -71.27918794528226,
+            46.69681732606329
+          ],
+          [
+            -71.27910950336477,
+            46.69690349064148
+          ],
+          [
+            -71.27746359762457,
+            46.69810861366123
+          ],
+          [
+            -71.27728926638488,
+            46.69834751375722
+          ],
+          [
+            -71.27726134206792,
+            46.69848248110515
+          ],
+          [
+            -71.27727003697652,
+            46.69868918730437
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-017",
+        "sheet": 1,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 416.3,
+        "dist_km": 9.781,
+        "marks_center_km": 9.9887,
+        "marks_from_m": -208.2,
+        "marks_to_m": 208.2,
+        "built_from_m": -208.2,
+        "built_to_m": 208.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.83,
+        "lidar_slope_m_km": 2.0,
+        "lidar_max_slope_m_km": 27.96,
+        "notes": "On Rivière Chaudière from [325830, 5174200] down to the take-out at [325660, 5174610] just upstream of the railway bridge.",
+        "flags": "",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.27727003697652,
+            46.69868918730437
+          ],
+          [
+            -71.27733396450553,
+            46.70020888187937
+          ],
+          [
+            -71.27736710452959,
+            46.70030795608151
+          ],
+          [
+            -71.27805328168404,
+            46.70086131682133
+          ],
+          [
+            -71.27848806519499,
+            46.701346520519586
+          ],
+          [
+            -71.27907537529322,
+            46.701821089822715
+          ],
+          [
+            -71.27924025802223,
+            46.701988811298875
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-018",
+        "sheet": 1,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 329.1,
+        "dist_km": 10.197,
+        "marks_center_km": 10.1968,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "side_channel",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.01,
+        "lidar_slope_m_km": 3.07,
+        "lidar_max_slope_m_km": 27.52,
+        "notes": "On Rivière Chaudière downstream of the recommended take-out, passing under the railway bridge.",
+        "flags": "placed_by_hand;side_channel",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.27966608930149,
+            46.702160317312185
+          ],
+          [
+            -71.27966684668425,
+            46.70217830151524
+          ],
+          [
+            -71.27966760406773,
+            46.70219628571822
+          ],
+          [
+            -71.27966836145194,
+            46.70221426992114
+          ],
+          [
+            -71.27966911883688,
+            46.702232254124
+          ],
+          [
+            -71.27966987622253,
+            46.702250238326776
+          ],
+          [
+            -71.27967063360893,
+            46.7022682225295
+          ],
+          [
+            -71.27967139099604,
+            46.702286206732154
+          ],
+          [
+            -71.27967214838388,
+            46.70230419093473
+          ],
+          [
+            -71.27967290577247,
+            46.702322175137255
+          ],
+          [
+            -71.27967366316176,
+            46.702340159339705
+          ],
+          [
+            -71.27967442055179,
+            46.70235814354209
+          ],
+          [
+            -71.27967517794254,
+            46.702376127744415
+          ],
+          [
+            -71.27967593533401,
+            46.70239411194667
+          ],
+          [
+            -71.27967669272621,
+            46.702412096148855
+          ],
+          [
+            -71.27967745011917,
+            46.70243008035097
+          ],
+          [
+            -71.27967820751282,
+            46.70244806455303
+          ],
+          [
+            -71.2796789649072,
+            46.70246604875502
+          ],
+          [
+            -71.27967972230232,
+            46.702484032956946
+          ],
+          [
+            -71.27968047969817,
+            46.70250201715881
+          ],
+          [
+            -71.27968123709474,
+            46.70252000136059
+          ],
+          [
+            -71.27968199449202,
+            46.70253798556233
+          ],
+          [
+            -71.27968275189005,
+            46.702555969763985
+          ],
+          [
+            -71.2796835092888,
+            46.70257395396556
+          ],
+          [
+            -71.27968426668828,
+            46.702591938167096
+          ],
+          [
+            -71.27968502408848,
+            46.70260992236855
+          ],
+          [
+            -71.27968578148942,
+            46.70262790656995
+          ],
+          [
+            -71.27968653889107,
+            46.70264589077127
+          ],
+          [
+            -71.27968729629346,
+            46.70266387497254
+          ],
+          [
+            -71.27968805369656,
+            46.70268185917373
+          ],
+          [
+            -71.2796888111004,
+            46.70269984337485
+          ],
+          [
+            -71.27968956850498,
+            46.702717827575924
+          ],
+          [
+            -71.27969032591027,
+            46.70273581177692
+          ],
+          [
+            -71.2796910833163,
+            46.70275379597785
+          ],
+          [
+            -71.27969184072303,
+            46.70277178017872
+          ],
+          [
+            -71.27969259813051,
+            46.70278976437951
+          ],
+          [
+            -71.2796933555387,
+            46.702807748580234
+          ],
+          [
+            -71.27969411294764,
+            46.7028257327809
+          ],
+          [
+            -71.27969487035729,
+            46.702843716981505
+          ],
+          [
+            -71.27969562776768,
+            46.70286170118204
+          ],
+          [
+            -71.27969638517878,
+            46.702879685382506
+          ],
+          [
+            -71.27969714259062,
+            46.7028976695829
+          ],
+          [
+            -71.2797240415409,
+            46.702915132714296
+          ],
+          [
+            -71.27972479896286,
+            46.70293311691424
+          ],
+          [
+            -71.27972555638554,
+            46.70295110111411
+          ],
+          [
+            -71.27972631380896,
+            46.70296908531392
+          ],
+          [
+            -71.2797270712331,
+            46.70298706951366
+          ],
+          [
+            -71.27975397023829,
+            46.70300453263679
+          ],
+          [
+            -71.27975472767255,
+            46.70302251683607
+          ],
+          [
+            -71.27975548510754,
+            46.7030405010353
+          ],
+          [
+            -71.27975624254326,
+            46.70305848523446
+          ],
+          [
+            -71.2797569999797,
+            46.70307646943354
+          ],
+          [
+            -71.27975775741686,
+            46.70309445363255
+          ],
+          [
+            -71.27975851485476,
+            46.703112437831514
+          ],
+          [
+            -71.27975927229338,
+            46.7031304220304
+          ],
+          [
+            -71.27978617138167,
+            46.7031478851441
+          ],
+          [
+            -71.2797869288304,
+            46.70316586934253
+          ],
+          [
+            -71.27978768627987,
+            46.70318385354089
+          ],
+          [
+            -71.27978844373008,
+            46.70320183773919
+          ],
+          [
+            -71.279789201181,
+            46.70321982193743
+          ],
+          [
+            -71.27978995863265,
+            46.70323780613559
+          ],
+          [
+            -71.27981685778525,
+            46.70325526924065
+          ],
+          [
+            -71.27984375695517,
+            46.70327273233902
+          ],
+          [
+            -71.27987065614244,
+            46.703290195430725
+          ],
+          [
+            -71.27989755534703,
+            46.703307658515726
+          ],
+          [
+            -71.27992445456898,
+            46.70332512159405
+          ],
+          [
+            -71.27995135380824,
+            46.703342584665684
+          ],
+          [
+            -71.27997825306485,
+            46.70336004773064
+          ],
+          [
+            -71.28000515233879,
+            46.70337751078891
+          ],
+          [
+            -71.28003205163004,
+            46.703394973840496
+          ],
+          [
+            -71.28005895093865,
+            46.70341243688539
+          ],
+          [
+            -71.2800858502646,
+            46.70342989992359
+          ],
+          [
+            -71.28011274960788,
+            46.70344736295513
+          ],
+          [
+            -71.28013964896847,
+            46.703464825979964
+          ],
+          [
+            -71.28016654834641,
+            46.70348228899813
+          ],
+          [
+            -71.2801934477417,
+            46.703499752009606
+          ],
+          [
+            -71.28022034715431,
+            46.70351721501439
+          ],
+          [
+            -71.28024724658427,
+            46.70353467801249
+          ],
+          [
+            -71.28027414603154,
+            46.70355214100391
+          ],
+          [
+            -71.28027490365302,
+            46.70357012519495
+          ],
+          [
+            -71.28027566127521,
+            46.70358810938594
+          ],
+          [
+            -71.28027641889815,
+            46.703606093576845
+          ],
+          [
+            -71.2802771765218,
+            46.7036240777677
+          ],
+          [
+            -71.2802779341462,
+            46.70364206195847
+          ],
+          [
+            -71.28027869177131,
+            46.703660046149196
+          ],
+          [
+            -71.28027944939716,
+            46.703678030339844
+          ],
+          [
+            -71.28028020702372,
+            46.70369601453043
+          ],
+          [
+            -71.28028096465101,
+            46.70371399872094
+          ],
+          [
+            -71.28028172227903,
+            46.70373198291139
+          ],
+          [
+            -71.2802824799078,
+            46.70374996710177
+          ],
+          [
+            -71.28028323753726,
+            46.70376795129211
+          ],
+          [
+            -71.28028399516747,
+            46.70378593548236
+          ],
+          [
+            -71.2802847527984,
+            46.70380391967253
+          ],
+          [
+            -71.28028551043006,
+            46.70382190386265
+          ],
+          [
+            -71.28028626806244,
+            46.703839888052705
+          ],
+          [
+            -71.28028702569556,
+            46.70385787224269
+          ],
+          [
+            -71.2802877833294,
+            46.703875856432624
+          ],
+          [
+            -71.28028854096397,
+            46.70389384062248
+          ],
+          [
+            -71.28028929859926,
+            46.70391182481226
+          ],
+          [
+            -71.28029005623529,
+            46.70392980900198
+          ],
+          [
+            -71.28029081387203,
+            46.70394779319164
+          ],
+          [
+            -71.28031771354333,
+            46.70396525616775
+          ],
+          [
+            -71.2803184711902,
+            46.70398324035693
+          ],
+          [
+            -71.2803192288378,
+            46.70400122454607
+          ],
+          [
+            -71.28031998648613,
+            46.70401920873515
+          ],
+          [
+            -71.28034688620293,
+            46.7040366717034
+          ],
+          [
+            -71.28034764386139,
+            46.704054655892
+          ],
+          [
+            -71.28034840152056,
+            46.70407264008053
+          ],
+          [
+            -71.28034915918046,
+            46.70409062426901
+          ],
+          [
+            -71.2803760589428,
+            46.70410808722941
+          ],
+          [
+            -71.28037681661283,
+            46.70412607141741
+          ],
+          [
+            -71.28037757428358,
+            46.70414405560537
+          ],
+          [
+            -71.28037833195505,
+            46.70416203979326
+          ],
+          [
+            -71.28037908962726,
+            46.70418002398108
+          ],
+          [
+            -71.28037984730021,
+            46.704198008168824
+          ],
+          [
+            -71.28040674712685,
+            46.70421547112058
+          ],
+          [
+            -71.2804075048099,
+            46.704233455307865
+          ],
+          [
+            -71.28040826249368,
+            46.704251439495096
+          ],
+          [
+            -71.2804090201782,
+            46.704269423682256
+          ],
+          [
+            -71.28040977786343,
+            46.70428740786934
+          ],
+          [
+            -71.2804105355494,
+            46.704305392056376
+          ],
+          [
+            -71.28043743544035,
+            46.70432285499947
+          ],
+          [
+            -71.28043819313645,
+            46.70434083918605
+          ],
+          [
+            -71.28043895083326,
+            46.70435882337255
+          ],
+          [
+            -71.28046585076034,
+            46.70437628630818
+          ],
+          [
+            -71.28046660846726,
+            46.70439427049423
+          ],
+          [
+            -71.28046736617493,
+            46.70441225468021
+          ],
+          [
+            -71.28046812388332,
+            46.70443023886612
+          ],
+          [
+            -71.28049502385592,
+            46.70444770179389
+          ],
+          [
+            -71.28049578157443,
+            46.70446568597935
+          ],
+          [
+            -71.28049653929368,
+            46.70448367016474
+          ],
+          [
+            -71.28049729701365,
+            46.70450165435006
+          ],
+          [
+            -71.28052419703177,
+            46.704519117269975
+          ],
+          [
+            -71.28052495476186,
+            46.70453710145484
+          ],
+          [
+            -71.28052571249268,
+            46.70455508563963
+          ],
+          [
+            -71.28052647022422,
+            46.70457306982436
+          ],
+          [
+            -71.28055337028786,
+            46.70459053273641
+          ],
+          [
+            -71.28055412802954,
+            46.70460851692069
+          ],
+          [
+            -71.28055488577193,
+            46.7046265011049
+          ],
+          [
+            -71.2805817858717,
+            46.70464396400948
+          ],
+          [
+            -71.28060868598881,
+            46.70466142690737
+          ],
+          [
+            -71.28063558612324,
+            46.704678889798586
+          ],
+          [
+            -71.280662486275,
+            46.7046963526831
+          ],
+          [
+            -71.28068938644412,
+            46.70471381556095
+          ],
+          [
+            -71.28071628663056,
+            46.704731278432114
+          ],
+          [
+            -71.28074318683434,
+            46.70474874129657
+          ],
+          [
+            -71.28077008705547,
+            46.70476620415435
+          ],
+          [
+            -71.28079698729391,
+            46.70478366700545
+          ],
+          [
+            -71.2808238875497,
+            46.70480112984987
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-beaurivage-basse-andre-faubert-2022",
+        "author": "André Faubert",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/riviere-beaurivage-basse-andre-faubert-2022",
+        "survey_flow": "Débit : 16 m³/s (relevé du 9 mai 2014; station CEHQ 023401 : débit minimum 15 m³/s, recommandé 30 à 50 m³/s)",
+        "id": "R01-019",
+        "sheet": 1,
+        "name": "",
+        "grade": "C",
+        "grade_raw": "Chute Chaudière",
+        "labelled_length_m": null,
+        "geom_length_m": 279.8,
+        "dist_km": 10.197,
+        "marks_center_km": 10.1968,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "side_channel",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 32.77,
+        "lidar_slope_m_km": 117.15,
+        "lidar_max_slope_m_km": 877.84,
+        "notes": "Major waterfall/dam crest (~35 m) across Rivière Chaudière downstream of the take-out; crisp black line across river channel from [325520, 5175950] to [325690, 5175990].",
+        "flags": "placed_by_hand;side_channel",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -71.28287325316144,
+            46.7136878868343
+          ],
+          [
+            -71.282847865224,
+            46.71370639284096
+          ],
+          [
+            -71.28282247726922,
+            46.71372489884222
+          ],
+          [
+            -71.28279708929709,
+            46.71374340483812
+          ],
+          [
+            -71.28277170130761,
+            46.713761910828616
+          ],
+          [
+            -71.28274631330079,
+            46.71378041681375
+          ],
+          [
+            -71.28272092527664,
+            46.71379892279349
+          ],
+          [
+            -71.28269553723514,
+            46.71381742876783
+          ],
+          [
+            -71.28267014917628,
+            46.71383593473681
+          ],
+          [
+            -71.2826447611001,
+            46.71385444070039
+          ],
+          [
+            -71.28261937300655,
+            46.71387294665859
+          ],
+          [
+            -71.28262013168013,
+            46.7138909307877
+          ],
+          [
+            -71.28262089035442,
+            46.713908914916736
+          ],
+          [
+            -71.28262164902947,
+            46.71392689904571
+          ],
+          [
+            -71.2826224077052,
+            46.71394488317461
+          ],
+          [
+            -71.2826231663817,
+            46.71396286730345
+          ],
+          [
+            -71.2826239250589,
+            46.71398085143222
+          ],
+          [
+            -71.28262468373684,
+            46.71399883556092
+          ],
+          [
+            -71.28262544241552,
+            46.71401681968957
+          ],
+          [
+            -71.28262620109491,
+            46.714034803818144
+          ],
+          [
+            -71.28262695977504,
+            46.71405278794664
+          ],
+          [
+            -71.28262771845588,
+            46.7140707720751
+          ],
+          [
+            -71.28262847713748,
+            46.714088756203466
+          ],
+          [
+            -71.2826292358198,
+            46.71410674033177
+          ],
+          [
+            -71.28262999450283,
+            46.71412472446003
+          ],
+          [
+            -71.2826307531866,
+            46.7141427085882
+          ],
+          [
+            -71.28263151187109,
+            46.71416069271631
+          ],
+          [
+            -71.28263227055632,
+            46.714178676844355
+          ],
+          [
+            -71.28263302924228,
+            46.71419666097233
+          ],
+          [
+            -71.28263378792894,
+            46.71421464510024
+          ],
+          [
+            -71.28263454661636,
+            46.714232629228086
+          ],
+          [
+            -71.2826353053045,
+            46.71425061335586
+          ],
+          [
+            -71.28263606399335,
+            46.71426859748358
+          ],
+          [
+            -71.28263682268296,
+            46.714286581611226
+          ],
+          [
+            -71.28263758137328,
+            46.7143045657388
+          ],
+          [
+            -71.28263834006432,
+            46.714322549866324
+          ],
+          [
+            -71.2826390987561,
+            46.71434053399377
+          ],
+          [
+            -71.28263985744861,
+            46.71435851812116
+          ],
+          [
+            -71.28264061614185,
+            46.71437650224846
+          ],
+          [
+            -71.28264137483582,
+            46.71439448637572
+          ],
+          [
+            -71.2826421335305,
+            46.7144124705029
+          ],
+          [
+            -71.28264289222594,
+            46.71443045463001
+          ],
+          [
+            -71.28264365092208,
+            46.714448438757074
+          ],
+          [
+            -71.28264440961895,
+            46.71446642288406
+          ],
+          [
+            -71.28264516831656,
+            46.71448440701097
+          ],
+          [
+            -71.28264592701491,
+            46.71450239113783
+          ],
+          [
+            -71.28264668571396,
+            46.7145203752646
+          ],
+          [
+            -71.28264744441375,
+            46.71453835939132
+          ],
+          [
+            -71.28264820311428,
+            46.71455634351797
+          ],
+          [
+            -71.28264896181553,
+            46.71457432764456
+          ],
+          [
+            -71.2826497205175,
+            46.714592311771085
+          ],
+          [
+            -71.28265047922021,
+            46.714610295897536
+          ],
+          [
+            -71.28265123792363,
+            46.71462828002393
+          ],
+          [
+            -71.2826519966278,
+            46.71464626415025
+          ],
+          [
+            -71.2826527553327,
+            46.714664248276506
+          ],
+          [
+            -71.28265351403832,
+            46.714682232402694
+          ],
+          [
+            -71.28265427274467,
+            46.714700216528804
+          ],
+          [
+            -71.28268117863439,
+            46.71471767881018
+          ],
+          [
+            -71.28270808454145,
+            46.714735141084894
+          ],
+          [
+            -71.28273499046585,
+            46.71475260335289
+          ],
+          [
+            -71.28273574920114,
+            46.71477058747777
+          ],
+          [
+            -71.28273650793714,
+            46.71478857160258
+          ],
+          [
+            -71.28273726667388,
+            46.71480655572733
+          ],
+          [
+            -71.28273802541133,
+            46.71482453985201
+          ],
+          [
+            -71.28273878414953,
+            46.71484252397662
+          ],
+          [
+            -71.28271339563788,
+            46.71486102996039
+          ],
+          [
+            -71.28268800710889,
+            46.714879535938785
+          ],
+          [
+            -71.28268876583192,
+            46.71489752006384
+          ],
+          [
+            -71.282715671833,
+            46.71491498233462
+          ],
+          [
+            -71.28271643056615,
+            46.71493296645924
+          ],
+          [
+            -71.28274333659398,
+            46.714950428722915
+          ],
+          [
+            -71.28274409533726,
+            46.714968412847064
+          ],
+          [
+            -71.28274485408129,
+            46.71498639697115
+          ],
+          [
+            -71.28277176014525,
+            46.715003859227366
+          ],
+          [
+            -71.28279866622655,
+            46.7150213214769
+          ],
+          [
+            -71.28282557232521,
+            46.71503878371974
+          ],
+          [
+            -71.28282633109816,
+            46.715056767842576
+          ],
+          [
+            -71.28285323722356,
+            46.715074230078336
+          ],
+          [
+            -71.28288014336631,
+            46.7150916923074
+          ],
+          [
+            -71.2828809021588,
+            46.71510967642939
+          ],
+          [
+            -71.282881660952,
+            46.71512766055131
+          ],
+          [
+            -71.28288241974593,
+            46.71514564467318
+          ],
+          [
+            -71.28290932593423,
+            46.71516310689438
+          ],
+          [
+            -71.28291008473829,
+            46.71518109101578
+          ],
+          [
+            -71.28293699095333,
+            46.715198553229904
+          ],
+          [
+            -71.28293774976754,
+            46.71521653735085
+          ],
+          [
+            -71.28293850858248,
+            46.71523452147172
+          ],
+          [
+            -71.28293926739812,
+            46.71525250559254
+          ],
+          [
+            -71.2829661736587,
+            46.71526996779879
+          ],
+          [
+            -71.28296693248448,
+            46.715287951919144
+          ],
+          [
+            -71.282967691311,
+            46.71530593603942
+          ],
+          [
+            -71.28296845013824,
+            46.71532392015964
+          ],
+          [
+            -71.28296920896621,
+            46.715341904279796
+          ],
+          [
+            -71.28299611528176,
+            46.7153593664778
+          ],
+          [
+            -71.28302302161462,
+            46.71537682866911
+          ],
+          [
+            -71.28304992796487,
+            46.71539429085373
+          ],
+          [
+            -71.28307683433243,
+            46.71541175303166
+          ],
+          [
+            -71.28310374071735,
+            46.7154292152029
+          ],
+          [
+            -71.28313064711963,
+            46.71544667736747
+          ],
+          [
+            -71.28315755353924,
+            46.71546413952534
+          ],
+          [
+            -71.2831844599762,
+            46.71548160167653
+          ],
+          [
+            -71.2832113664305,
+            46.71549906382102
+          ],
+          [
+            -71.28323827290215,
+            46.715516525958826
+          ],
+          [
+            -71.28326517939114,
+            46.715533988089945
+          ],
+          [
+            -71.28329208589747,
+            46.71555145021436
+          ],
+          [
+            -71.28331899242116,
+            46.7155689123321
+          ],
+          [
+            -71.2833458989622,
+            46.71558637444316
+          ],
+          [
+            -71.28337280552057,
+            46.71560383654753
+          ],
+          [
+            -71.28339971209628,
+            46.715621298645196
+          ],
+          [
+            -71.28342661868935,
+            46.715638760736184
+          ],
+          [
+            -71.28345352529976,
+            46.71565622282048
+          ],
+          [
+            -71.28348043192752,
+            46.71567368489808
+          ],
+          [
+            -71.28350733857262,
+            46.715691146969
+          ],
+          [
+            -71.28353424523507,
+            46.71570860903323
+          ],
+          [
+            -71.2835350042612,
+            46.71572659314508
+          ],
+          [
+            -71.28353576328806,
+            46.715744577256864
+          ],
+          [
+            -71.28356266998665,
+            46.71576203931362
+          ],
+          [
+            -71.28356342902363,
+            46.715780023424934
+          ],
+          [
+            -71.28356418806135,
+            46.71579800753619
+          ],
+          [
+            -71.2835910947961,
+            46.71581546958547
+          ],
+          [
+            -71.28359185384394,
+            46.71583345369627
+          ]
+        ]
+      }
+    }
+  ]
 }

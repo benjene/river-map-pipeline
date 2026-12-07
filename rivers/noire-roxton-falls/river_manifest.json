@@ -4,10 +4,12 @@
   "guides": [
     "riviere-noire-roxton-falls-charles-leduc-2011"
   ],
+  "layer1_passed": true,
+  "frozen_gold_exempt": false,
   "counts": {
     "channel": 4,
     "route_gaps": 3,
-    "rapids": 17,
+    "rapids": 19,
     "portages": 1,
     "camps": 0,
     "access_points": 3,

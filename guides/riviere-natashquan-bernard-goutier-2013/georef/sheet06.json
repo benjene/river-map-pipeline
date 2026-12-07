@@ -3,7 +3,8 @@
   "sheet": 6,
   "page": 8,
   "ok": true,
-  "georef_method": "grid_lattice_water_match",
+  "quarantine_reason": "",
+  "georef_method": "grid_lattice_1to50k_match",
   "grid_mode": "black",
   "grid_tilt_deg": 0.0,
   "grid_spacing_px": [
@@ -18,6 +19,8 @@
   "width": 1699,
   "height": 2199,
   "dpi": 199.9,
+  "image_source": "embedded_raster",
+  "page_rotation_orig": 0,
   "flipped_v": true,
   "flipped_h": false,
   "px2pt": [
@@ -44,15 +47,60 @@
     540469.0347432604,
     5794879.611798281
   ],
+  "seam_split": null,
+  "subgrid_shift_m": [
+    0.0,
+    0.0
+  ],
   "n_crossings": 108,
   "fit_rms_m": 3.88,
   "fit_max_m": 6.52,
-  "water_score": 0.6789,
-  "water_margin": 0.4511,
+  "water_score": 0.8471,
+  "water_margin": 0.5686,
   "water_residual_m": [
-    0.0,
-    20.0
+    -12.0,
+    4.0
   ],
+  "verify_whole_offset_m": 8.1,
+  "verify_quad_max_offset_m": 10.4,
+  "verify_quad_spread_m": 7.7,
+  "verify_whole_ncc": 0.894,
+  "verify_quads": [
+    {
+      "quad": "NW",
+      "dx_m": -1.9,
+      "dy_m": -10.3,
+      "offset_m": 10.4,
+      "ncc": 0.89,
+      "valid": true
+    },
+    {
+      "quad": "NE",
+      "dx_m": -8.1,
+      "dy_m": -5.7,
+      "offset_m": 9.9,
+      "ncc": 0.904,
+      "valid": true
+    },
+    {
+      "quad": "SW",
+      "dx_m": -4.3,
+      "dy_m": -8.0,
+      "offset_m": 9.1,
+      "ncc": 0.851,
+      "valid": true
+    },
+    {
+      "quad": "SE",
+      "dx_m": -2.7,
+      "dy_m": -5.2,
+      "offset_m": 5.8,
+      "ncc": 0.907,
+      "valid": true
+    }
+  ],
+  "internal_map_seam": false,
+  "chain_jump_km": 12.24,
   "origin_native_m": [
     534000.0,
     5792000.0

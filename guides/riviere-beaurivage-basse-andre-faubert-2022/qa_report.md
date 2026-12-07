@@ -2,8 +2,8 @@
 
 - **Layer 1 Automated Invariants:** PASS (fails=0, warns=0)
 - **Georef Blind Visual QA:** 1/1 sheets passed
-- **Traced Channel:** 10.17 km across 1 confirmed segment(s), 0 explicit route gap(s), 100.0% traced on ESRI satellite
-- **Output Layer Counts:** `{'channel': 1, 'route_gaps': 0, 'rapids': 19, 'portages': 0, 'camps': 0, 'access_points': 4, 'km_markers': 5, 'pois': 7, 'sheets': 1}`
+- **Traced Channel:** 10.2 km across 1 confirmed segment(s), 0 explicit route gap(s), 100.0% traced on ESRI satellite
+- **Output Layer Counts:** `{'channel': 1, 'route_gaps': 0, 'rapids': 20, 'portages': 0, 'camps': 0, 'access_points': 4, 'km_markers': 5, 'pois': 7, 'sheets': 1}`
 
 ## Visual QA Round: `round1`
 - **Channel strips:** 0/6 passed clean (6 with findings)

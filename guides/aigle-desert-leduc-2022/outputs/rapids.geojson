@@ -1,38 +1,3855 @@
 {
-"type": "FeatureCollection",
-"name": "rapids",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-017","sheet":4,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":25.5,"dist_km":14.601,"marks_from_m":-12.8,"marks_to_m":12.8,"built_from_m":-12.8,"built_to_m":12.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.06,"lidar_slope_m_km":2.23,"lidar_max_slope_m_km":2.38,"notes":"Immediately upstream of Chute-2m (Cascade de l'Aigle) near km 52, matching narrative 'une chute précédée d'un R1 au km 52'.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.317556690790738,46.224367872379588],[-76.317467064193849,46.224522081730697],[-76.317397184619992,46.224562837392121]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-018","sheet":4,"grade":"Chute-2m","grade_raw":"Chute-2m P à D","labelled_length_m":null,"geom_length_m":124.2,"dist_km":14.635,"marks_from_m":-62.1,"marks_to_m":62.1,"built_from_m":-62.1,"built_to_m":62.1,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.4,"lidar_slope_m_km":3.25,"lidar_max_slope_m_km":16.22,"notes":"Cascade de l'Aigle (2 m waterfall); 'P à D' (portage on river right) printed directly beneath label.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.317278316559921,46.224577012802875],[-76.317254980625393,46.224579661691429],[-76.3168976443784,46.22448337179636],[-76.316753279743466,46.22446547798598],[-76.316615269666443,46.22449326786559],[-76.316542660691638,46.224538899180374],[-76.316492291790297,46.224665834939948],[-76.316630568663996,46.22487795266106],[-76.316815499450598,46.225032889737996]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-025","sheet":4,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":107.5,"dist_km":24.068,"marks_from_m":-53.7,"marks_to_m":53.7,"built_from_m":-53.7,"built_to_m":53.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.72,"lidar_slope_m_km":6.66,"lidar_max_slope_m_km":13.84,"notes":"At Thompson vehicle access; 3 clear horizontal cross-river hatch ticks (~130 m).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.284254309880268,46.278409577114004],[-76.284195745757458,46.278551365375037],[-76.283959268413298,46.278949879070332],[-76.283958108094225,46.279338696356213]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-027","sheet":4,"grade":"R1-2","grade_raw":"R1-2","labelled_length_m":null,"geom_length_m":161.5,"dist_km":27.429,"marks_from_m":-80.7,"marks_to_m":80.7,"built_from_m":-80.7,"built_to_m":80.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.86,"lidar_slope_m_km":5.34,"lidar_max_slope_m_km":12.85,"notes":"Right (SE) channel beside small island just upstream of campsite 2B; opposite left (NW) channel is labelled EV.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.263224238970693,46.300512054639107],[-76.263191753509759,46.300603143012552],[-76.263163412582458,46.300845720104121],[-76.263059688622533,46.30096033256887],[-76.262842886543453,46.301115463974654],[-76.262718567469733,46.301157912060603],[-76.262633084940589,46.3011385767363],[-76.262473333706467,46.301009273275049],[-76.262346340545335,46.300961403765925],[-76.262011235463405,46.300918471545778],[-76.261876900825868,46.300954526635607]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-028","sheet":4,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":305.4,"dist_km":27.659,"marks_from_m":-152.7,"marks_to_m":152.7,"built_from_m":-152.7,"built_to_m":152.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.26,"lidar_slope_m_km":0.86,"lidar_max_slope_m_km":5.33,"notes":"Long swift (~310 m) immediately downstream of campsite 2B island; bracketed by two leader lines from right-side 'EV' label with 5 crisp cross-river hatch ticks.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.261541418729976,46.301507724752852],[-76.261518905233643,46.301675845007537],[-76.261324446920284,46.301835514495721],[-76.260794481348313,46.302158946212394],[-76.260156422812059,46.302476754021342],[-76.259660546568071,46.302830255401368],[-76.259250945798527,46.302927882845715],[-76.258844189876484,46.303113767134143],[-76.258574717690905,46.303200564221818]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-029","sheet":4,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":100.7,"dist_km":29.511,"marks_from_m":-50.3,"marks_to_m":50.3,"built_from_m":-50.3,"built_to_m":50.3,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.41,"lidar_slope_m_km":4.07,"lidar_max_slope_m_km":9.12,"notes":"Upstream rapid of Rapides Canyon; 2–3 crisp cross-river hatch ticks (~100 m).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.244628897473461,46.312382442119613],[-76.244513112133333,46.312387026083577],[-76.244388364096835,46.312438475848559],[-76.24405375386651,46.312656293356127],[-76.24360981658171,46.312699044225973],[-76.243496093234782,46.312754279306205]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-030","sheet":4,"grade":"R1-2","grade_raw":"R1-2","labelled_length_m":null,"geom_length_m":64.5,"dist_km":29.704,"marks_from_m":-32.2,"marks_to_m":32.2,"built_from_m":-32.2,"built_to_m":32.2,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.0,"lidar_slope_m_km":-0.03,"lidar_max_slope_m_km":1.17,"notes":"Downstream rapid of Rapides Canyon immediately above GB campsite / Canyon access; 2–3 cross-river hatch ticks (~90 m).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.242629600523102,46.313242264759211],[-76.24253804797371,46.313455501848466],[-76.242300887051883,46.313676574389397],[-76.242285628583744,46.313758099319578]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-031","sheet":4,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":65.1,"dist_km":30.333,"marks_from_m":-32.5,"marks_to_m":32.5,"built_from_m":-32.5,"built_to_m":32.5,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.03,"lidar_slope_m_km":0.42,"lidar_max_slope_m_km":6.88,"notes":"Short swift downstream of Rapides Canyon and immediately upstream of km 36 marker.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.238536376368401,46.314176880010493],[-76.238518383463898,46.314193868918302],[-76.238412977612811,46.314343787598695],[-76.238248856631472,46.31472515992882]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-005","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":43.6,"dist_km":34.211,"marks_from_m":-21.8,"marks_to_m":21.8,"built_from_m":-21.8,"built_to_m":21.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.2,"lidar_slope_m_km":-4.65,"lidar_max_slope_m_km":2.76,"notes":"Short R1 just upstream of km 32.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.214888787257294,46.32883979155919],[-76.21473198409015,46.328870431164269],[-76.214329142344667,46.328868793084688]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-006","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":66.5,"dist_km":35.903,"marks_from_m":-33.3,"marks_to_m":33.3,"built_from_m":-33.3,"built_to_m":33.3,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.22,"lidar_slope_m_km":3.24,"lidar_max_slope_m_km":7.46,"notes":"Upstream rapid of a pair sharing a single 'R1' label with a forked leader.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.200799582065358,46.338770377301344],[-76.200631211366797,46.338963772626059],[-76.20047548374059,46.339278753956798],[-76.20047000773998,46.339318416356214]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-007","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":61.7,"dist_km":36.085,"marks_from_m":-30.9,"marks_to_m":30.9,"built_from_m":-30.9,"built_to_m":30.9,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.22,"lidar_slope_m_km":3.59,"lidar_max_slope_m_km":8.47,"notes":"Downstream rapid of a pair sharing a single 'R1' label with a forked leader (~140 m downstream of previous R1).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.199695701102755,46.340195021488462],[-76.199616983994375,46.34025932122848],[-76.199284869623042,46.340397722323544],[-76.199179596592543,46.340469847018156],[-76.199138849424429,46.340565802099903]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-008","sheet":3,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":40.0,"dist_km":36.666,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.1,"lidar_slope_m_km":2.45,"lidar_max_slope_m_km":3.54,"notes":"Swift (EV) at narrow river bend upstream of Rapides Johnson; no cross-river hatch bars drawn.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.198549812967002,46.343770255745994],[-76.198312275505302,46.344090419972041]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-009","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":40.0,"dist_km":37.485,"marks_from_m":-10.9,"marks_to_m":10.9,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.31,"lidar_slope_m_km":7.66,"lidar_max_slope_m_km":14.05,"notes":"Rapides Johnson — upstream R1 (lower branch of forked left-side 'R1' label).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.191726858215816,46.349340338863854],[-76.19146316494097,46.349515852733276],[-76.191420680145654,46.349611513089251],[-76.191420273555153,46.349618104477749]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-010","sheet":3,"grade":"R2-3","grade_raw":"R2-3","labelled_length_m":null,"geom_length_m":42.9,"dist_km":37.59,"marks_from_m":-21.4,"marks_to_m":21.4,"built_from_m":-21.4,"built_to_m":21.4,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.32,"lidar_slope_m_km":7.45,"lidar_max_slope_m_km":10.36,"notes":"Rapides Johnson — R2-3 drop immediately downstream of upstream R1.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.191551974883993,46.350192591000834],[-76.19157196516359,46.350243917865811],[-76.191579189952975,46.350576329445424]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-012","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":16.7,"dist_km":37.733,"marks_from_m":-15.1,"marks_to_m":15.1,"built_from_m":-15.1,"built_to_m":1.6,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.225,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.2,"lidar_slope_m_km":12.14,"lidar_max_slope_m_km":12.14,"notes":"Rapides Johnson — downstream R1 immediately below R2 (upper branch of forked left-side 'R1' label).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.191425758299332,46.351468342181398],[-76.191404819893464,46.351521751244533],[-76.191339848578622,46.351604991996886]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-011","sheet":3,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":27.1,"dist_km":37.75,"marks_from_m":-20.3,"marks_to_m":20.3,"built_from_m":59.6,"built_to_m":86.7,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":66.4,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.11,"lidar_slope_m_km":4.22,"lidar_max_slope_m_km":4.75,"notes":"Rapides Johnson — R2 drop immediately downstream of R2-3.","flags":"moved_to_white_water:+66m","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.191339848578622,46.351604991996886],[-76.191312841223507,46.351639593529626],[-76.191125257893503,46.351758211641418],[-76.191089203122573,46.351771517471526]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-013","sheet":3,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":40.0,"dist_km":37.79,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.38,"lidar_slope_m_km":9.5,"lidar_max_slope_m_km":16.3,"notes":"Lower branch of forked 'EV' label, pointing just downstream of Rapides Johnson above the small island; no cross-river hatch bars drawn.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.190942944491624,46.351825493294349],[-76.190484196480483,46.351994789451624]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-014","sheet":3,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":45.8,"dist_km":38.23,"marks_from_m":-22.9,"marks_to_m":22.9,"built_from_m":-22.9,"built_to_m":22.9,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.05,"lidar_slope_m_km":1.01,"lidar_max_slope_m_km":2.52,"notes":"R1 immediately downstream of the small island below Rapides Johnson (east-side 'R1' label).","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.187990832143683,46.35454545711162],[-76.187725649894404,46.354591274268117],[-76.187565543421087,46.354670091382765],[-76.187486760111014,46.354737548446387]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-015","sheet":3,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":40.0,"dist_km":38.621,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.04,"lidar_slope_m_km":1.06,"lidar_max_slope_m_km":1.98,"notes":"Upper branch of forked 'EV' label, pointing just upstream of km 28; no cross-river hatch bars drawn.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.186248607164771,46.357659488048661],[-76.186250424948113,46.357743478158376],[-76.186300744931827,46.357873330557148],[-76.186403764415161,46.357995549299837]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R03-016","sheet":3,"grade":"R?","grade_raw":"R?","labelled_length_m":null,"geom_length_m":40.0,"dist_km":41.736,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":-20.0,"built_to_m":20.0,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.05,"lidar_slope_m_km":1.17,"lidar_max_slope_m_km":3.91,"notes":"Unrated rapid ('R?') between km 28 and km 24, co-located with '?' uncertain campsite; no heavy cross-river hatch bars drawn.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.169812702504089,46.374698394107796],[-76.169540292842115,46.374899855552094],[-76.16947487768492,46.374970637401788]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R02-001","sheet":2,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":200.8,"dist_km":54.973,"marks_from_m":-100.4,"marks_to_m":100.4,"built_from_m":-100.4,"built_to_m":100.4,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.04,"lidar_slope_m_km":0.18,"lidar_max_slope_m_km":5.73,"notes":"Rivière de l'Aigle between km 12 and km 8; label EV on river right (SE) bank at (414490, 5141880) beside hatched section.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.11671832693456,46.424644217111918],[-76.116718478333368,46.424645244600633],[-76.116895876246033,46.424845869112474],[-76.116932300275366,46.424943650756255],[-76.11691190079658,46.425081200033041],[-76.116833707211711,46.425274432883612],[-76.116752348089065,46.425359424830965],[-76.116600441456129,46.42545180109866],[-76.11610194649829,46.425576233985304],[-76.11593689434828,46.425647513683948],[-76.115567614575582,46.425939535967132]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R02-002","sheet":2,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":107.6,"dist_km":57.984,"marks_from_m":-53.8,"marks_to_m":53.8,"built_from_m":-53.8,"built_to_m":53.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.08,"lidar_slope_m_km":-0.74,"lidar_max_slope_m_km":3.81,"notes":"Rivière de l'Aigle upstream of km 8 (lower of two adjacent EV labels); label EV at (414950, 5143700) on NW bank beside hatched channel just south of cabins.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.105499772453086,46.440442596517173],[-76.105354727080723,46.440374152487777],[-76.105112666410108,46.440344950292577],[-76.104662129134027,46.440228201820446],[-76.104164189702047,46.440209843184434]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R02-003","sheet":2,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":230.5,"dist_km":58.396,"marks_from_m":-115.3,"marks_to_m":115.3,"built_from_m":-115.3,"built_to_m":115.3,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.23,"lidar_slope_m_km":0.99,"lidar_max_slope_m_km":7.98,"notes":"Rivière de l'Aigle upstream of km 8 (upper of two adjacent EV labels); label EV at (415090, 5143960) with bent black leader going east to (415400, 5143900) then south to river bend at (415380, 5143740) east of cabins.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.102284468541313,46.441558872455666],[-76.102294371747135,46.441936976036239],[-76.102246976348482,46.442102900003107],[-76.102163276803168,46.442186910751062],[-76.101974138236827,46.442303695871459],[-76.101612814963659,46.442480403276072],[-76.101286919196923,46.44254582029069],[-76.101089522075767,46.442538850952317],[-76.100755881143698,46.442398895309914],[-76.100502865497688,46.442222877602397],[-76.100464097679321,46.44217536415907]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R02-004","sheet":2,"grade":"R1","grade_raw":"R1","labelled_length_m":null,"geom_length_m":481.7,"dist_km":68.498,"marks_from_m":-240.8,"marks_to_m":240.8,"built_from_m":-240.8,"built_to_m":240.8,"channel_relation":"main_route","geom_source":"channel_segment","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.08,"lidar_slope_m_km":0.17,"lidar_max_slope_m_km":9.73,"notes":"Rivière Désert just downstream of km 20 / Pont de l'Aigle; inverted label R1 at (420800, 5143680) on river right (west) bank beside bend.","flags":"","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.029532460502679,46.44367238420341],[-76.029501576251917,46.443671073263779],[-76.029114551818978,46.443533954351004],[-76.0287072618449,46.443342214638875],[-76.028241980362623,46.443071480924132],[-76.028030324406032,46.442917161790426],[-76.027821441002871,46.442689630911325],[-76.027625504076056,46.442422061819009],[-76.02746653183722,46.441961434044693],[-76.027468257000109,46.441425465926166],[-76.027590076388918,46.441029394562804],[-76.027980541013619,46.440564210616593],[-76.028136895504815,46.440285086963009],[-76.028221570939067,46.440201027547367],[-76.028337587549132,46.440117902946362]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-019","sheet":4,"grade":"R3-4","grade_raw":"R3-4 EH","labelled_length_m":null,"geom_length_m":385.8,"dist_km":22.815,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":6.92,"lidar_slope_m_km":17.94,"lidar_max_slope_m_km":112.98,"notes":"On tributary Rivière du Hibou immediately downstream of Barrage; EH = high water (eaux hautes); bracketed by two leader lines with 4 cross-river hatch ticks (~150 m).","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.321058856108195,46.275704932226816],[-76.32103290477734,46.275705232120679],[-76.321006953446059,46.275705532008629],[-76.32098100211438,46.275705831890711],[-76.320955050782274,46.275706131766896],[-76.320929099449756,46.275706431637197],[-76.320903148116841,46.275706731501607],[-76.320877196783499,46.27570703136012],[-76.320851245449745,46.275707331212764],[-76.320825294115593,46.275707631059511],[-76.320799342781015,46.275707930900339],[-76.320773391446025,46.275708230735312],[-76.320747440110623,46.275708530564394],[-76.320721488774808,46.275708830387579],[-76.320695537438581,46.275709130204874],[-76.320669153736574,46.275691434988182],[-76.320642770051549,46.275673739765146],[-76.32061638638352,46.275656044535808],[-76.320590002732459,46.275638349300138],[-76.320564051428121,46.275638649087242],[-76.320537667802114,46.275620953839173],[-76.320511284193103,46.275603258584788],[-76.320484900601059,46.275585563324071],[-76.320458517025997,46.275567868057024],[-76.320432565753563,46.275568167813944],[-76.320406182203541,46.275550472534505],[-76.32037979867053,46.275532777248735],[-76.320353415154472,46.275515081956655],[-76.320327031655424,46.275497386658252],[-76.320301080414879,46.275497686384966],[-76.320275129173922,46.275497986105805],[-76.320248745707985,46.275480290788913],[-76.320222794474702,46.275480590497786],[-76.320196843240993,46.275480890200761],[-76.320170892006871,46.27548118989786],[-76.320144940772352,46.275481489589048],[-76.320118989537406,46.275481789274373],[-76.320093038302062,46.275482088953794],[-76.320067087066278,46.275482388627331],[-76.32004113583011,46.275482688294971],[-76.320015184593515,46.275482987956728],[-76.319989233356509,46.275483287612602],[-76.319963282119105,46.275483587262585],[-76.31993733088126,46.27548388690667],[-76.319911379643017,46.275484186544873],[-76.319884996299066,46.275466491142687],[-76.319859045068483,46.275466790768924],[-76.319833093837488,46.27546709038927],[-76.319807142606095,46.275467390003726],[-76.319781191374275,46.275467689612306],[-76.319755240142058,46.275467989214988],[-76.319729288909414,46.275468288811787],[-76.319703337676359,46.275468588402688],[-76.319677386442876,46.275468887987707],[-76.319651435209011,46.275469187566841],[-76.319625051954731,46.275451492103635],[-76.31959910072851,46.275451791670804],[-76.319573149501892,46.275452091232076],[-76.319546766280752,46.275434395750409],[-76.319520815061793,46.275434695299715],[-76.319494863842408,46.275434994843138],[-76.319468912622625,46.275435294380671],[-76.31944296140243,46.275435593912313],[-76.319417010181823,46.275435893438072],[-76.31939105896079,46.275436192957947],[-76.319365107739344,46.275436492471918],[-76.319339156517501,46.275436791980013],[-76.319313205295245,46.27543709148221],[-76.319287254072563,46.275437390978524],[-76.319261302849469,46.275437690468955],[-76.319235351625963,46.275437989953481],[-76.319209400402059,46.275438289432131],[-76.319183449177743,46.27543858890489],[-76.319157497953,46.275438888371752],[-76.319131546727846,46.275439187832738],[-76.319105595502279,46.275439487287827],[-76.3190796442763,46.275439786737032],[-76.319053261217533,46.275422091139674],[-76.319027309999228,46.275422390576914],[-76.319001358780497,46.275422690008263],[-76.318975407561368,46.275422989433721],[-76.318949456341826,46.27542328885329],[-76.318923073332343,46.275405593225315],[-76.318897122120461,46.275405892632918],[-76.318871170908167,46.275406192034637],[-76.318844787931837,46.275388496388182],[-76.318818836727203,46.275388795777943],[-76.318792885522171,46.275389095161813],[-76.318766934316713,46.275389394539779],[-76.318740983110843,46.275389693911869],[-76.318715031904574,46.275389993278068],[-76.318689080697879,46.275390292638377],[-76.318663129490773,46.275390591992803],[-76.318637178283254,46.275390891341331],[-76.318611227075323,46.275391190683983],[-76.318585275866994,46.275391490020738],[-76.318559324658239,46.275391789351602],[-76.318533373449057,46.275392088676583],[-76.318507422239492,46.275392387995673],[-76.318481471029514,46.27539268730888],[-76.318455519819096,46.275392986616197],[-76.318429568608295,46.275393285917623],[-76.318403617397067,46.275393585213152],[-76.318377666185427,46.275393884502797],[-76.318351714973375,46.275394183786553],[-76.31832576376091,46.275394483064431],[-76.318299812548034,46.275394782336406],[-76.31827386133476,46.27539508160249],[-76.318247910121059,46.275395380862705],[-76.318221958906946,46.275395680117015],[-76.318196007692421,46.275395979365442],[-76.318170056477484,46.275396278607978],[-76.318144105262135,46.275396577844624],[-76.318118154046374,46.275396877075387],[-76.318092202830201,46.27539717630026],[-76.318066251613615,46.275397475519242],[-76.318040300396618,46.275397774732326],[-76.318014349179208,46.275398073939527],[-76.317988397961386,46.27539837314086],[-76.317962446743152,46.27539867233628],[-76.317936495524521,46.275398971525817],[-76.317910544305462,46.275399270709464],[-76.317884593085992,46.275399569887227],[-76.31785864186611,46.2753998690591],[-76.317832690645815,46.275400168225083],[-76.317806739425109,46.275400467385175],[-76.31778078820399,46.275400766539391],[-76.317754836982459,46.275401065687703],[-76.317728885760516,46.275401364830138],[-76.317702934538161,46.275401663966676],[-76.317676983315408,46.275401963097323],[-76.317651032092229,46.275402262222094],[-76.317624649504452,46.27538456628983],[-76.317598698288933,46.275384865402636],[-76.317572747073015,46.275385164509537],[-76.317546364518364,46.275367468558805],[-76.317520413310106,46.275367767653755],[-76.317494462101436,46.275368066742814],[-76.317468079579939,46.275350370773609],[-76.317442128378929,46.27535066985071],[-76.31741617717752,46.275350968921906],[-76.317390225975686,46.275351267987219],[-76.317364274773439,46.275351567046656],[-76.317338323570795,46.275351866100188],[-76.317312372367738,46.275352165147844],[-76.317286421164255,46.275352464189595],[-76.317260469960374,46.27535276322547],[-76.317234518756081,46.275353062255455],[-76.317208136324254,46.275335366225242],[-76.317182185127621,46.275335665243261],[-76.317156233930575,46.27533596425539],[-76.317130282733117,46.275336263261636],[-76.317103900342502,46.275318567206888],[-76.317077517968869,46.275300871145795],[-76.317051135612218,46.275283175078393],[-76.317024753272534,46.27526547900468],[-76.316998370949833,46.275247782924637],[-76.316971988644113,46.27523008683827],[-76.316946037494716,46.275230385802168],[-76.316920086344908,46.275230684760174],[-76.316894135194687,46.275230983712298],[-76.316868184044054,46.275231282658538],[-76.316841801787632,46.275213586541547],[-76.316815850644673,46.275213885475821],[-76.31678946841329,46.275196189346431],[-76.316763517277991,46.27519648826874],[-76.316737135071676,46.275178792126958],[-76.316710752882358,46.275161095978852],[-76.316684801762804,46.275161394883128],[-76.316658850642824,46.275161693781492],[-76.316632468486631,46.275143997614911],[-76.316606517374339,46.275144296501331],[-76.3165801352432,46.275126600322352],[-76.316554184138568,46.275126899196806],[-76.316528233033509,46.27512719806537],[-76.316501850935509,46.27510950186791],[-76.316475899838139,46.275109800724515],[-76.316449948740342,46.27511009957523],[-76.316423997642147,46.275110398420047]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-020","sheet":4,"grade":"R3","grade_raw":"R3 EH","labelled_length_m":null,"geom_length_m":100.0,"dist_km":22.815,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"guide_marks_direct","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":4.47,"lidar_slope_m_km":44.69,"lidar_max_slope_m_km":66.11,"notes":"On tributary Rivière du Hibou; EH = high water (eaux hautes); 3 cross-river hatch ticks (~100 m).","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.314251271045848,46.274892397652749],[-76.312953719625597,46.274907307674773]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-021","sheet":4,"grade":"R1","grade_raw":"R1 EH","labelled_length_m":null,"geom_length_m":43.6,"dist_km":22.815,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":-0.01,"lidar_slope_m_km":-0.31,"lidar_max_slope_m_km":1.14,"notes":"On tributary Rivière du Hibou; stacked vertical label 'R1' / 'EH' (high water).","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.306858349643448,46.274563151241537],[-76.306831970884829,46.274545452775108],[-76.306805592143178,46.274527754302369],[-76.306779213418508,46.274510055823292],[-76.306752834710821,46.274492357337913],[-76.306726456020115,46.274474658846209],[-76.306700505120872,46.274474955480969],[-76.306674126455221,46.274457256976881],[-76.306647747806551,46.274439558466462],[-76.306621369174863,46.274421859949719],[-76.306595418299466,46.27442215656037],[-76.306569039692832,46.274404458031242],[-76.30654266110318,46.274386759495798],[-76.306516282530509,46.274369060954044],[-76.306489903974821,46.274351362405966],[-76.306463525436115,46.27433366385155],[-76.306437146914377,46.274315965290832]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-022","sheet":4,"grade":"R2","grade_raw":"R2","labelled_length_m":null,"geom_length_m":416.4,"dist_km":22.837,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":2.35,"lidar_slope_m_km":5.65,"lidar_max_slope_m_km":19.23,"notes":"On tributary Rivière du Hibou; 4 diagonal cross-river hatch ticks (~170 m).","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.30447544477768,46.275877368874824],[-76.304449066134438,46.275859669861056],[-76.304423114557878,46.275859965985696],[-76.30439673593969,46.275842266959522],[-76.304370784370803,46.275842563072196],[-76.304344405777684,46.275824864033638],[-76.304318454216471,46.275825160134353],[-76.304292075648405,46.275807461083382],[-76.304265697097335,46.275789762026122],[-76.304239745551868,46.27579005810879],[-76.304213367025866,46.275772359039124],[-76.304186988516832,46.275754659963148],[-76.304161036987125,46.275754956027775],[-76.304134658503173,46.275737256939408],[-76.304108280036189,46.275719557844717],[-76.304081901586173,46.275701858743687],[-76.304055950080311,46.275702154784213],[-76.304029571655363,46.275684455670813],[-76.304003193247397,46.27566675655109],[-76.303977241757295,46.275667052573581],[-76.303950863374396,46.275649353441466],[-76.30392448500848,46.275631654303041],[-76.303898533534138,46.275631950307492],[-76.303872155193275,46.275614251156668],[-76.303845776869395,46.27559655199952],[-76.303819825410812,46.275596847985945],[-76.303793873951804,46.275597143966465],[-76.303767495661077,46.275579444790857],[-76.303741117387318,46.275561745608925],[-76.303715165944084,46.275562041571412],[-76.303688787695393,46.275544342377103],[-76.303662836259832,46.275544638327631],[-76.303636458036209,46.275526939120923],[-76.303610079829568,46.275509239907883],[-76.303583701639894,46.275491540688527],[-76.30355775022818,46.275491836614954],[-76.303531798816039,46.275492132535483],[-76.3035058474035,46.275492428450129],[-76.303479895990549,46.275492724358877],[-76.303453944577186,46.275493020261727],[-76.303427993163425,46.275493316158709],[-76.303402041749251,46.275493612049793],[-76.30337609033468,46.275493907934987],[-76.303350138919683,46.275494203814297],[-76.303324187504288,46.27549449968771],[-76.303298236088494,46.275494795555247],[-76.303272284672275,46.275495091416879],[-76.303245906596587,46.275477392118319],[-76.303219955188041,46.275477687967999],[-76.303194003779112,46.275477983811797],[-76.303168052369756,46.27547827964969],[-76.303142100960002,46.275478575481699],[-76.30311657616646,46.275496866463051],[-76.303091051355935,46.275515157438825],[-76.303065099927977,46.27551545325354],[-76.303039575091574,46.275533744218023],[-76.303013623654309,46.275534040021149],[-76.302988098792028,46.27555233097435],[-76.302962147345468,46.275552626765879],[-76.30293662245731,46.275570917707803],[-76.302910671001428,46.27557121348773],[-76.302884719545148,46.275571509261788],[-76.302858768088456,46.275571805029941],[-76.302833243156627,46.27559009594917],[-76.302807291690627,46.275590391705727],[-76.302781340224229,46.275590687456415],[-76.302755388757419,46.275590983201191],[-76.302729437290196,46.275591278940084],[-76.302703485822576,46.275591574673101],[-76.302677534354544,46.275591870400227],[-76.302651582886114,46.275592166121456],[-76.302625631417257,46.275592461836794],[-76.302599679948003,46.275592757546256],[-76.30257372847835,46.275593053249821],[-76.302547777008286,46.275593348947488],[-76.302521825537809,46.275593644639279],[-76.302496300482218,46.275611935484477],[-76.302470349002448,46.275612231164679],[-76.302444397522251,46.275612526838977],[-76.3024188724319,46.275630817667192],[-76.302393347324568,46.275649108489823],[-76.302367395826181,46.275649404146833],[-76.30234187069297,46.275667694958173],[-76.302315919185276,46.275667990603587],[-76.302290394026187,46.275686281403651],[-76.302264868850102,46.275704572198137],[-76.302238917324217,46.275704867826249],[-76.302213392122269,46.275723158609459],[-76.302187866903324,46.27574144938707],[-76.302162341667426,46.275759740159117],[-76.302136816414531,46.275778030925579],[-76.302111291144655,46.275796321686471],[-76.302085765857797,46.275814612441764],[-76.30205981427811,46.275814908029787],[-76.302034288965373,46.275833198773789],[-76.302008337376378,46.275833494350209],[-76.301982385786985,46.275833789920725],[-76.30195643419718,46.275834085485357],[-76.301930482606977,46.275834381044099],[-76.301904531016348,46.275834676596951],[-76.30187857942532,46.275834972143926],[-76.301852627833881,46.275835267685004],[-76.301826676242044,46.275835563220191],[-76.301800298458843,46.275817863585928],[-76.301773920692625,46.275800163945334],[-76.301747542943389,46.275782464298416],[-76.30172116521112,46.27576476464521],[-76.301694787495848,46.275747064985666],[-76.301668409797557,46.275729365319798],[-76.301667983651498,46.275711370154959],[-76.301641605979086,46.275693670482546],[-76.301615228323641,46.27567597080381],[-76.3016148021958,46.275657975638417],[-76.301588424566233,46.275640275953116],[-76.301562046953663,46.27562257626149],[-76.301561620843998,46.275604581095557],[-76.301561194734759,46.275586585929553],[-76.301560768625905,46.275568590763491],[-76.301560342517476,46.275550595597352],[-76.301559916409445,46.27553260043117],[-76.301559490301841,46.275514605264931],[-76.301533112759614,46.275496905565525],[-76.301532686661304,46.275478910398974],[-76.301506309144969,46.275461210693003],[-76.301479931645602,46.275443510980722],[-76.301453554163231,46.275425811262124],[-76.301427176697828,46.275408111537203],[-76.301400799249407,46.275390411805972],[-76.301374421817968,46.27537271206841],[-76.301348044403525,46.275355012324546],[-76.30132166700605,46.275337312574358],[-76.301295289625557,46.275319612817853],[-76.301268912262032,46.275301913055031],[-76.301242534915488,46.275284213285893],[-76.301216157585941,46.275266513510431],[-76.301189780273361,46.275248813728659],[-76.301163402977778,46.275231113940563],[-76.301137451664005,46.275231409316362],[-76.301111074393489,46.275213709515874],[-76.301085123087404,46.275214004879714],[-76.301059171780921,46.275214300237664],[-76.301033220474025,46.27521459558973],[-76.301006843244721,46.275196895764708],[-76.300980891945514,46.275197191104809],[-76.30095494064588,46.275197486439026],[-76.300928989345863,46.275197781767346],[-76.300903038045419,46.275198077089783],[-76.300877086744592,46.275198372406329],[-76.300850709572686,46.275180672544622],[-76.300824332417747,46.275162972676597],[-76.30079838113268,46.27516326797511],[-76.300772004002809,46.275145568094686],[-76.300745626889935,46.275127868207953],[-76.300719249794028,46.27511016831491],[-76.300692872715103,46.275092468415536],[-76.300666495653161,46.27507476850986],[-76.3006401186082,46.275057068597853],[-76.300613741580221,46.275039368679536],[-76.300587364569211,46.275021668754903],[-76.30056141334839,46.275021963998938],[-76.300535036362461,46.275004264061906],[-76.300509085149315,46.275004559293983],[-76.300483133935757,46.275004854520162],[-76.300456756982967,46.274987154564684],[-76.300430805777083,46.274987449778905],[-76.3004048545708,46.274987744987236],[-76.300378477651165,46.274970045013291],[-76.300352526452556,46.274970340209656],[-76.30032657525355,46.274970635400145],[-76.300300624054131,46.27497093058475],[-76.300274247175707,46.274953230586242],[-76.300248295983977,46.274953525758889],[-76.300221919130621,46.274935825747995],[-76.300195542294247,46.274918125730785]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-023","sheet":4,"grade":"R3","grade_raw":"R3","labelled_length_m":null,"geom_length_m":370.4,"dist_km":22.837,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":4.89,"lidar_slope_m_km":13.2,"lidar_max_slope_m_km":100.98,"notes":"On tributary Rivière du Hibou; short drop with leader and hatch ticks.","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.29793863829174,46.274979772538963],[-76.297939063206243,46.274997767732742],[-76.297913536875853,46.275016057569481],[-76.297888010528496,46.275034347400634],[-76.297862484164156,46.275052637226196],[-76.297836957782835,46.275070927046187],[-76.297811431384531,46.275089216860614],[-76.297785904969246,46.275107506669436],[-76.297760378536992,46.275125796472679],[-76.297734852087743,46.275144086270352],[-76.297709325621526,46.27516237606244],[-76.297683799138326,46.27518066584895],[-76.297657847812587,46.275180960434724],[-76.297632321303496,46.275199250209944],[-76.297606794777451,46.275217539979586],[-76.29758126823441,46.27523582974365],[-76.297555316881571,46.275236124306439],[-76.29752936552832,46.275236418863329],[-76.297503414174685,46.275236713414337],[-76.297477462820609,46.275237007959447],[-76.29745151146615,46.275237302498667],[-76.297425560111279,46.27523759703201],[-76.297400033497894,46.275255886756263],[-76.297374506867527,46.27527417647493],[-76.297348555494452,46.275274470990965],[-76.297322604120993,46.275274765501116],[-76.297296652747121,46.275275060005384],[-76.297270701372838,46.275275354503741],[-76.297244749998143,46.275275648996228],[-76.297218798623064,46.275275943482825],[-76.297192847247558,46.275276237963531],[-76.297166895871655,46.27527653243834],[-76.297140519837967,46.275258831708683],[-76.297114143821247,46.275241130972709],[-76.297087767821523,46.275223430230419],[-76.297061391838753,46.275205729481812],[-76.297035440494795,46.275206023926444],[-76.297009489150426,46.2752063183652],[-76.29698353780563,46.275206612798051],[-76.296957586460451,46.275206907225026],[-76.296931635114845,46.275207201646104],[-76.29690568376887,46.275207496061299],[-76.296879732422454,46.275207790470603],[-76.29685378107564,46.275208084874009],[-76.296828254282715,46.275226374472517],[-76.296802302926594,46.275226668864327],[-76.296776351570088,46.275226963250269],[-76.296750400213156,46.275227257630306],[-76.296724448855841,46.275227552004459],[-76.296698497498113,46.275227846372722],[-76.296672546139973,46.275228140735102],[-76.296646594781436,46.275228435091591],[-76.296620643422472,46.27522872944219],[-76.296595116541411,46.275247018989468],[-76.296569165173153,46.275247313328471],[-76.296543638266215,46.275265602864465],[-76.296517686888663,46.275265897191865],[-76.296491735510699,46.275266191513396],[-76.296465784132337,46.275266485829022],[-76.296439832753578,46.275266780138764],[-76.296413881374406,46.275267074442631],[-76.296387929994822,46.275267368740586],[-76.29636197861484,46.275267663032672],[-76.29633602723446,46.27526795731886],[-76.296310075853654,46.275268251599165],[-76.296284124472464,46.275268545873566],[-76.296258173090862,46.275268840142097],[-76.296232221708863,46.275269134404731],[-76.296205845975109,46.275251433456219],[-76.296179470258338,46.27523373250137],[-76.296153518892098,46.275234026745984],[-76.296127567525446,46.275234320984694],[-76.296101616158396,46.275234615217514],[-76.296075664790934,46.27523490944445],[-76.296049713423074,46.275235203665503],[-76.296023762054787,46.275235497880651],[-76.295997810686117,46.275235792089916],[-76.295971859317035,46.27523608629329],[-76.295945483681933,46.275218385283573],[-76.295919532320525,46.275218679474982],[-76.295893580958719,46.275218973660515],[-76.295867205356771,46.275201272632316],[-76.295841254002639,46.27520156680589],[-76.295815302648109,46.275201860973574],[-76.2957889270793,46.275184159926908],[-76.295762551527474,46.27516645887394],[-76.29573617599263,46.275148757814669],[-76.295709800474768,46.275131056749075],[-76.295683424973873,46.275113355677156],[-76.295657049489961,46.275095654598921],[-76.295630674023045,46.275077953514376],[-76.29560429857311,46.275060252423515],[-76.2956038744219,46.275042257213308],[-76.295603450271102,46.275024262003036],[-76.295603026120716,46.275006266792715],[-76.295602601970742,46.27498827158233],[-76.295602177821166,46.274970276371882],[-76.295601753671988,46.274952281161369],[-76.295601329523222,46.274934285950813],[-76.295600905374855,46.274916290740187],[-76.295600481226899,46.274898295529503],[-76.295626008284302,46.274880006201492],[-76.295625584128658,46.274862010990873],[-76.295651111160993,46.274843721657412],[-76.295650686997675,46.274825726446856],[-76.295676214004942,46.274807437107931],[-76.295701740995227,46.274789147763435],[-76.295727267968545,46.274770858413362],[-76.295752794924866,46.274752569057689],[-76.295752370729616,46.274734573847581],[-76.295751946534764,46.274716578637396],[-76.295751522340339,46.274698583427146],[-76.295751098146297,46.274680588216839],[-76.295750673952668,46.274662593006475],[-76.29575024975945,46.274644597796055],[-76.295749825566617,46.274626602585577],[-76.295749401374209,46.274608607375036],[-76.295748977182186,46.274590612164438],[-76.295748552990588,46.274572616953769],[-76.295748128799389,46.274554621743057],[-76.295747704608601,46.274536626532282],[-76.295747280418198,46.274518631321442],[-76.29574685622822,46.274500636110524],[-76.295746432038626,46.274482640899578],[-76.295746007849473,46.27446464568856],[-76.29574558366069,46.274446650477479],[-76.295745159472332,46.274428655266334],[-76.295744735284373,46.274410660055125],[-76.295744311096811,46.274392664843873],[-76.295743886909662,46.27437466963255],[-76.295743462722925,46.274356674421178],[-76.295743038536585,46.274338679209727],[-76.295742614350644,46.274320683998234],[-76.295742190165114,46.274302688786676],[-76.295741765979997,46.274284693575055],[-76.295741341795278,46.274266698363384],[-76.295740917610971,46.274248703151635],[-76.295740493427061,46.274230707939836],[-76.29574006924355,46.274212712727987],[-76.295739645060451,46.27419471751606],[-76.295739220877763,46.274176722304091],[-76.295738796695474,46.274158727092043],[-76.295712421658749,46.274141026019116],[-76.295686046638991,46.274123324939886],[-76.295685622474906,46.274105329727284],[-76.295685198311219,46.27408733451464],[-76.295684774147929,46.274069339301931],[-76.295684349985052,46.274051344089173],[-76.295683925822587,46.274033348876358],[-76.295657550864291,46.274015647789575],[-76.295631175922964,46.273997946696475],[-76.295604800998632,46.273980245597073],[-76.295578426091282,46.273962544491361],[-76.2955520512009,46.273944843379311],[-76.295525676327514,46.273927142260959],[-76.295499301471096,46.27390944113629],[-76.295472926631646,46.273891740005304],[-76.295446551809178,46.273874038867994],[-76.295420177003706,46.273856337724382],[-76.295393802215202,46.273838636574446],[-76.295367427443679,46.273820935418193],[-76.295341052689139,46.273803234255631],[-76.295314677951566,46.273785533086745]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-024","sheet":4,"grade":"R5","grade_raw":"R5","labelled_length_m":null,"geom_length_m":31.6,"dist_km":22.853,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"guide_marks_direct","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.06,"lidar_slope_m_km":1.96,"lidar_max_slope_m_km":3.29,"notes":"On tributary Rivière du Hibou just upstream of confluence pool at Auberge Black Rollway; bold cross-river tick/bar across south-flowing narrows.","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.29521553924917,46.273984656599914],[-76.294824158009177,46.273899090181615]]}},
-{"type":"Feature","properties":{"guide_slug":"aigle-desert-leduc-2022","author":"Charles Leduc","year":"2022","source_url":"https://cartespleinair.org/cartes/aigle-desert-leduc-2022","survey_flow":"14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841","id":"R04-026","sheet":4,"grade":"EV","grade_raw":"EV","labelled_length_m":null,"geom_length_m":17.7,"dist_km":27.496,"marks_from_m":0.0,"marks_to_m":0.0,"built_from_m":0.0,"built_to_m":0.0,"channel_relation":"alternate_arm","geom_source":"local_arm_satellite","whitewater_share":0.0,"moved_m":0.0,"lidar_source":"hrdem_lidar_1m","lidar_drop_m":0.08,"lidar_slope_m_km":4.62,"lidar_max_slope_m_km":4.62,"notes":"Left (NW) channel beside small island just upstream of campsite 2B; opposite right (SE) channel is labelled R1-2.","flags":"alternate_arm","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-76.261504592474338,46.30147858182854],[-76.261530969968064,46.301496290690096],[-76.261531383347673,46.301514286055898],[-76.261531796727681,46.301532281421629],[-76.261532210108101,46.301550276787289],[-76.26153262348889,46.301568272152906],[-76.261533036870091,46.301586267518466],[-76.261533450251676,46.301604262883956],[-76.261559827815788,46.301621971737781]]}}
-]
+  "type": "FeatureCollection",
+  "name": "rapids",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-017",
+        "sheet": 4,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 14.552,
+        "marks_center_km": 14.5718,
+        "marks_from_m": -8.1,
+        "marks_to_m": 8.1,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.34,
+        "lidar_slope_m_km": 8.4,
+        "lidar_max_slope_m_km": 10.5,
+        "notes": "Immediately upstream of Chute-2m (Cascade de l'Aigle) near km 52, matching narrative 'une chute précédée d'un R1 au km 52'.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.31755839931317,
+            46.22430194408357
+          ],
+          [
+            -76.31756272363833,
+            46.224354016134164
+          ],
+          [
+            -76.31752530150969,
+            46.22445102169795
+          ],
+          [
+            -76.31745059995721,
+            46.224536544107984
+          ],
+          [
+            -76.3173053561978,
+            46.22457347756103
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-018",
+        "sheet": 4,
+        "name": "",
+        "grade": "Chute-2m",
+        "grade_raw": "Chute-2m P à D",
+        "labelled_length_m": null,
+        "geom_length_m": 119.6,
+        "dist_km": 14.67,
+        "marks_center_km": 14.654,
+        "marks_from_m": -59.8,
+        "marks_to_m": 59.8,
+        "built_from_m": 16.1,
+        "built_to_m": 135.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 75.9,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.94,
+        "lidar_slope_m_km": 16.21,
+        "lidar_max_slope_m_km": 66.69,
+        "notes": "Cascade de l'Aigle (2 m waterfall); 'P à D' (portage on river right) printed directly beneath label.",
+        "flags": "moved_to_lidar_drop:+76m",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.31649805101821,
+            46.22467632292911
+          ],
+          [
+            -76.31652449861424,
+            46.224726194793696
+          ],
+          [
+            -76.3166886354857,
+            46.224849114543204
+          ],
+          [
+            -76.31680810579955,
+            46.22503063994979
+          ],
+          [
+            -76.31691226104292,
+            46.22510589346205
+          ],
+          [
+            -76.31706951728296,
+            46.225171680274364
+          ],
+          [
+            -76.31711217944563,
+            46.225222863888426
+          ],
+          [
+            -76.3171187203514,
+            46.22536089325722
+          ],
+          [
+            -76.31701517146624,
+            46.22551128337944
+          ],
+          [
+            -76.31700308133483,
+            46.225570556185154
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-025",
+        "sheet": 4,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 106.2,
+        "dist_km": 24.071,
+        "marks_center_km": 24.1242,
+        "marks_from_m": -53.1,
+        "marks_to_m": 53.1,
+        "built_from_m": -53.1,
+        "built_to_m": 53.1,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.7,
+        "lidar_slope_m_km": 6.58,
+        "lidar_max_slope_m_km": 13.15,
+        "notes": "At Thompson vehicle access; 3 clear horizontal cross-river hatch ticks (~130 m).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.28425183411767,
+            46.27841080700859
+          ],
+          [
+            -76.28419696013935,
+            46.27854160546694
+          ],
+          [
+            -76.283963206269,
+            46.27894085577619
+          ],
+          [
+            -76.2839556638813,
+            46.27932918288916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-027",
+        "sheet": 4,
+        "name": "",
+        "grade": "R1-2",
+        "grade_raw": "R1-2",
+        "labelled_length_m": null,
+        "geom_length_m": 163.5,
+        "dist_km": 27.432,
+        "marks_center_km": 27.5137,
+        "marks_from_m": -81.8,
+        "marks_to_m": 81.8,
+        "built_from_m": -81.8,
+        "built_to_m": 81.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.85,
+        "lidar_slope_m_km": 5.2,
+        "lidar_max_slope_m_km": 12.29,
+        "notes": "Right (SE) channel beside small island just upstream of campsite 2B; opposite left (NW) channel is labelled EV.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.26322411545316,
+            46.30051318160836
+          ],
+          [
+            -76.26318349652496,
+            46.300625872404076
+          ],
+          [
+            -76.26316695627727,
+            46.30083591684669
+          ],
+          [
+            -76.26307057806562,
+            46.300952540660504
+          ],
+          [
+            -76.2628537806983,
+            46.301107668759116
+          ],
+          [
+            -76.26273143985188,
+            46.3011562351259
+          ],
+          [
+            -76.2626455169141,
+            46.301143306012065
+          ],
+          [
+            -76.26248327050904,
+            46.301015943762216
+          ],
+          [
+            -76.26236024598148,
+            46.300964322794
+          ],
+          [
+            -76.26202596910336,
+            46.300917162771185
+          ],
+          [
+            -76.26185339149289,
+            46.300967892219546
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-028",
+        "sheet": 4,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 305.5,
+        "dist_km": 27.661,
+        "marks_center_km": 27.814,
+        "marks_from_m": -152.8,
+        "marks_to_m": 152.8,
+        "built_from_m": -152.8,
+        "built_to_m": 152.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.25,
+        "lidar_slope_m_km": 0.81,
+        "lidar_max_slope_m_km": 6.48,
+        "notes": "Long swift (~310 m) immediately downstream of campsite 2B island; bracketed by two leader lines from right-side 'EV' label with 5 crisp cross-river hatch ticks.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.26154520056174,
+            46.301507244951274
+          ],
+          [
+            -76.26152536374114,
+            46.30166679810815
+          ],
+          [
+            -76.26133633777373,
+            46.30182922090884
+          ],
+          [
+            -76.26076661247797,
+            46.30217267865463
+          ],
+          [
+            -76.26016833902115,
+            46.30247044684555
+          ],
+          [
+            -76.25967194059609,
+            46.30282308704199
+          ],
+          [
+            -76.25930580671283,
+            46.30290658003086
+          ],
+          [
+            -76.25889851045142,
+            46.30309158103266
+          ],
+          [
+            -76.25857396612966,
+            46.30319928104809
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-029",
+        "sheet": 4,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 99.3,
+        "dist_km": 29.514,
+        "marks_center_km": 29.5639,
+        "marks_from_m": -49.6,
+        "marks_to_m": 49.6,
+        "built_from_m": -49.6,
+        "built_to_m": 49.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.38,
+        "lidar_slope_m_km": 3.86,
+        "lidar_max_slope_m_km": 8.08,
+        "notes": "Upstream rapid of Rapides Canyon; 2–3 crisp cross-river hatch ticks (~100 m).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.24461422515849,
+            46.3123877227775
+          ],
+          [
+            -76.24452748669479,
+            46.31238385328711
+          ],
+          [
+            -76.24439977802292,
+            46.3124305567469
+          ],
+          [
+            -76.24406704741818,
+            46.312651367860624
+          ],
+          [
+            -76.24362410717725,
+            46.312695699147184
+          ],
+          [
+            -76.24349979424508,
+            46.31275320798558
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-030",
+        "sheet": 4,
+        "name": "",
+        "grade": "R1-2",
+        "grade_raw": "R1-2",
+        "labelled_length_m": null,
+        "geom_length_m": 64.6,
+        "dist_km": 29.706,
+        "marks_center_km": 29.7381,
+        "marks_from_m": -32.3,
+        "marks_to_m": 32.3,
+        "built_from_m": -32.3,
+        "built_to_m": 32.3,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.02,
+        "lidar_slope_m_km": -0.3,
+        "lidar_max_slope_m_km": 1.17,
+        "notes": "Downstream rapid of Rapides Canyon immediately above GB campsite / Canyon access; 2–3 cross-river hatch ticks (~90 m).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.24263001206275,
+            46.31324364527591
+          ],
+          [
+            -76.24254475614683,
+            46.31344611281572
+          ],
+          [
+            -76.2423047183134,
+            46.31366638986799
+          ],
+          [
+            -76.24228607986028,
+            46.31376014583397
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-031",
+        "sheet": 4,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 65.1,
+        "dist_km": 30.335,
+        "marks_center_km": 30.3678,
+        "marks_from_m": -32.6,
+        "marks_to_m": 32.6,
+        "built_from_m": -32.6,
+        "built_to_m": 32.6,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.03,
+        "lidar_slope_m_km": 0.42,
+        "lidar_max_slope_m_km": 6.87,
+        "notes": "Short swift downstream of Rapides Canyon and immediately upstream of km 36 marker.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.23853511976192,
+            46.314176957210115
+          ],
+          [
+            -76.23849770063049,
+            46.31421260863871
+          ],
+          [
+            -76.23843291982082,
+            46.31430213569378
+          ],
+          [
+            -76.23824825671123,
+            46.31472522870735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-005",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 43.6,
+        "dist_km": 34.214,
+        "marks_center_km": 34.2353,
+        "marks_from_m": -21.8,
+        "marks_to_m": 21.8,
+        "built_from_m": -21.8,
+        "built_to_m": 21.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.2,
+        "lidar_slope_m_km": -4.64,
+        "lidar_max_slope_m_km": 2.75,
+        "notes": "Short R1 just upstream of km 32.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.21488938399122,
+            46.32884003236986
+          ],
+          [
+            -76.21473439413364,
+            46.328870405558106
+          ],
+          [
+            -76.21432909479148,
+            46.328868722350855
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-006",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 68.2,
+        "dist_km": 35.905,
+        "marks_center_km": 35.9393,
+        "marks_from_m": -34.1,
+        "marks_to_m": 34.1,
+        "built_from_m": -34.1,
+        "built_to_m": 34.1,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.23,
+        "lidar_slope_m_km": 3.31,
+        "lidar_max_slope_m_km": 9.07,
+        "notes": "Upstream rapid of a pair sharing a single 'R1' label with a forked leader.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.20079920612446,
+            46.33877015697056
+          ],
+          [
+            -76.20063241039615,
+            46.33896209715143
+          ],
+          [
+            -76.20055706151726,
+            46.339156049305764
+          ],
+          [
+            -76.20047627095774,
+            46.33927695769812
+          ],
+          [
+            -76.20046548056854,
+            46.33933225077085
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-007",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 61.5,
+        "dist_km": 36.088,
+        "marks_center_km": 36.1188,
+        "marks_from_m": -30.8,
+        "marks_to_m": 30.8,
+        "built_from_m": -30.8,
+        "built_to_m": 30.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.22,
+        "lidar_slope_m_km": 3.6,
+        "lidar_max_slope_m_km": 8.5,
+        "notes": "Downstream rapid of a pair sharing a single 'R1' label with a forked leader (~140 m downstream of previous R1).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19969585255727,
+            46.34019510987564
+          ],
+          [
+            -76.19961904615195,
+            46.34025784905569
+          ],
+          [
+            -76.19928693800468,
+            46.34039624572347
+          ],
+          [
+            -76.19918092694152,
+            46.340468165402115
+          ],
+          [
+            -76.19913859744096,
+            46.340563863378364
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-008",
+        "sheet": 3,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 36.669,
+        "marks_center_km": 36.6888,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.1,
+        "lidar_slope_m_km": 2.45,
+        "lidar_max_slope_m_km": 4.53,
+        "notes": "Swift (EV) at narrow river bend upstream of Rapides Johnson; no cross-river hatch bars drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19854990799786,
+            46.343769856933584
+          ],
+          [
+            -76.19831268582725,
+            46.344090133258355
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-009",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 37.488,
+        "marks_center_km": 37.5076,
+        "marks_from_m": -10.9,
+        "marks_to_m": 10.9,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.31,
+        "lidar_slope_m_km": 7.66,
+        "lidar_max_slope_m_km": 14.05,
+        "notes": "Rapides Johnson — upstream R1 (lower branch of forked left-side 'R1' label).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19172640822715,
+            46.34934008496376
+          ],
+          [
+            -76.19146455415851,
+            46.34951391176064
+          ],
+          [
+            -76.19142111011209,
+            46.349609306308714
+          ],
+          [
+            -76.19142053185021,
+            46.34961803788777
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-010",
+        "sheet": 3,
+        "name": "",
+        "grade": "R2-3",
+        "grade_raw": "R2-3",
+        "labelled_length_m": null,
+        "geom_length_m": 42.9,
+        "dist_km": 37.593,
+        "marks_center_km": 37.6144,
+        "marks_from_m": -21.5,
+        "marks_to_m": 21.5,
+        "built_from_m": -21.5,
+        "built_to_m": 21.5,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.32,
+        "lidar_slope_m_km": 7.44,
+        "lidar_max_slope_m_km": 12.46,
+        "notes": "Rapides Johnson — R2-3 drop immediately downstream of upstream R1.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19155269322326,
+            46.350192373497215
+          ],
+          [
+            -76.19157191401152,
+            46.35024156434471
+          ],
+          [
+            -76.19157769495897,
+            46.350576957788356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-011",
+        "sheet": 3,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 40.5,
+        "dist_km": 37.673,
+        "marks_center_km": 37.6931,
+        "marks_from_m": -20.2,
+        "marks_to_m": 20.2,
+        "built_from_m": -20.2,
+        "built_to_m": 20.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.16,
+        "lidar_slope_m_km": 4.02,
+        "lidar_max_slope_m_km": 6.79,
+        "notes": "Rapides Johnson — R2 drop immediately downstream of R2-3.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19155964439729,
+            46.35090998950686
+          ],
+          [
+            -76.1915192171804,
+            46.351228821527044
+          ],
+          [
+            -76.19150261849485,
+            46.35127136312947
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-012",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 30.1,
+        "dist_km": 37.736,
+        "marks_center_km": 37.7511,
+        "marks_from_m": -15.1,
+        "marks_to_m": 15.1,
+        "built_from_m": -15.1,
+        "built_to_m": 15.1,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.172,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.32,
+        "lidar_slope_m_km": 10.56,
+        "lidar_max_slope_m_km": 13.43,
+        "notes": "Rapides Johnson — downstream R1 immediately below R2 (upper branch of forked left-side 'R1' label).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.1914258194354,
+            46.35146819441347
+          ],
+          [
+            -76.19140574719495,
+            46.35151963809963
+          ],
+          [
+            -76.19131524024306,
+            46.35163788157961
+          ],
+          [
+            -76.1912258602575,
+            46.351694848199166
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-013",
+        "sheet": 3,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 37.793,
+        "marks_center_km": 37.8125,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.38,
+        "lidar_slope_m_km": 9.5,
+        "lidar_max_slope_m_km": 14.45,
+        "notes": "Lower branch of forked 'EV' label, pointing just downstream of Rapides Johnson above the small island; no cross-river hatch bars drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.19094315355716,
+            46.351825308225
+          ],
+          [
+            -76.19048424745495,
+            46.35199439881782
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-014",
+        "sheet": 3,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 45.8,
+        "dist_km": 38.233,
+        "marks_center_km": 38.2561,
+        "marks_from_m": -22.9,
+        "marks_to_m": 22.9,
+        "built_from_m": -22.9,
+        "built_to_m": 22.9,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.05,
+        "lidar_slope_m_km": 1.01,
+        "lidar_max_slope_m_km": 2.52,
+        "notes": "R1 immediately downstream of the small island below Rapides Johnson (east-side 'R1' label).",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.18799091802649,
+            46.35454537703985
+          ],
+          [
+            -76.18772858680956,
+            46.35459018867177
+          ],
+          [
+            -76.18756804752513,
+            46.354668304710266
+          ],
+          [
+            -76.18748709885364,
+            46.35473740450923
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-015",
+        "sheet": 3,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 38.624,
+        "marks_center_km": 38.6443,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.04,
+        "lidar_slope_m_km": 1.06,
+        "lidar_max_slope_m_km": 1.98,
+        "notes": "Upper branch of forked 'EV' label, pointing just upstream of km 28; no cross-river hatch bars drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.18624863541481,
+            46.35766079333549
+          ],
+          [
+            -76.18625036946649,
+            46.35774091465327
+          ],
+          [
+            -76.18629916728403,
+            46.35787121910073
+          ],
+          [
+            -76.18640457669441,
+            46.357996757009836
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R03-016",
+        "sheet": 3,
+        "name": "",
+        "grade": "R?",
+        "grade_raw": "R?",
+        "labelled_length_m": null,
+        "geom_length_m": 40.0,
+        "dist_km": 41.737,
+        "marks_center_km": 41.7571,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": -20.0,
+        "built_to_m": 20.0,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.05,
+        "lidar_slope_m_km": 1.13,
+        "lidar_max_slope_m_km": 2.94,
+        "notes": "Unrated rapid ('R?') between km 28 and km 24, co-located with '?' uncertain campsite; no heavy cross-river hatch bars drawn.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.16978046681085,
+            46.37471419123467
+          ],
+          [
+            -76.16974858689095,
+            46.37473308949807
+          ],
+          [
+            -76.16946719862014,
+            46.374977897697704
+          ],
+          [
+            -76.1694592421644,
+            46.37499510817063
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R02-001",
+        "sheet": 2,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 202.5,
+        "dist_km": 56.809,
+        "marks_center_km": 56.9101,
+        "marks_from_m": -101.2,
+        "marks_to_m": 101.2,
+        "built_from_m": -101.2,
+        "built_to_m": 101.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.04,
+        "lidar_slope_m_km": 0.19,
+        "lidar_max_slope_m_km": 5.68,
+        "notes": "Rivière de l'Aigle between km 12 and km 8; label EV on river right (SE) bank at (414490, 5141880) beside hatched section.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.11672023456738,
+            46.42463768374152
+          ],
+          [
+            -76.11672298947113,
+            46.424653919026376
+          ],
+          [
+            -76.11690012679827,
+            46.424854615747
+          ],
+          [
+            -76.11692734523493,
+            46.42491892726538
+          ],
+          [
+            -76.11692873857392,
+            46.42502414396779
+          ],
+          [
+            -76.11682779070033,
+            46.425282692115175
+          ],
+          [
+            -76.11674232724,
+            46.42536655283683
+          ],
+          [
+            -76.11658868289263,
+            46.42545613297227
+          ],
+          [
+            -76.11609046823362,
+            46.425580995961724
+          ],
+          [
+            -76.11592681657498,
+            46.42565451626073
+          ],
+          [
+            -76.11555984219099,
+            46.42594725938721
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R02-002",
+        "sheet": 2,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 109.5,
+        "dist_km": 59.82,
+        "marks_center_km": 59.8743,
+        "marks_from_m": -54.7,
+        "marks_to_m": 54.7,
+        "built_from_m": -54.7,
+        "built_to_m": 54.7,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.09,
+        "lidar_slope_m_km": -0.85,
+        "lidar_max_slope_m_km": 3.86,
+        "notes": "Rivière de l'Aigle upstream of km 8 (lower of two adjacent EV labels); label EV at (414950, 5143700) on NW bank beside hatched channel just south of cabins.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.10552437220792,
+            46.440446526253055
+          ],
+          [
+            -76.10534350776265,
+            46.44037029609025
+          ],
+          [
+            -76.10510068681812,
+            46.440342424361
+          ],
+          [
+            -76.10464947977107,
+            46.44022685877165
+          ],
+          [
+            -76.10416440550611,
+            46.440209070372
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R02-003",
+        "sheet": 2,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 230.3,
+        "dist_km": 60.234,
+        "marks_center_km": 60.3488,
+        "marks_from_m": -115.2,
+        "marks_to_m": 115.2,
+        "built_from_m": -115.2,
+        "built_to_m": 115.2,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.21,
+        "lidar_slope_m_km": 0.92,
+        "lidar_max_slope_m_km": 7.82,
+        "notes": "Rivière de l'Aigle upstream of km 8 (upper of two adjacent EV labels); label EV at (415090, 5143960) with bent black leader going east to (415400, 5143900) then south to river bend at (415380, 5143740) east of cabins.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.1022764514423,
+            46.44156091226744
+          ],
+          [
+            -76.10228363367963,
+            46.4420148072852
+          ],
+          [
+            -76.10224205157606,
+            46.442110743017686
+          ],
+          [
+            -76.10215314041619,
+            46.442192240516846
+          ],
+          [
+            -76.10192571353731,
+            46.44233163263336
+          ],
+          [
+            -76.10175563789734,
+            46.44239493184786
+          ],
+          [
+            -76.10160196122901,
+            46.442484556376634
+          ],
+          [
+            -76.10122446335393,
+            46.442551204676185
+          ],
+          [
+            -76.10103467825073,
+            46.4425211225473
+          ],
+          [
+            -76.10070751592622,
+            46.44236992971427
+          ],
+          [
+            -76.10049453101789,
+            46.44221608735451
+          ],
+          [
+            -76.10046251878748,
+            46.44217715385006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R02-004",
+        "sheet": 2,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1",
+        "labelled_length_m": null,
+        "geom_length_m": 475.6,
+        "dist_km": 70.943,
+        "marks_center_km": 71.1806,
+        "marks_from_m": -237.8,
+        "marks_to_m": 237.8,
+        "built_from_m": -237.8,
+        "built_to_m": 237.8,
+        "channel_relation": "main_route",
+        "geom_source": "channel_segment",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.07,
+        "lidar_slope_m_km": 0.15,
+        "lidar_max_slope_m_km": 9.59,
+        "notes": "Rivière Désert just downstream of km 20 / Pont de l'Aigle; inverted label R1 at (420800, 5143680) on river right (west) bank beside bend.",
+        "flags": "",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.02944509068277,
+            46.443684022496704
+          ],
+          [
+            -76.02873900938869,
+            46.44335060933199
+          ],
+          [
+            -76.02802688432197,
+            46.442880345126
+          ],
+          [
+            -76.02782780986585,
+            46.44268610140937
+          ],
+          [
+            -76.02766562035461,
+            46.442408518823584
+          ],
+          [
+            -76.02761098366395,
+            46.442062273311954
+          ],
+          [
+            -76.02750318821535,
+            46.44194856028027
+          ],
+          [
+            -76.02746332247521,
+            46.441851817334474
+          ],
+          [
+            -76.02746316984938,
+            46.44145791160799
+          ],
+          [
+            -76.02758702380304,
+            46.44102660496234
+          ],
+          [
+            -76.02798417912125,
+            46.440563279113476
+          ],
+          [
+            -76.02814231104266,
+            46.44028465272285
+          ],
+          [
+            -76.02821937997996,
+            46.4401984971652
+          ],
+          [
+            -76.02833206610745,
+            46.4401172709157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-019",
+        "sheet": 4,
+        "name": "",
+        "grade": "R3-4",
+        "grade_raw": "R3-4 EH",
+        "labelled_length_m": null,
+        "geom_length_m": 160.6,
+        "dist_km": 22.817,
+        "marks_center_km": 22.817,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 5.46,
+        "lidar_slope_m_km": 34.0,
+        "lidar_max_slope_m_km": 113.09,
+        "notes": "On tributary Rivière du Hibou immediately downstream of Barrage; EH = high water (eaux hautes); bracketed by two leader lines with 4 cross-river hatch ticks (~150 m).",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.32069553743858,
+            46.27570913020487
+          ],
+          [
+            -76.32066915373657,
+            46.27569143498818
+          ],
+          [
+            -76.32064277005155,
+            46.275673739765146
+          ],
+          [
+            -76.32061638638352,
+            46.27565604453581
+          ],
+          [
+            -76.32059000273246,
+            46.27563834930014
+          ],
+          [
+            -76.32056361909838,
+            46.27562065405815
+          ],
+          [
+            -76.32053723548128,
+            46.27560295880983
+          ],
+          [
+            -76.32051085188115,
+            46.27558526355519
+          ],
+          [
+            -76.32048446829802,
+            46.27556756829423
+          ],
+          [
+            -76.320458517026,
+            46.275567868057024
+          ],
+          [
+            -76.3204321334679,
+            46.275550172783674
+          ],
+          [
+            -76.32040574992682,
+            46.27553247750398
+          ],
+          [
+            -76.32037936640268,
+            46.275514782217975
+          ],
+          [
+            -76.32035298289554,
+            46.27549708692565
+          ],
+          [
+            -76.32032659940538,
+            46.27547939162698
+          ],
+          [
+            -76.32030021593219,
+            46.27546169632201
+          ],
+          [
+            -76.32027426470823,
+            46.275461996042466
+          ],
+          [
+            -76.32024831348384,
+            46.275462295757045
+          ],
+          [
+            -76.32022236225903,
+            46.27546259546572
+          ],
+          [
+            -76.32019641103382,
+            46.2754628951685
+          ],
+          [
+            -76.3201704598082,
+            46.27546319486541
+          ],
+          [
+            -76.32014450858215,
+            46.275463494556426
+          ],
+          [
+            -76.3201185573557,
+            46.27546379424155
+          ],
+          [
+            -76.32009260612884,
+            46.275464093920796
+          ],
+          [
+            -76.32006665490157,
+            46.275464393594135
+          ],
+          [
+            -76.32004070367387,
+            46.27546469326159
+          ],
+          [
+            -76.32001475244577,
+            46.27546499292316
+          ],
+          [
+            -76.31998880121726,
+            46.27546529257884
+          ],
+          [
+            -76.31996284998833,
+            46.27546559222864
+          ],
+          [
+            -76.319936898759,
+            46.27546589187255
+          ],
+          [
+            -76.31991051541587,
+            46.27544819647618
+          ],
+          [
+            -76.3198845641942,
+            46.27544849610812
+          ],
+          [
+            -76.3198586129721,
+            46.27544879573417
+          ],
+          [
+            -76.3198326617496,
+            46.27544909535434
+          ],
+          [
+            -76.31980671052669,
+            46.275449394968604
+          ],
+          [
+            -76.31978075930336,
+            46.27544969457699
+          ],
+          [
+            -76.31975480807961,
+            46.27544999417949
+          ],
+          [
+            -76.31972885685546,
+            46.275450293776096
+          ],
+          [
+            -76.3197029056309,
+            46.27545059336681
+          ],
+          [
+            -76.31967695440592,
+            46.275450892951646
+          ],
+          [
+            -76.31965057115248,
+            46.27543319749428
+          ],
+          [
+            -76.31962461993517,
+            46.27543349706715
+          ],
+          [
+            -76.31959866871745,
+            46.27543379663412
+          ],
+          [
+            -76.31957271749931,
+            46.27543409619521
+          ],
+          [
+            -76.31954676628075,
+            46.27543439575041
+          ],
+          [
+            -76.3195208150618,
+            46.275434695299715
+          ],
+          [
+            -76.31949486384241,
+            46.27543499484314
+          ],
+          [
+            -76.31946891262263,
+            46.27543529438067
+          ],
+          [
+            -76.31944296140243,
+            46.27543559391231
+          ],
+          [
+            -76.31941701018182,
+            46.27543589343807
+          ],
+          [
+            -76.31939105896079,
+            46.27543619295795
+          ],
+          [
+            -76.31936510773934,
+            46.27543649247192
+          ],
+          [
+            -76.3193391565175,
+            46.27543679198001
+          ],
+          [
+            -76.31931320529524,
+            46.27543709148221
+          ],
+          [
+            -76.31928725407256,
+            46.275437390978524
+          ],
+          [
+            -76.31926130284947,
+            46.275437690468955
+          ],
+          [
+            -76.31923535162596,
+            46.27543798995348
+          ],
+          [
+            -76.31920940040206,
+            46.27543828943213
+          ],
+          [
+            -76.31918344917774,
+            46.27543858890489
+          ],
+          [
+            -76.31915706608666,
+            46.275420893331834
+          ],
+          [
+            -76.31913111487,
+            46.27542119279262
+          ],
+          [
+            -76.31910516365294,
+            46.27542149224753
+          ],
+          [
+            -76.31907921243544,
+            46.27542179169655
+          ],
+          [
+            -76.31905326121753,
+            46.275422091139674
+          ],
+          [
+            -76.31902730999923,
+            46.275422390576914
+          ],
+          [
+            -76.3190013587805,
+            46.27542269000826
+          ],
+          [
+            -76.31897497575488,
+            46.27540499439243
+          ],
+          [
+            -76.31894902454383,
+            46.27540529381182
+          ],
+          [
+            -76.31892307333234,
+            46.275405593225315
+          ],
+          [
+            -76.31889712212046,
+            46.27540589263292
+          ],
+          [
+            -76.31887073913606,
+            46.275388196992544
+          ],
+          [
+            -76.31884478793184,
+            46.27538849638818
+          ],
+          [
+            -76.31881840497248,
+            46.2753708007354
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-020",
+        "sheet": 4,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3 EH",
+        "labelled_length_m": null,
+        "geom_length_m": 142.9,
+        "dist_km": 22.817,
+        "marks_center_km": 22.817,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 2.1,
+        "lidar_slope_m_km": 14.68,
+        "lidar_max_slope_m_km": 25.46,
+        "notes": "On tributary Rivière du Hibou; EH = high water (eaux hautes); 3 cross-river hatch ticks (~100 m).",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.31424840648228,
+            46.27531543112316
+          ],
+          [
+            -76.31422245526421,
+            46.27531572946931
+          ],
+          [
+            -76.31419650404575,
+            46.275316027809566
+          ],
+          [
+            -76.31417055282688,
+            46.27531632614393
+          ],
+          [
+            -76.31414417138392,
+            46.27529862939586
+          ],
+          [
+            -76.3141182201727,
+            46.27529892771827
+          ],
+          [
+            -76.31409226896109,
+            46.27529922603478
+          ],
+          [
+            -76.31406588755127,
+            46.27528152926825
+          ],
+          [
+            -76.31403993634731,
+            46.2752818275728
+          ],
+          [
+            -76.31401398514295,
+            46.27528212587146
+          ],
+          [
+            -76.31398803393816,
+            46.27528242416424
+          ],
+          [
+            -76.31396208273298,
+            46.275282722451124
+          ],
+          [
+            -76.31393613152738,
+            46.27528302073212
+          ],
+          [
+            -76.31391018032137,
+            46.27528331900723
+          ],
+          [
+            -76.31388422911496,
+            46.27528361727644
+          ],
+          [
+            -76.31385827790812,
+            46.27528391553979
+          ],
+          [
+            -76.31383232670089,
+            46.27528421379723
+          ],
+          [
+            -76.31380680560612,
+            46.27530250712781
+          ],
+          [
+            -76.31378085438956,
+            46.27530280537366
+          ],
+          [
+            -76.31375490317261,
+            46.27530310361363
+          ],
+          [
+            -76.31372895195523,
+            46.2753034018477
+          ],
+          [
+            -76.31370300073743,
+            46.27530370007589
+          ],
+          [
+            -76.31367704951924,
+            46.275303998298185
+          ],
+          [
+            -76.31365109830065,
+            46.27530429651459
+          ],
+          [
+            -76.31362514708162,
+            46.275304594725114
+          ],
+          [
+            -76.31359876581723,
+            46.27528689784921
+          ],
+          [
+            -76.31357281460589,
+            46.27528719604778
+          ],
+          [
+            -76.31354686339412,
+            46.275287494240445
+          ],
+          [
+            -76.31352091218196,
+            46.27528779242722
+          ],
+          [
+            -76.31349496096938,
+            46.275288090608115
+          ],
+          [
+            -76.31346900975639,
+            46.27528838878312
+          ],
+          [
+            -76.31344305854299,
+            46.27528868695223
+          ],
+          [
+            -76.31341667734405,
+            46.27527099003357
+          ],
+          [
+            -76.31339072613831,
+            46.275271288190716
+          ],
+          [
+            -76.31336434496443,
+            46.27525359125965
+          ],
+          [
+            -76.31333839376637,
+            46.27525388940484
+          ],
+          [
+            -76.31331244256789,
+            46.275254187544135
+          ],
+          [
+            -76.31328649136901,
+            46.27525448567754
+          ],
+          [
+            -76.31326054016971,
+            46.27525478380507
+          ],
+          [
+            -76.31323415904514,
+            46.27523708684338
+          ],
+          [
+            -76.3132082078535,
+            46.275237384958935
+          ],
+          [
+            -76.31318225666146,
+            46.2752376830686
+          ],
+          [
+            -76.31315630546902,
+            46.27523798117238
+          ],
+          [
+            -76.31312992438565,
+            46.27522028418615
+          ],
+          [
+            -76.31310397320087,
+            46.27522058227797
+          ],
+          [
+            -76.31307802201567,
+            46.2752208803639
+          ],
+          [
+            -76.31305164096545,
+            46.275203183359196
+          ],
+          [
+            -76.31302568978793,
+            46.27520348143316
+          ],
+          [
+            -76.31299973861002,
+            46.27520377950123
+          ],
+          [
+            -76.31297378743166,
+            46.275204077563416
+          ],
+          [
+            -76.3129478362529,
+            46.275204375619715
+          ],
+          [
+            -76.31292188507375,
+            46.275204673670125
+          ],
+          [
+            -76.31289593389417,
+            46.275204971714636
+          ],
+          [
+            -76.31286998271418,
+            46.27520526975327
+          ],
+          [
+            -76.3128436017375,
+            46.27518757269973
+          ],
+          [
+            -76.31281722077779,
+            46.27516987563987
+          ],
+          [
+            -76.31279083983506,
+            46.27515217857368
+          ],
+          [
+            -76.31276445890931,
+            46.275134481501176
+          ],
+          [
+            -76.31273807800054,
+            46.27511678442235
+          ],
+          [
+            -76.31273764824026,
+            46.27509878933503
+          ],
+          [
+            -76.31271126735737,
+            46.27508109224963
+          ],
+          [
+            -76.31268488649145,
+            46.275063395157915
+          ],
+          [
+            -76.31268445674938,
+            46.27504540007003
+          ],
+          [
+            -76.31265807590934,
+            46.27502770297174
+          ],
+          [
+            -76.3126316950863,
+            46.275010005867145
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-021",
+        "sheet": 4,
+        "name": "",
+        "grade": "R1",
+        "grade_raw": "R1 EH",
+        "labelled_length_m": null,
+        "geom_length_m": 97.9,
+        "dist_km": 22.817,
+        "marks_center_km": 22.817,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": -0.01,
+        "lidar_slope_m_km": -0.13,
+        "lidar_max_slope_m_km": 1.46,
+        "notes": "On tributary Rivière du Hibou; stacked vertical label 'R1' / 'EH' (high water).",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.30800447261602,
+            46.27473004337511
+          ],
+          [
+            -76.30797809341284,
+            46.274712345178386
+          ],
+          [
+            -76.30795171422666,
+            46.27469464697535
+          ],
+          [
+            -76.30792576323626,
+            46.27469494388929
+          ],
+          [
+            -76.30789981224545,
+            46.274695240797335
+          ],
+          [
+            -76.30787386125424,
+            46.27469553769947
+          ],
+          [
+            -76.3078479102626,
+            46.27469583459574
+          ],
+          [
+            -76.30782195927057,
+            46.27469613148612
+          ],
+          [
+            -76.30779600827812,
+            46.2746964283706
+          ],
+          [
+            -76.30777005728527,
+            46.2746967252492
+          ],
+          [
+            -76.307744106292,
+            46.274697022121906
+          ],
+          [
+            -76.30771815529833,
+            46.27469731898873
+          ],
+          [
+            -76.30769220430426,
+            46.27469761584967
+          ],
+          [
+            -76.30766625330976,
+            46.27469791270471
+          ],
+          [
+            -76.30764030231487,
+            46.27469820955386
+          ],
+          [
+            -76.30761435131956,
+            46.27469850639713
+          ],
+          [
+            -76.30758840032385,
+            46.27469880323451
+          ],
+          [
+            -76.30756244932772,
+            46.274699100065995
+          ],
+          [
+            -76.30753649833119,
+            46.2746993968916
+          ],
+          [
+            -76.30751054733425,
+            46.2746996937113
+          ],
+          [
+            -76.3074845963369,
+            46.27469999052513
+          ],
+          [
+            -76.30745864533914,
+            46.27470028733307
+          ],
+          [
+            -76.30743269434097,
+            46.27470058413511
+          ],
+          [
+            -76.3074067433424,
+            46.27470088093127
+          ],
+          [
+            -76.30738079234341,
+            46.274701177721546
+          ],
+          [
+            -76.30735484134402,
+            46.27470147450591
+          ],
+          [
+            -76.30732889034422,
+            46.274701771284406
+          ],
+          [
+            -76.30730293934401,
+            46.27470206805701
+          ],
+          [
+            -76.30727698834338,
+            46.274702364823725
+          ],
+          [
+            -76.30725103734235,
+            46.27470266158455
+          ],
+          [
+            -76.30722508634092,
+            46.27470295833948
+          ],
+          [
+            -76.30719913533908,
+            46.274703255088546
+          ],
+          [
+            -76.3071731843368,
+            46.27470355183169
+          ],
+          [
+            -76.30714723333415,
+            46.27470384856897
+          ],
+          [
+            -76.30712128233107,
+            46.27470414530035
+          ],
+          [
+            -76.30709575923514,
+            46.274722437155006
+          ],
+          [
+            -76.30707023612223,
+            46.27474072900408
+          ],
+          [
+            -76.30704471299235,
+            46.274759020847576
+          ],
+          [
+            -76.30701918984548,
+            46.274777312685494
+          ],
+          [
+            -76.30699366668163,
+            46.27479560451784
+          ],
+          [
+            -76.3069681435008,
+            46.27481389634459
+          ],
+          [
+            -76.30694262030299,
+            46.27483218816578
+          ],
+          [
+            -76.3069170970882,
+            46.27485047998138
+          ],
+          [
+            -76.30689157385643,
+            46.274868771791425
+          ],
+          [
+            -76.30686605060768,
+            46.27488706359587
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-022",
+        "sheet": 4,
+        "name": "",
+        "grade": "R2",
+        "grade_raw": "R2",
+        "labelled_length_m": null,
+        "geom_length_m": 236.7,
+        "dist_km": 22.832,
+        "marks_center_km": 22.8318,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 1.71,
+        "lidar_slope_m_km": 7.21,
+        "lidar_max_slope_m_km": 18.63,
+        "notes": "On tributary Rivière du Hibou; 4 diagonal cross-river hatch ticks (~170 m).",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.30244439752225,
+            46.27561252683898
+          ],
+          [
+            -76.3024188724319,
+            46.27563081766719
+          ],
+          [
+            -76.30239334732457,
+            46.27564910848982
+          ],
+          [
+            -76.30236739582618,
+            46.27564940414683
+          ],
+          [
+            -76.30234187069297,
+            46.27566769495817
+          ],
+          [
+            -76.30231591918528,
+            46.27566799060359
+          ],
+          [
+            -76.30229039402619,
+            46.27568628140365
+          ],
+          [
+            -76.3022648688501,
+            46.27570457219814
+          ],
+          [
+            -76.30223934365705,
+            46.27572286298704
+          ],
+          [
+            -76.30221339212227,
+            46.27572315860946
+          ],
+          [
+            -76.30218786690332,
+            46.27574144938707
+          ],
+          [
+            -76.30216234166743,
+            46.27575974015912
+          ],
+          [
+            -76.30213681641453,
+            46.27577803092558
+          ],
+          [
+            -76.30211129114466,
+            46.27579632168647
+          ],
+          [
+            -76.3020857658578,
+            46.27581461244176
+          ],
+          [
+            -76.30205981427811,
+            46.27581490802979
+          ],
+          [
+            -76.30203428896537,
+            46.27583319877379
+          ],
+          [
+            -76.30200833737638,
+            46.27583349435021
+          ],
+          [
+            -76.30198238578699,
+            46.275833789920725
+          ],
+          [
+            -76.30195643419718,
+            46.27583408548536
+          ],
+          [
+            -76.30193048260698,
+            46.2758343810441
+          ],
+          [
+            -76.30190453101635,
+            46.27583467659695
+          ],
+          [
+            -76.30187857942532,
+            46.275834972143926
+          ],
+          [
+            -76.30185262783388,
+            46.275835267685004
+          ],
+          [
+            -76.30182667624204,
+            46.27583556322019
+          ],
+          [
+            -76.30180029845884,
+            46.27581786358593
+          ],
+          [
+            -76.30177392069263,
+            46.275800163945334
+          ],
+          [
+            -76.30174754294339,
+            46.275782464298416
+          ],
+          [
+            -76.30172116521112,
+            46.27576476464521
+          ],
+          [
+            -76.30169478749585,
+            46.275747064985666
+          ],
+          [
+            -76.30166840979756,
+            46.2757293653198
+          ],
+          [
+            -76.3016679836515,
+            46.27571137015496
+          ],
+          [
+            -76.30164160597909,
+            46.275693670482546
+          ],
+          [
+            -76.30161522832364,
+            46.27567597080381
+          ],
+          [
+            -76.3016148021958,
+            46.27565797563842
+          ],
+          [
+            -76.30158842456623,
+            46.275640275953116
+          ],
+          [
+            -76.30156204695366,
+            46.27562257626149
+          ],
+          [
+            -76.301561620844,
+            46.27560458109556
+          ],
+          [
+            -76.30156119473476,
+            46.27558658592955
+          ],
+          [
+            -76.3015607686259,
+            46.27556859076349
+          ],
+          [
+            -76.30156034251748,
+            46.27555059559735
+          ],
+          [
+            -76.30155991640945,
+            46.27553260043117
+          ],
+          [
+            -76.30155949030184,
+            46.27551460526493
+          ],
+          [
+            -76.30153311275961,
+            46.275496905565525
+          ],
+          [
+            -76.3015326866613,
+            46.275478910398974
+          ],
+          [
+            -76.30153226056339,
+            46.27546091523236
+          ],
+          [
+            -76.30150588305595,
+            46.275443215526145
+          ],
+          [
+            -76.3014795055655,
+            46.27542551581362
+          ],
+          [
+            -76.301453128092,
+            46.275407816094784
+          ],
+          [
+            -76.30142675063551,
+            46.27539011636962
+          ],
+          [
+            -76.30140037319599,
+            46.27537241663814
+          ],
+          [
+            -76.30137399577345,
+            46.275354716900345
+          ],
+          [
+            -76.30134761836788,
+            46.27533701715623
+          ],
+          [
+            -76.3013212409793,
+            46.275319317405796
+          ],
+          [
+            -76.30129486360772,
+            46.27530161764904
+          ],
+          [
+            -76.3012684862531,
+            46.27528391788597
+          ],
+          [
+            -76.30124210891546,
+            46.27526621811659
+          ],
+          [
+            -76.3012157315948,
+            46.27524851834089
+          ],
+          [
+            -76.30118935429111,
+            46.27523081855887
+          ],
+          [
+            -76.30116340297778,
+            46.27523111394056
+          ],
+          [
+            -76.301137451664,
+            46.27523140931636
+          ],
+          [
+            -76.30111107439349,
+            46.275213709515874
+          ],
+          [
+            -76.3010851230874,
+            46.275214004879714
+          ],
+          [
+            -76.30105917178092,
+            46.275214300237664
+          ],
+          [
+            -76.30103279454353,
+            46.275196600418724
+          ],
+          [
+            -76.30100684324472,
+            46.27519689576471
+          ],
+          [
+            -76.30098046603241,
+            46.27517919593337
+          ],
+          [
+            -76.30095451474126,
+            46.275179491267394
+          ],
+          [
+            -76.30092856344973,
+            46.27517978659554
+          ],
+          [
+            -76.30090261215778,
+            46.275180081917775
+          ],
+          [
+            -76.30087666086544,
+            46.27518037723414
+          ],
+          [
+            -76.30085028370243,
+            46.275162677372194
+          ],
+          [
+            -76.30082433241775,
+            46.2751629726766
+          ],
+          [
+            -76.3007979552798,
+            46.27514527280225
+          ],
+          [
+            -76.30077200400281,
+            46.275145568094686
+          ],
+          [
+            -76.30074562688993,
+            46.27512786820795
+          ],
+          [
+            -76.30071924979403,
+            46.27511016831491
+          ],
+          [
+            -76.3006928727151,
+            46.27509246841554
+          ],
+          [
+            -76.30066649565316,
+            46.27507476850986
+          ],
+          [
+            -76.3006401186082,
+            46.27505706859785
+          ],
+          [
+            -76.30061374158022,
+            46.275039368679536
+          ],
+          [
+            -76.30058736456921,
+            46.2750216687549
+          ],
+          [
+            -76.30056141334839,
+            46.27502196399894
+          ],
+          [
+            -76.30053503636246,
+            46.275004264061906
+          ],
+          [
+            -76.30050908514932,
+            46.27500455929398
+          ],
+          [
+            -76.30048270818844,
+            46.274986859344565
+          ],
+          [
+            -76.30045675698297,
+            46.274987154564684
+          ],
+          [
+            -76.30043080577708,
+            46.274987449778905
+          ],
+          [
+            -76.3004048545708,
+            46.274987744987236
+          ],
+          [
+            -76.30037847765117,
+            46.27497004501329
+          ],
+          [
+            -76.30035252645256,
+            46.274970340209656
+          ],
+          [
+            -76.30032614955797,
+            46.27495264022331
+          ],
+          [
+            -76.30029977268038,
+            46.274934940230644
+          ],
+          [
+            -76.30027382149753,
+            46.27493523540899
+          ],
+          [
+            -76.30024787031428,
+            46.27493553058142
+          ],
+          [
+            -76.30022191913062,
+            46.274935825747995
+          ],
+          [
+            -76.30019554229425,
+            46.274918125730785
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-023",
+        "sheet": 4,
+        "name": "",
+        "grade": "R3",
+        "grade_raw": "R3",
+        "labelled_length_m": null,
+        "geom_length_m": 327.6,
+        "dist_km": 22.84,
+        "marks_center_km": 22.8402,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.14,
+        "lidar_slope_m_km": 0.42,
+        "lidar_max_slope_m_km": 71.02,
+        "notes": "On tributary Rivière du Hibou; short drop with leader and hatch ticks.",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.29793863829174,
+            46.27497977253896
+          ],
+          [
+            -76.29793906320624,
+            46.27499776773274
+          ],
+          [
+            -76.29791353687585,
+            46.27501605756948
+          ],
+          [
+            -76.2978880105285,
+            46.275034347400634
+          ],
+          [
+            -76.29786248416416,
+            46.275052637226196
+          ],
+          [
+            -76.29783695778283,
+            46.27507092704619
+          ],
+          [
+            -76.29781143138453,
+            46.275089216860614
+          ],
+          [
+            -76.29778590496925,
+            46.275107506669436
+          ],
+          [
+            -76.29776037853699,
+            46.27512579647268
+          ],
+          [
+            -76.29773485208774,
+            46.27514408627035
+          ],
+          [
+            -76.29770932562153,
+            46.27516237606244
+          ],
+          [
+            -76.29768379913833,
+            46.27518066584895
+          ],
+          [
+            -76.29765784781259,
+            46.275180960434724
+          ],
+          [
+            -76.2976323213035,
+            46.275199250209944
+          ],
+          [
+            -76.29760679477745,
+            46.275217539979586
+          ],
+          [
+            -76.29758126823441,
+            46.27523582974365
+          ],
+          [
+            -76.29755531688157,
+            46.27523612430644
+          ],
+          [
+            -76.29752936552832,
+            46.27523641886333
+          ],
+          [
+            -76.29750341417468,
+            46.27523671341434
+          ],
+          [
+            -76.29747746282061,
+            46.27523700795945
+          ],
+          [
+            -76.29745151146615,
+            46.27523730249867
+          ],
+          [
+            -76.29742556011128,
+            46.27523759703201
+          ],
+          [
+            -76.2974000334979,
+            46.27525588675626
+          ],
+          [
+            -76.29737450686753,
+            46.27527417647493
+          ],
+          [
+            -76.29734855549445,
+            46.275274470990965
+          ],
+          [
+            -76.29732260412099,
+            46.275274765501116
+          ],
+          [
+            -76.29729665274712,
+            46.275275060005384
+          ],
+          [
+            -76.29727070137284,
+            46.27527535450374
+          ],
+          [
+            -76.29724474999814,
+            46.27527564899623
+          ],
+          [
+            -76.29721879862306,
+            46.275275943482825
+          ],
+          [
+            -76.29719284724756,
+            46.27527623796353
+          ],
+          [
+            -76.29716689587165,
+            46.27527653243834
+          ],
+          [
+            -76.29714051983797,
+            46.27525883170868
+          ],
+          [
+            -76.29711414382125,
+            46.27524113097271
+          ],
+          [
+            -76.29708776782152,
+            46.27522343023042
+          ],
+          [
+            -76.29706139183875,
+            46.27520572948181
+          ],
+          [
+            -76.2970354404948,
+            46.275206023926444
+          ],
+          [
+            -76.29700948915043,
+            46.2752063183652
+          ],
+          [
+            -76.29698353780563,
+            46.27520661279805
+          ],
+          [
+            -76.29695758646045,
+            46.27520690722503
+          ],
+          [
+            -76.29693163511484,
+            46.275207201646104
+          ],
+          [
+            -76.29690568376887,
+            46.2752074960613
+          ],
+          [
+            -76.29687973242245,
+            46.2752077904706
+          ],
+          [
+            -76.29685378107564,
+            46.27520808487401
+          ],
+          [
+            -76.29682825428272,
+            46.27522637447252
+          ],
+          [
+            -76.2968023029266,
+            46.27522666886433
+          ],
+          [
+            -76.29677635157009,
+            46.27522696325027
+          ],
+          [
+            -76.29675040021316,
+            46.275227257630306
+          ],
+          [
+            -76.29672444885584,
+            46.27522755200446
+          ],
+          [
+            -76.29669849749811,
+            46.27522784637272
+          ],
+          [
+            -76.29667254613997,
+            46.2752281407351
+          ],
+          [
+            -76.29664659478144,
+            46.27522843509159
+          ],
+          [
+            -76.29662064342247,
+            46.27522872944219
+          ],
+          [
+            -76.29659511654141,
+            46.27524701898947
+          ],
+          [
+            -76.29656916517315,
+            46.27524731332847
+          ],
+          [
+            -76.29654363826621,
+            46.275265602864465
+          ],
+          [
+            -76.29651768688866,
+            46.275265897191865
+          ],
+          [
+            -76.2964917355107,
+            46.275266191513396
+          ],
+          [
+            -76.29646578413234,
+            46.27526648582902
+          ],
+          [
+            -76.29643983275358,
+            46.275266780138764
+          ],
+          [
+            -76.2964138813744,
+            46.27526707444263
+          ],
+          [
+            -76.29638792999482,
+            46.275267368740586
+          ],
+          [
+            -76.29636197861484,
+            46.27526766303267
+          ],
+          [
+            -76.29633602723446,
+            46.27526795731886
+          ],
+          [
+            -76.29631007585365,
+            46.275268251599165
+          ],
+          [
+            -76.29628412447246,
+            46.275268545873566
+          ],
+          [
+            -76.29625817309086,
+            46.2752688401421
+          ],
+          [
+            -76.29623222170886,
+            46.27526913440473
+          ],
+          [
+            -76.29620584597511,
+            46.27525143345622
+          ],
+          [
+            -76.29617947025834,
+            46.27523373250137
+          ],
+          [
+            -76.2961535188921,
+            46.275234026745984
+          ],
+          [
+            -76.29612756752545,
+            46.275234320984694
+          ],
+          [
+            -76.2961016161584,
+            46.275234615217514
+          ],
+          [
+            -76.29607566479093,
+            46.27523490944445
+          ],
+          [
+            -76.29604971342307,
+            46.2752352036655
+          ],
+          [
+            -76.29602376205479,
+            46.27523549788065
+          ],
+          [
+            -76.29599781068612,
+            46.275235792089916
+          ],
+          [
+            -76.29597185931704,
+            46.27523608629329
+          ],
+          [
+            -76.29594548368193,
+            46.27521838528357
+          ],
+          [
+            -76.29591953232053,
+            46.27521867947498
+          ],
+          [
+            -76.29589358095872,
+            46.275218973660515
+          ],
+          [
+            -76.29586762959651,
+            46.27521926784015
+          ],
+          [
+            -76.29584125400264,
+            46.27520156680589
+          ],
+          [
+            -76.29581530264811,
+            46.275201860973574
+          ],
+          [
+            -76.2957889270793,
+            46.27518415992691
+          ],
+          [
+            -76.29576255152747,
+            46.27516645887394
+          ],
+          [
+            -76.29573617599263,
+            46.27514875781467
+          ],
+          [
+            -76.29570980047477,
+            46.275131056749075
+          ],
+          [
+            -76.29568342497387,
+            46.275113355677156
+          ],
+          [
+            -76.29565704948996,
+            46.27509565459892
+          ],
+          [
+            -76.29563067402304,
+            46.275077953514376
+          ],
+          [
+            -76.29560429857311,
+            46.275060252423515
+          ],
+          [
+            -76.2956038744219,
+            46.27504225721331
+          ],
+          [
+            -76.2956034502711,
+            46.275024262003036
+          ],
+          [
+            -76.29560302612072,
+            46.275006266792715
+          ],
+          [
+            -76.29560260197074,
+            46.27498827158233
+          ],
+          [
+            -76.29560217782117,
+            46.27497027637188
+          ],
+          [
+            -76.29560175367199,
+            46.27495228116137
+          ],
+          [
+            -76.29560132952322,
+            46.27493428595081
+          ],
+          [
+            -76.29560090537485,
+            46.27491629074019
+          ],
+          [
+            -76.2956004812269,
+            46.2748982955295
+          ],
+          [
+            -76.2956260082843,
+            46.27488000620149
+          ],
+          [
+            -76.29562558412866,
+            46.27486201099087
+          ],
+          [
+            -76.29565111116099,
+            46.27484372165741
+          ],
+          [
+            -76.29565068699767,
+            46.274825726446856
+          ],
+          [
+            -76.29567621400494,
+            46.27480743710793
+          ],
+          [
+            -76.29570174099523,
+            46.274789147763435
+          ],
+          [
+            -76.29572726796854,
+            46.27477085841336
+          ],
+          [
+            -76.29575279492487,
+            46.27475256905769
+          ],
+          [
+            -76.29575237072962,
+            46.27473457384758
+          ],
+          [
+            -76.29575194653476,
+            46.274716578637396
+          ],
+          [
+            -76.29575152234034,
+            46.274698583427146
+          ],
+          [
+            -76.2957510981463,
+            46.27468058821684
+          ],
+          [
+            -76.2957766250533,
+            46.27466229885608
+          ],
+          [
+            -76.29580215194335,
+            46.27464400948976
+          ],
+          [
+            -76.2958276788164,
+            46.27462572011785
+          ],
+          [
+            -76.29585320567247,
+            46.27460743074035
+          ],
+          [
+            -76.29587873251155,
+            46.27458914135728
+          ],
+          [
+            -76.29590425933367,
+            46.27457085196862
+          ],
+          [
+            -76.2959297861388,
+            46.274552562574385
+          ],
+          [
+            -76.29595531292695,
+            46.27453427317457
+          ],
+          [
+            -76.29598083969812,
+            46.27451598376918
+          ],
+          [
+            -76.29600636645232,
+            46.27449769435819
+          ],
+          [
+            -76.29603189318952,
+            46.27447940494163
+          ],
+          [
+            -76.29605741990976,
+            46.2744611155195
+          ],
+          [
+            -76.29605699561913,
+            46.274443120310615
+          ],
+          [
+            -76.2960825223143,
+            46.27442483088302
+          ],
+          [
+            -76.29610804899248,
+            46.274406541449835
+          ],
+          [
+            -76.29613399996859,
+            46.27440624721957
+          ],
+          [
+            -76.2961599509443,
+            46.27440595298343
+          ],
+          [
+            -76.2961859019196,
+            46.274405658741394
+          ],
+          [
+            -76.2962118528945,
+            46.27440536449347
+          ],
+          [
+            -76.29623780386898,
+            46.27440507023965
+          ],
+          [
+            -76.29626375484307,
+            46.27440477597995
+          ],
+          [
+            -76.29628970581675,
+            46.27440448171437
+          ],
+          [
+            -76.29631565679001,
+            46.27440418744288
+          ],
+          [
+            -76.2963416077629,
+            46.27440389316552
+          ],
+          [
+            -76.29636755873535,
+            46.27440359888225
+          ],
+          [
+            -76.29639350970743,
+            46.274403304593115
+          ],
+          [
+            -76.29641946067908,
+            46.27440301029809
+          ],
+          [
+            -76.29644541165031,
+            46.27440271599716
+          ],
+          [
+            -76.2964709381959,
+            46.274384426484225
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-024",
+        "sheet": 4,
+        "name": "",
+        "grade": "R5",
+        "grade_raw": "R5",
+        "labelled_length_m": null,
+        "geom_length_m": 31.6,
+        "dist_km": 22.855,
+        "marks_center_km": 22.8551,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "tributary",
+        "geom_source": "guide_marks_direct",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.06,
+        "lidar_slope_m_km": 1.96,
+        "lidar_max_slope_m_km": 3.29,
+        "notes": "On tributary Rivière du Hibou just upstream of confluence pool at Auberge Black Rollway; bold cross-river tick/bar across south-flowing narrows.",
+        "flags": "tributary",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.29521553924917,
+            46.273984656599914
+          ],
+          [
+            -76.29482415800918,
+            46.273899090181615
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "aigle-desert-leduc-2022",
+        "author": "Charles Leduc",
+        "year": "2022",
+        "source_url": "https://cartespleinair.org/cartes/aigle-desert-leduc-2022",
+        "survey_flow": "14-18 août 2006: 9.5 m³/s à la station de débit 040841 (rivière Désert); 6-10 août 2007: 7 à 9 m³/s à la station de débit 040841",
+        "id": "R04-026",
+        "sheet": 4,
+        "name": "",
+        "grade": "EV",
+        "grade_raw": "EV",
+        "labelled_length_m": null,
+        "geom_length_m": 232.9,
+        "dist_km": 27.498,
+        "marks_center_km": 27.4984,
+        "marks_from_m": 0.0,
+        "marks_to_m": 0.0,
+        "built_from_m": 0.0,
+        "built_to_m": 0.0,
+        "channel_relation": "alternate_arm",
+        "geom_source": "local_arm_satellite",
+        "whitewater_share": 0.0,
+        "moved_m": 0.0,
+        "lidar_source": "hrdem_lidar_1m",
+        "lidar_drop_m": 0.68,
+        "lidar_slope_m_km": 2.94,
+        "lidar_max_slope_m_km": 23.79,
+        "notes": "Left (NW) channel beside small island just upstream of campsite 2B; opposite right (SE) channel is labelled R1-2.",
+        "flags": "alternate_arm",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -76.2632955865405,
+            46.300306809544814
+          ],
+          [
+            -76.26327003692948,
+            46.300325091801845
+          ],
+          [
+            -76.26327045086195,
+            46.300343087159284
+          ],
+          [
+            -76.26327086479482,
+            46.30036108251667
+          ],
+          [
+            -76.26327127872808,
+            46.300379077873984
+          ],
+          [
+            -76.26327169266175,
+            46.300397073231245
+          ],
+          [
+            -76.26327210659579,
+            46.30041506858845
+          ],
+          [
+            -76.26327252053024,
+            46.30043306394559
+          ],
+          [
+            -76.26324697085359,
+            46.30045134619776
+          ],
+          [
+            -76.26324738478033,
+            46.30046934155496
+          ],
+          [
+            -76.26324779870745,
+            46.30048733691209
+          ],
+          [
+            -76.2632222489976,
+            46.300505619158905
+          ],
+          [
+            -76.26322266291702,
+            46.300523614516095
+          ],
+          [
+            -76.26322307683684,
+            46.30054160987325
+          ],
+          [
+            -76.26319752709375,
+            46.30055989211469
+          ],
+          [
+            -76.26319794100586,
+            46.30057788747189
+          ],
+          [
+            -76.26317239123765,
+            46.300596169707866
+          ],
+          [
+            -76.26317280514205,
+            46.30061416506512
+          ],
+          [
+            -76.26317321904683,
+            46.30063216042232
+          ],
+          [
+            -76.26317363295203,
+            46.300650155779465
+          ],
+          [
+            -76.2631740468576,
+            46.30066815113655
+          ],
+          [
+            -76.26317446076358,
+            46.300686146493575
+          ],
+          [
+            -76.26317487466994,
+            46.30070414185053
+          ],
+          [
+            -76.26317528857672,
+            46.30072213720744
+          ],
+          [
+            -76.26317570248388,
+            46.30074013256428
+          ],
+          [
+            -76.26317611639145,
+            46.30075812792106
+          ],
+          [
+            -76.26317653029939,
+            46.300776123277785
+          ],
+          [
+            -76.26317694420774,
+            46.30079411863444
+          ],
+          [
+            -76.2631773581165,
+            46.30081211399105
+          ],
+          [
+            -76.26317777202564,
+            46.30083010934759
+          ],
+          [
+            -76.26317818593517,
+            46.30084810470407
+          ],
+          [
+            -76.26315263603647,
+            46.300866386936114
+          ],
+          [
+            -76.2631530499383,
+            46.30088438229266
+          ],
+          [
+            -76.26312750001449,
+            46.300902664519235
+          ],
+          [
+            -76.2631279139086,
+            46.300920659875835
+          ],
+          [
+            -76.26310236395969,
+            46.300938942096934
+          ],
+          [
+            -76.26307681399376,
+            46.30095722431243
+          ],
+          [
+            -76.26305126401084,
+            46.30097550652234
+          ],
+          [
+            -76.26302571401091,
+            46.30099378872665
+          ],
+          [
+            -76.26300016399398,
+            46.30101207092537
+          ],
+          [
+            -76.26297461396003,
+            46.301030353118485
+          ],
+          [
+            -76.26294906390909,
+            46.301048635305996
+          ],
+          [
+            -76.26292351384113,
+            46.30106691748793
+          ],
+          [
+            -76.26289796375619,
+            46.30108519966426
+          ],
+          [
+            -76.26287241365422,
+            46.301103481834986
+          ],
+          [
+            -76.26284686353526,
+            46.30112176400013
+          ],
+          [
+            -76.2628213133993,
+            46.30114004615967
+          ],
+          [
+            -76.26279576324633,
+            46.30115832831362
+          ],
+          [
+            -76.26277021307635,
+            46.301176610461965
+          ],
+          [
+            -76.26274424911685,
+            46.30117689724632
+          ],
+          [
+            -76.26271828515698,
+            46.3011771840248
+          ],
+          [
+            -76.2626923211967,
+            46.30117747079737
+          ],
+          [
+            -76.26266635723601,
+            46.30117775756405
+          ],
+          [
+            -76.26263997953684,
+            46.30116004896566
+          ],
+          [
+            -76.26261360185467,
+            46.30114234036097
+          ],
+          [
+            -76.26258722418949,
+            46.301124631749964
+          ],
+          [
+            -76.26256084654133,
+            46.30110692313263
+          ],
+          [
+            -76.26256043283031,
+            46.30108892777268
+          ],
+          [
+            -76.26256001911969,
+            46.30107093241268
+          ],
+          [
+            -76.26253364150632,
+            46.30105322378857
+          ],
+          [
+            -76.26250726390997,
+            46.30103551515815
+          ],
+          [
+            -76.26248088633061,
+            46.301017806521415
+          ],
+          [
+            -76.26245450876824,
+            46.30100009787836
+          ],
+          [
+            -76.2624281312229,
+            46.30098238922899
+          ],
+          [
+            -76.26240175369456,
+            46.30096468057332
+          ],
+          [
+            -76.26237537618321,
+            46.30094697191134
+          ],
+          [
+            -76.26234941232832,
+            46.30094725860495
+          ],
+          [
+            -76.26232344847303,
+            46.30094754529268
+          ],
+          [
+            -76.26229748461735,
+            46.300947831974504
+          ],
+          [
+            -76.26227152076127,
+            46.30094811865044
+          ],
+          [
+            -76.2622455569048,
+            46.300948405320476
+          ],
+          [
+            -76.26221959304794,
+            46.30094869198463
+          ],
+          [
+            -76.26219362919068,
+            46.30094897864289
+          ],
+          [
+            -76.2621672517531,
+            46.300931269932065
+          ],
+          [
+            -76.26214128790355,
+            46.30093155657837
+          ],
+          [
+            -76.26211491049106,
+            46.30091384785516
+          ],
+          [
+            -76.26208894664923,
+            46.300914134489474
+          ],
+          [
+            -76.262062982807,
+            46.30091442111789
+          ],
+          [
+            -76.26203701896436,
+            46.30091470774042
+          ],
+          [
+            -76.26201105512135,
+            46.30091499435705
+          ],
+          [
+            -76.26198509127792,
+            46.30091528096779
+          ],
+          [
+            -76.26195912743411,
+            46.30091556757265
+          ],
+          [
+            -76.2619331635899,
+            46.3009158541716
+          ],
+          [
+            -76.26190761323981,
+            46.300934136129676
+          ],
+          [
+            -76.26188206287273,
+            46.300952418082154
+          ],
+          [
+            -76.26185651248862,
+            46.30097070002904
+          ],
+          [
+            -76.26183096208752,
+            46.30098898197033
+          ],
+          [
+            -76.26180541166941,
+            46.30100726390602
+          ],
+          [
+            -76.26177986123429,
+            46.301025545836126
+          ],
+          [
+            -76.26175431078217,
+            46.301043827760616
+          ],
+          [
+            -76.26175472422844,
+            46.301061823126304
+          ],
+          [
+            -76.2617551376751,
+            46.30107981849191
+          ],
+          [
+            -76.26172958718976,
+            46.30109810041105
+          ],
+          [
+            -76.26170403668742,
+            46.30111638232461
+          ],
+          [
+            -76.26167848616807,
+            46.30113466423255
+          ],
+          [
+            -76.26165293563172,
+            46.3011529461349
+          ],
+          [
+            -76.26162738507837,
+            46.301171228031656
+          ],
+          [
+            -76.261601834508,
+            46.301189509922814
+          ]
+        ]
+      }
+    }
+  ]
 }

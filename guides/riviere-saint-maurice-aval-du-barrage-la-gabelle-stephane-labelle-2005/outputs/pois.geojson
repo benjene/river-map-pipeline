@@ -1,10 +1,102 @@
 {
-"type": "FeatureCollection",
-"name": "pois",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","survey_flow":"Débit: moyen (relevé du 9 juillet 2005)","id":"O01-001","sheet":1,"kind":"poi","label":"Fontaine du diable","river_side":"right","dist_km":2.724,"notes":"Natural methane spring on right (NW) bank near Les Vieilles-Forges; boxed map annotation gives '*GPS : 18 T 680269 5140662' (UTM NAD27 Canada). Coordinates converted to EPSG:26918 NAD83 (~+2 m E, +218 m N), verified within ~35 m against leader tip on the map's printed red NAD27 UTM grid."},"geometry":{"type":"Point","coordinates":[-72.655011836228311,46.39744482140221]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","survey_flow":"Débit: moyen (relevé du 9 juillet 2005)","id":"O01-002","sheet":1,"kind":"poi","label":"Lieu historique national des Forges-du-Saint-Maurice","river_side":"right","dist_km":1.343,"notes":"Historic site on right (NW) bank at Les Vieilles-Forges, bounded by blue polygon on base map and highlighted in guide narrative as a worthwhile paddling stop; pt_utm placed on adjacent riverfront."},"geometry":{"type":"Point","coordinates":[-72.667396065150641,46.404763283745567]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005","survey_flow":"Débit: moyen (relevé du 9 juillet 2005)","id":"O02-003","sheet":2,"kind":"beach","label":"Plage","river_side":"left","dist_km":10.855,"notes":"Downstream of two 'Plage' beach annotations on river-left (NE/east) bank, ~420 m downstream of the 5 km marker (near small side creek/point). Leader tip read on tile_02.jpg at rotated tile (686710, 5134830) and de-rotated 90° CCW into true EPSG:26918 (686512, 5137988); text label sits at true ~(686992, 5138718)."},"geometry":{"type":"Point","coordinates":[-72.57505319476698,46.369747995535313]}}
-]
+  "type": "FeatureCollection",
+  "name": "pois",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "O01-001",
+        "sheet": 1,
+        "kind": "dam",
+        "label": "Barrage La Gabelle",
+        "river_side": "right",
+        "dist_km": 0.0,
+        "notes": "Hydro-Québec dam across Rivière Saint-Maurice immediately upstream of the Départ put-in (base map feature referenced in guide narrative; powerhouse symbol E on right bank)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.73992395126979,
+          46.448925426404884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "O01-002",
+        "sheet": 1,
+        "kind": "poi",
+        "label": "Fontaine du diable",
+        "river_side": "right",
+        "dist_km": 9.108,
+        "notes": "Boxed annotation with leader line to river-right (SW) bank; printed text: '*GPS : 18 T 680269 5140662' (UTM NAD27 Canada, corresponding to ~[680292, 5140883] in EPSG:26918). Natural methane spring near Les Vieilles-Forges / Forges du Saint-Maurice."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.65473774193512,
+          46.39746619782535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "O01-003",
+        "sheet": 1,
+        "kind": "beach",
+        "label": "Petite plage",
+        "river_side": "right",
+        "dist_km": 11.709,
+        "notes": "Leader line points to small beach on river-right (south/inner) point of sharp river bend just upstream of the 10 km marker."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.62595483501369,
+          46.395854964038556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-saint-maurice-aval-du-barrage-la-gabelle-stephane-labelle-2005",
+        "survey_flow": "Débit: moyen (relevé du 9 juillet 2005)",
+        "id": "O02-004",
+        "sheet": 2,
+        "kind": "beach",
+        "label": "Plage",
+        "river_side": "left",
+        "dist_km": 17.162,
+        "notes": "Downstream (east) 'Plage' burned-in annotation on river-left (north) bank; text label near [686960, 5138700] with straight black leader line pointing to shoreline at [686530, 5137975]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.57482455650019,
+          46.36962614227864
+        ]
+      }
+    }
+  ]
 }

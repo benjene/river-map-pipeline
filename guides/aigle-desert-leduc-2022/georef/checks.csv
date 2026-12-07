@@ -1,6 +1,6 @@
-sheet,page,ok,datum_detected,utm_zone,rotation_deg,n_crossings,fit_rms_m,water_score,water_margin,nts
-1,5,True,NAD83,18,270,130,11.23,0.6994,0.1469,31J05
-2,6,True,NAD83,18,180,130,2.42,0.5702,0.065,31K08
-3,7,True,NAD83,18,0,132,2.35,0.6857,0.1527,31K08
-4,8,True,NAD83,18,0,117,4.16,0.8437,0.2034,31K08
-5,9,True,NAD83,18,90,130,1.99,0.7948,0.1484,31K01
+sheet,page,ok,quarantine_reason,georef_method,datum_detected,utm_zone,rotation_deg,n_crossings,fit_rms_m,water_score,water_margin,verify_whole_offset_m,verify_quad_max_offset_m,verify_quad_spread_m,verify_whole_ncc,internal_map_seam,chain_jump_km,nts
+1,5,True,,grid_lattice_piecewise_seam_split,NAD83,18,270,130,2.58,0.7894,0.2678,0.4,22.5,39.4,0.766,False,,31J05
+2,6,True,,grid_lattice_1to50k_match,NAD83,18,180,130,2.42,0.7945,0.3236,20.7,36.8,37.9,0.744,False,8.69,31K08
+3,7,True,,grid_lattice_1to50k_match,NAD83,18,0,132,2.35,0.8002,0.3841,14.1,24.3,32.2,0.768,False,11.63,31K08
+4,8,True,,grid_lattice_1to50k_match,NAD83,18,0,117,4.16,0.8554,0.3064,19.2,30.1,27.5,0.831,False,14.5,31K08
+5,9,True,,grid_lattice_1to50k_match,NAD83,18,90,130,1.99,0.8147,0.3083,14.2,31.8,35.2,0.792,False,10.56,31K01

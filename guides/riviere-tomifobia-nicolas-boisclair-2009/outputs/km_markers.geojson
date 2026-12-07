@@ -1,16 +1,195 @@
 {
-"type": "FeatureCollection",
-"name": "km_markers",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":1,"km":40.0,"dist_km":0.0,"offset_from_channel_m":242.7},"geometry":{"type":"Point","coordinates":[-72.055007105811342,45.026903811401404]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":1,"km":35.0,"dist_km":6.118,"offset_from_channel_m":13.8},"geometry":{"type":"Point","coordinates":[-72.107116035395904,45.005753463008176]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":1,"km":30.0,"dist_km":11.686,"offset_from_channel_m":45.6},"geometry":{"type":"Point","coordinates":[-72.139928131836101,45.022907118919484]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":1,"km":25.0,"dist_km":16.627,"offset_from_channel_m":60.6},"geometry":{"type":"Point","coordinates":[-72.136541266230083,45.052810957347724]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":1,"km":20.0,"dist_km":22.662,"offset_from_channel_m":325.3},"geometry":{"type":"Point","coordinates":[-72.100639661519821,45.080981290419572]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":2,"km":0.0,"dist_km":41.414,"offset_from_channel_m":136.4},"geometry":{"type":"Point","coordinates":[-72.024920683020028,45.18640961609762]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":2,"km":5.0,"dist_km":36.639,"offset_from_channel_m":16.4},"geometry":{"type":"Point","coordinates":[-72.039568894678879,45.157642710287057]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":2,"km":10.0,"dist_km":32.767,"offset_from_channel_m":8.3},"geometry":{"type":"Point","coordinates":[-72.048305588785269,45.138225003970277]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","author":"Nicolas Boisclair","year":"2009","source_url":"https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009","survey_flow":"station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)","sheet":2,"km":15.0,"dist_km":27.914,"offset_from_channel_m":47.0},"geometry":{"type":"Point","coordinates":[-72.080178552871061,45.112692812814444]}}
-]
+  "type": "FeatureCollection",
+  "name": "km_markers",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 1,
+        "km": 40.0,
+        "dist_km": 1.835,
+        "offset_from_channel_m": 47.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.05213507898041,
+          45.028698969937025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 1,
+        "km": 35.0,
+        "dist_km": 8.012,
+        "offset_from_channel_m": 0.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.10458737013775,
+          45.005766189215564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 1,
+        "km": 30.0,
+        "dist_km": 13.461,
+        "offset_from_channel_m": 39.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.1385907611777,
+          45.02141670583887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 1,
+        "km": 25.0,
+        "dist_km": 18.928,
+        "offset_from_channel_m": 17.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.1360765909048,
+          45.052467007859285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 1,
+        "km": 20.0,
+        "dist_km": 25.275,
+        "offset_from_channel_m": 55.7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.10088968084767,
+          45.08057616253637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 2,
+        "km": 15.0,
+        "dist_km": 30.94,
+        "offset_from_channel_m": 57.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.08028430066769,
+          45.11253176706632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 2,
+        "km": 10.0,
+        "dist_km": 36.034,
+        "offset_from_channel_m": 9.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.04828703523273,
+          45.13826856055523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 2,
+        "km": 5.0,
+        "dist_km": 40.442,
+        "offset_from_channel_m": 18.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.03955369666603,
+          45.15791964385067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "author": "Nicolas Boisclair",
+        "year": "2009",
+        "source_url": "https://cartespleinair.org/cartes/riviere-tomifobia-nicolas-boisclair-2009",
+        "survey_flow": "station 030220 (Massawipi à 1,6 km aval du lac) variable de 35 à 42 m³/s (crue printanière)",
+        "sheet": 2,
+        "km": 0.0,
+        "dist_km": 45.433,
+        "offset_from_channel_m": 122.4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.02416515299248,
+          45.18670254768185
+        ]
+      }
+    }
+  ]
 }

@@ -4,10 +4,12 @@
   "guides": [
     "riviere-bonaventure-bernard-goutier-2021"
   ],
+  "layer1_passed": true,
+  "frozen_gold_exempt": false,
   "counts": {
     "channel": 9,
     "route_gaps": 9,
-    "rapids": 124,
+    "rapids": 128,
     "portages": 0,
     "camps": 36,
     "access_points": 14,

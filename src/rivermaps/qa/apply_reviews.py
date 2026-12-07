@@ -1,5 +1,6 @@
 """Convert blind Visual QA JSON reviews (`reviews_<tag>.json`) into clean, auditable
-override CSVs (`channel_via.csv`, `route_gaps.csv`, `rapid_lines.csv`) and `qa_report.md`.
+override CSVs (`channel_via.csv`, `route_gaps.csv`, `rapid_lines.csv`), refresh `qa_report.md`,
+and enforce the strict `qa_status` lifecycle (`first_pass` -> `checked` ONLY after clean post-override QA).
 """
 from __future__ import annotations
 
@@ -10,7 +11,9 @@ import math
 from pathlib import Path
 from typing import Any
 
-from ..config import GUIDES_DIR, get_cache_dir
+import geopandas as gpd
+
+from ..config import GUIDES_DIR, get_cache_dir, write_rfc7946_geojson
 from .invariants import run_invariants
 
 
@@ -25,7 +28,6 @@ def apply_qa_reviews(guide_slug: str, run_tag: str, include_medium: bool = True)
 
     allowed_sev = {"high", "medium"} if include_medium else {"high"}
 
-    # 1. Append channel_via.csv and route_gaps.csv
     vias: list[dict[str, Any]] = []
     gaps: list[dict[str, Any]] = []
     missing_feats: list[dict[str, Any]] = []
@@ -101,7 +103,7 @@ def apply_qa_reviews(guide_slug: str, run_tag: str, include_medium: bool = True)
             w.writeheader()
             w.writerows(gaps)
 
-    # 2. Rapid line overrides
+    # 2. Rapid line overrides (NEVER emit destructive no-op `side_channel,true` for `arm_fix`!)
     rap_rows: list[dict[str, Any]] = []
     rap_path = ov_dir / "rapid_lines.csv"
     if rap_path.exists():
@@ -123,8 +125,15 @@ def apply_qa_reviews(guide_slug: str, run_tag: str, include_medium: bool = True)
             rap_rows.append({"id": rid, "action": "open", "value": "true", "reason": f"[{run_tag}] {r['reason']}"})
             added_rap += 1
         elif st == "arm_fix":
-            rap_rows.append({"id": rid, "action": "side_channel", "value": "true", "reason": f"[{run_tag}] {r['reason']}"})
-            added_rap += 1
+            # Only write custom arm polyline when reviewer supplies explicit coordinates; otherwise flag open for manual trace!
+            coords = r.get("arm_coords_utm")
+            if coords and len(coords) >= 2:
+                cstr = ";".join(f"{float(p[0]):.1f},{float(p[1]):.1f}" for p in coords)
+                rap_rows.append({"id": rid, "action": "arm_trace", "value": cstr, "reason": f"[{run_tag}] {r['reason']}"})
+                added_rap += 1
+            else:
+                rap_rows.append({"id": rid, "action": "open", "value": "true", "reason": f"[{run_tag}:arm_fix_needs_coords] {r['reason']}"})
+                added_rap += 1
         elif st == "channel_fix" and r.get("channel_via_utm"):
             e, n = round(float(r["channel_via_utm"][0]), 1), round(float(r["channel_via_utm"][1]), 1)
             if not _has_near_via(e, n):
@@ -152,22 +161,50 @@ def apply_qa_reviews(guide_slug: str, run_tag: str, include_medium: bool = True)
     return res
 
 
-def write_qa_report(guide_slug: str, run_tags: list[str]) -> Path:
+def certify_qa_status(guide_slug: str, verified_status: str = "checked") -> dict[str, Any]:
+    """Promote `qa_status` from `first_pass` -> `checked` across a guide's GeoJSON outputs
+    ONLY when Layer 1 automated invariants PASS with 0 FAILs (preserves `open` on open questions!).
+    """
+    inv = run_invariants(guide_slug)
+    if not inv["passed"]:
+        raise RuntimeError(f"Refusing to certify {guide_slug}: Layer 1 has {inv['fails']} FAIL(s)!")
+    out_dir = GUIDES_DIR / guide_slug / "outputs"
+    updated = {}
+    for lname in ("channel", "rapids", "portages", "camps"):
+        p = out_dir / f"{lname}.geojson"
+        if not p.exists():
+            continue
+        gdf = gpd.read_file(p)
+        if len(gdf) == 0 or "qa_status" not in gdf.columns:
+            continue
+        mask = gdf["qa_status"] != "open"
+        gdf.loc[mask, "qa_status"] = verified_status
+        write_rfc7946_geojson(gdf, p)
+        updated[lname] = int(mask.sum())
+    print(f"[{guide_slug}] Certified qa_status='{verified_status}' on {updated}")
+    return updated
+
+
+def write_qa_report(guide_slug: str, run_tags: list[str] | None = None) -> Path:
     gdir = GUIDES_DIR / guide_slug
     inv = run_invariants(guide_slug)
     georef_vqa = json.loads((gdir / "georef" / "visual_qa.json").read_text(encoding="utf-8")) if (gdir / "georef" / "visual_qa.json").exists() else []
-    ch_sum = json.loads((get_cache_dir() / "channel" / guide_slug / "channel_summary.json").read_text(encoding="utf-8"))
+    ch_sum_path = get_cache_dir() / "channel" / guide_slug / "channel_summary.json"
+    ch_sum = json.loads(ch_sum_path.read_text(encoding="utf-8")) if ch_sum_path.exists() else {}
+
+    qa_cache = get_cache_dir() / "qa" / guide_slug
+    if run_tags is None:
+        run_tags = sorted(p.stem.replace("reviews_", "") for p in qa_cache.glob("reviews_*.json")) if qa_cache.exists() else []
 
     lines = [
         f"# QA & Validation Report: `{guide_slug}`",
         "",
         f"- **Layer 1 Automated Invariants:** {'PASS' if inv['passed'] else 'FAIL'} (fails={inv['fails']}, warns={inv['warnings']})",
         f"- **Georef Blind Visual QA:** {sum(1 for g in georef_vqa if g['status']=='pass')}/{len(georef_vqa)} sheets passed",
-        f"- **Traced Channel:** {ch_sum['total_km']} km across {ch_sum['segments']} confirmed segment(s), {ch_sum['route_gaps']} explicit route gap(s), {ch_sum['windows_satellite_pct']}% traced on ESRI satellite",
+        f"- **Traced Channel:** {ch_sum.get('total_km', '?')} km across {ch_sum.get('segments', '?')} confirmed segment(s), {ch_sum.get('route_gaps', '?')} explicit route gap(s), {ch_sum.get('windows_satellite_pct', '?')}% traced on ESRI satellite",
         f"- **Output Layer Counts:** `{inv['counts']}`",
         "",
     ]
-    qa_cache = get_cache_dir() / "qa" / guide_slug
     for tag in run_tags:
         rp = qa_cache / f"reviews_{tag}.json"
         if not rp.exists():
@@ -200,11 +237,16 @@ def write_qa_report(guide_slug: str, run_tags: list[str]) -> Path:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--guide", required=True)
-    ap.add_argument("--tag", required=True)
+    ap.add_argument("--tag", default=None)
     ap.add_argument("--high-only", action="store_true")
+    ap.add_argument("--refresh-report", action="store_true")
+    ap.add_argument("--certify", action="store_true")
     args = ap.parse_args()
-    apply_qa_reviews(args.guide, args.tag, include_medium=not args.high_only)
-    write_qa_report(args.guide, [args.tag])
+    if args.tag:
+        apply_qa_reviews(args.guide, args.tag, include_medium=not args.high_only)
+    if args.certify:
+        certify_qa_status(args.guide)
+    write_qa_report(args.guide, [args.tag] if args.tag else None)
 
 
 if __name__ == "__main__":

@@ -13,25 +13,25 @@ An open, iterative, multi-agent + GIS + LiDAR + ML pipeline for turning PDF rive
 3. **Deterministic GIS + Orchestrated Vision Subagents + Colab ML Flywheel.** Deterministic code handles exact transforms, water matching, shortest-path routing, and automated invariants; parallel vision agents handle triage, burned-in map reading, and **blind visual QA**; verified outputs train specialized Colab GPU segmentation & symbol-detection models that improve every subsequent wave.
 4. **Iterate and measure every run.** Progress is executed in structured waves prioritizing whitewater & expedition rivers first, tracked quantitatively in [docs/wave_scorecards.csv](docs/wave_scorecards.csv) and [docs/retrospectives/](docs/retrospectives/).
 
-## Live Progress Snapshot (Waves 0–2 Pilot)
+## Live Progress Snapshot (Waves 0–2 Pilot — Post-Audit `v5`)
 
 - **Corpus cataloged & scanned:** **389 guides** (`386` unique PDFs, `3,531` pages, `18,331` km) in [catalog/corpus_summary.md](catalog/corpus_summary.md); **23** Wave 1–2 guides visually triaged (`guides/<slug>/manifest.json`).
-- **Stage 1 zero-click georeferencing:** **111 / 113 sheets (98.2%)** locked automatically across **14 rivers & 6 cartographer families** (`Goutier`, `Leduc`, `Faubert`, `Boisclair`, `Gagnon`, `Stéphane Labelle`), handling black/blue/grey/red grids, all 4 rotations, cross-zone UTM (`Z17–Z20`), and mixed `NAD27/NAD83` PDFs (`1.0–4.2 m` RMS, `~4.8 m` median overlap).
-- **Unified multi-river GeoJSON outputs ([rivers/](rivers/)):** **9 rivers (`698.2 km`)**, **13** documented ambiguity `route_gaps`, **353** rapid lines (100% of new rivers profiled with live **1 m HRDEM LiDAR**), **143** camps, **17** portages, **47** access points, **197** POIs.
+- **Stage 1 zero-click georeferencing:** **209 / 212 sheets (`98.6%`)** locked automatically across **17 guides (16 new + Moisie Gold) & 6 cartographer families** (`Goutier`, `Leduc`, `Faubert`, `Boisclair`, `Gagnon`, `Stéphane Labelle`), with **`3` distorted vintage paper sheets honestly quarantined** (`Godbout-Est s01–s03`, `ok=false`). Handles black/blue/grey/red grids, `/Rotate` pages & multi-strip mosaics, all 4 rotations, cross-zone UTM (`Z17–Z20`), mixed `NAD27/NAD83` PDFs, and unclamped 4-quadrant 1:50k Toporama verification. Across **169 consecutive sheet overlap pairs**, **167 / 169 (`98.8%`)** pass (`5.9 m` median offset, `max 20.3 m`), with only **2 real seam/distortion pairs honestly flagged** (`De Pas s04–s05` 66°00′W cross-zone seam at `289.2 m` and `Godbout-Est s05–s06` at `32.1 m`).
+- **Unified multi-river GeoJSON outputs ([rivers/](rivers/)) — strict RFC 7946 (`0` legacy `crs` keys):** **8 merged rivers (`620.5 km`)**, **13** documented ambiguity `route_gaps`, **334** rapid lines (100% of new rivers profiled with live **1 m HRDEM LiDAR**), **86** camps, **16** portages, **34** access points, **181** POIs — gated strictly by Layer 1 invariants (plus 1 pre-QA guide [`aigle-desert-leduc-2022`](guides/aigle-desert-leduc-2022/) honestly gated out of `rivers/` on tributary rapid `R04-023` `+4.18 m` bank climb until Round 1 QA; `711.2 km` / `365` rapids across all 9 built guides).
 
-| River | Cartographer Family | Mapped km | Confirmed Segs / Gaps | Rapids (1 m LiDAR) | Camps / POIs | Status |
+| River | Cartographer Family | Mapped km | Confirmed Segs / Gaps | Rapids (1 m LiDAR) | Camps / POIs | Independent Audit & Honest Status |
 |---|---|---:|---:|---:|---:|---|
-| [moisie](rivers/moisie/) | Goutier (Gold Benchmark #1) | 355.7 | 1 / 0 | 127 | 46 / 113 | Tier A (Gold Baseline) |
-| [bonaventure](rivers/bonaventure/) | Goutier (Wave 1) | 124.7 | 9 / 9 | 124 (100%) | 36 / 39 | Tier A (`2` blind QA rounds, v4 LiDAR HAND) |
-| [noire-roxton-falls](rivers/noire-roxton-falls/) | Charles Leduc (Wave 2) | 16.3 | 4 / 3 | 17 (100%) | 0 / 3 | Tier A (`2` blind QA rounds, `0` fails/`0` warns) |
-| [beaurivage](rivers/beaurivage/) | André Faubert (Wave 2) | 10.1 | 1 / 0 | 19 (100%) | 0 / 7 | Tier A (`3` blind QA rounds, `0` fails/`0` warns) |
-| [saint-maurice](rivers/saint-maurice/) | Stéphane Labelle (mixed NAD27/83) | 14.4 | 2 / 1 | 3 (100%) | 0 / 3 | Tier B (`1` blind QA round, `0` fails/`0` warns) |
-| [assemetquagan](rivers/assemetquagan/) | André Faubert (NAD27 canyon) | 31.6 | 1 / 0 | 11 (100%) | 0 / 4 | Rebuilt on v4 LiDAR HAND (pending R2 QA) |
-| [desert](rivers/desert/) | Charles Leduc (multi-river Aigle-Désert) | 88.3 | 1 / 0 | 31 (100%) | 56 / 18 | Stages 1–4 built (pending R1 QA) |
-| [tomifobia](rivers/tomifobia/) | Nicolas Boisclair (Wave 2) | 41.7 | 1 / 0 | 18 (100%) | 3 / 7 | Stages 1–4 built (pending R1 QA) |
-| [joseph](rivers/joseph/) | Stéphane Labelle (red NAD27) | 15.5 | 1 / 0 | 3 (100%) | 2 / 3 | Stages 1–4 built (pending R1 QA) |
+| [moisie](rivers/moisie/) | Goutier (Gold Benchmark #1) | 358.1 | 1 / 0 | 127 | 46 / 113 | **Tier A** (Frozen Gold Baseline; `frozen_gold_exempt` for 5 legacy boundary overlaps) |
+| [noire-roxton-falls](rivers/noire-roxton-falls/) | Charles Leduc (Wave 2) | 16.3 | 4 / 3 | 19 (100%) | 0 / 3 | **Tier A** (`9.1/10` independent audit; `qa_status=checked`, `0` fails / `0` warns) |
+| [beaurivage](rivers/beaurivage/) | André Faubert (Wave 2) | 10.2 | 1 / 0 | 20 (100%) | 0 / 7 | **Tier A** (`8.6/10` independent audit; `qa_status=checked`, `0` fails / `0` warns) |
+| [bonaventure](rivers/bonaventure/) | Goutier (Wave 1) | 122.9 | 9 / 9 | 128 (100%) | 36 / 39 | **Tier B+** (`8.0/10` independent audit → `post_fix_v2` fixes applied; `0` fails / `1` warn, `first_pass` pending final sign-off) |
+| [saint-maurice](rivers/saint-maurice/) | Stéphane Labelle (mixed NAD27/83) | 19.6 | 2 / 1 | 8 (100%) | 0 / 4 | **Tier B+** (`7.0/10` independent audit → `strip_007` dark-seam via fix applied; `0` fails / `0` warns, `first_pass`) |
+| [joseph](rivers/joseph/) | Stéphane Labelle (red NAD27) | 15.5 | 1 / 0 | 4 (100%) | 2 / 3 | **Pre-QA Layer 1 PASS** (`9.0/10` raw pipeline audit; `0` fails / `0` warns, pending R1 QA) |
+| [assemetquagan](rivers/assemetquagan/) | André Faubert (NAD27 canyon) | 32.3 | 1 / 0 | 10 (100%) | 0 / 4 | **Pre-QA Layer 1 PASS** (`8.2/10` raw pipeline audit; `0` fails / `4` warns, pending R1 QA) |
+| [tomifobia](rivers/tomifobia/) | Nicolas Boisclair (Wave 2) | 45.7 | 1 / 0 | 18 (100%) | 2 / 8 | **Pre-QA Layer 1 PASS** (`6.8/10` raw pipeline audit; `0` fails / `0` warns, pending R1 QA) |
+| [`aigle-desert-leduc-2022`](guides/aigle-desert-leduc-2022/) | Charles Leduc (multi-river Aigle-Désert) | 90.7 | 1 / 0 | 31 (100%) | 56 / 18 | **Gated Out (Layer 1 FAIL)** — pre-QA tributary `R04-023` `+4.18 m` bank climb honestly blocked from `rivers/` pending R1 QA |
 
-See [docs/retrospectives/wave_01_live_notes.md](docs/retrospectives/wave_01_live_notes.md) for all **19 empirical failure modes & pipeline upgrades** shipped during Waves 0–2.
+See [docs/retrospectives/wave_01_live_notes.md](docs/retrospectives/wave_01_live_notes.md) for all **27 logged empirical failure modes & pipeline upgrades** (19 Wave 0–2 discoveries + 8 post-audit `v5` systemic hardening clusters verified by independent adversarial judges).
 
 ## Documentation
 

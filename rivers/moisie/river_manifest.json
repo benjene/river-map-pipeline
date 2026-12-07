@@ -4,6 +4,8 @@
   "guides": [
     "moisie-via-lac-de-mille-bernard-goutier-2023"
   ],
+  "layer1_passed": false,
+  "frozen_gold_exempt": true,
   "counts": {
     "channel": 1,
     "route_gaps": 0,

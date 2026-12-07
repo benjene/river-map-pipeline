@@ -1,2 +1,2 @@
-sheet_a,sheet_b,overlap_km2,dx_m,dy_m,offset_m,response
-1,2,12.62,8.4,1.5,8.5,0.941
+sheet_a,sheet_b,status,cross_zone,overlap_km2,gap_km,dx_m,dy_m,offset_m,response
+1,2,OK,False,12.65,0.0,-5.7,4.9,7.5,0.988

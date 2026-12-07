@@ -1,18 +1,468 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":7,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.77,"water_score":0.7419,"water_margin":0.461,"nts":"32H05"},"geometry":{"type":"Polygon","coordinates":[[[-73.829879057669785,49.217058174473145],[-73.963807464063919,49.218327429558471],[-73.961456674940607,49.330501801072401],[-73.827222200522357,49.329226167143446],[-73.829879057669785,49.217058174473145]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":8,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":0,"rms_m":2.83,"water_score":0.8359,"water_margin":0.5325,"nts":"32H04"},"geometry":{"type":"Polygon","coordinates":[[[-73.856502317774343,49.256336879884131],[-73.722503069232559,49.254939873666608],[-73.725385755190189,49.142839344186434],[-73.859084902417862,49.14423242695085],[-73.856502317774343,49.256336879884131]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":9,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":2.69,"water_score":0.6446,"water_margin":0.4602,"nts":"32H05"},"geometry":{"type":"Polygon","coordinates":[[[-73.560656160225051,49.328817776044446],[-73.563089468455971,49.245210303780404],[-73.740607028880547,49.247281845966995],[-73.738476556011577,49.330894893438796],[-73.560656160225051,49.328817776044446]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":10,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":2.84,"water_score":0.6366,"water_margin":0.511,"nts":"32H06"},"geometry":{"type":"Polygon","coordinates":[[[-73.40944532297965,49.404548313148446],[-73.412142167281985,49.320887103617167],[-73.589918479122488,49.323193119865962],[-73.587523402862345,49.406861014833915],[-73.40944532297965,49.404548313148446]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":11,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":4.05,"water_score":0.8521,"water_margin":0.6704,"nts":"32H06"},"geometry":{"type":"Polygon","coordinates":[[[-73.293348495289905,49.241724560536305],[-73.427295441189813,49.243613500397856],[-73.42372178046584,49.355775946062579],[-73.28947071596474,49.35387951061621],[-73.293348495289905,49.241724560536305]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":12,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.97,"water_score":0.7951,"water_margin":0.5704,"nts":"32H03"},"geometry":{"type":"Polygon","coordinates":[[[-73.293460464669948,49.137022491925116],[-73.427148943554329,49.1389122976314],[-73.423588571863917,49.25109646871168],[-73.289596296345977,49.249199162070511],[-73.293460464669948,49.137022491925116]]]}},
-{"type":"Feature","properties":{"sheet":7,"page":13,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":3.83,"water_score":0.7782,"water_margin":0.6362,"nts":"32H03"},"geometry":{"type":"Polygon","coordinates":[[[-73.123437651670912,49.210564019652189],[-73.126598018103152,49.126897518383899],[-73.303603055995268,49.12963485731288],[-73.30074066001977,49.213309435407361],[-73.123437651670912,49.210564019652189]]]}},
-{"type":"Feature","properties":{"sheet":8,"page":14,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.32,"water_score":0.826,"water_margin":0.3812,"nts":"32H03"},"geometry":{"type":"Polygon","coordinates":[[[-73.043195136796044,49.018199551644358],[-73.176517167343576,49.020371086476665],[-73.172407271624692,49.1325221980685],[-73.038784086765631,49.130343344856186],[-73.043195136796044,49.018199551644358]]]}},
-{"type":"Feature","properties":{"sheet":9,"page":15,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":3.2,"water_score":0.7843,"water_margin":0.6279,"nts":"32A14"},"geometry":{"type":"Polygon","coordinates":[[[-73.006563564744809,48.915025810006718],[-73.139605065625176,48.917237563231453],[-73.135426732572029,49.029371495644355],[-73.002086649349749,49.027150991755832],[-73.006563564744809,48.915025810006718]]]}},
-{"type":"Feature","properties":{"sheet":10,"page":17,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":3.33,"water_score":0.7051,"water_margin":0.5278,"nts":"32A15"},"geometry":{"type":"Polygon","coordinates":[[[-72.840936735067217,48.948688795367964],[-72.844537776946666,48.865050922996382],[-73.020611441202547,48.868209307587406],[-73.017303971702319,48.951856339422413],[-72.840936735067217,48.948688795367964]]]}},
-{"type":"Feature","properties":{"sheet":11,"page":18,"guide_slug":"riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":2.73,"water_score":0.7842,"water_margin":0.5208,"nts":"32A15"},"geometry":{"type":"Polygon","coordinates":[[[-72.675882900866895,48.883726124316169],[-72.679750680771207,48.800099114895012],[-72.855673291390673,48.80350797537475],[-72.8520983456756,48.887145010951372],[-72.675882900866895,48.883726124316169]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 7,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.77,
+        "water_score": 0.7419,
+        "water_margin": 0.461,
+        "nts": "32H05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.82987905766979,
+              49.217058174473145
+            ],
+            [
+              -73.96380746406392,
+              49.21832742955847
+            ],
+            [
+              -73.9614566749406,
+              49.3305018010724
+            ],
+            [
+              -73.82722220052236,
+              49.329226167143446
+            ],
+            [
+              -73.82987905766979,
+              49.217058174473145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 8,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 2.83,
+        "water_score": 0.8359,
+        "water_margin": 0.5325,
+        "nts": "32H04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.85650231777434,
+              49.25633687988413
+            ],
+            [
+              -73.72250306923256,
+              49.25493987366661
+            ],
+            [
+              -73.72538575519019,
+              49.142839344186434
+            ],
+            [
+              -73.85908490241786,
+              49.14423242695085
+            ],
+            [
+              -73.85650231777434,
+              49.25633687988413
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 9,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.69,
+        "water_score": 0.6446,
+        "water_margin": 0.4602,
+        "nts": "32H05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.56065616022505,
+              49.328817776044446
+            ],
+            [
+              -73.56308946845597,
+              49.245210303780404
+            ],
+            [
+              -73.74060702888055,
+              49.247281845966995
+            ],
+            [
+              -73.73847655601158,
+              49.330894893438796
+            ],
+            [
+              -73.56065616022505,
+              49.328817776044446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 10,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.84,
+        "water_score": 0.6366,
+        "water_margin": 0.511,
+        "nts": "32H06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.40944532297965,
+              49.404548313148446
+            ],
+            [
+              -73.41214216728198,
+              49.32088710361717
+            ],
+            [
+              -73.58991847912249,
+              49.32319311986596
+            ],
+            [
+              -73.58752340286235,
+              49.406861014833915
+            ],
+            [
+              -73.40944532297965,
+              49.404548313148446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 11,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 4.05,
+        "water_score": 0.8521,
+        "water_margin": 0.6704,
+        "nts": "32H06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.2933484952899,
+              49.241724560536305
+            ],
+            [
+              -73.42729544118981,
+              49.243613500397856
+            ],
+            [
+              -73.42372178046584,
+              49.35577594606258
+            ],
+            [
+              -73.28947071596474,
+              49.35387951061621
+            ],
+            [
+              -73.2933484952899,
+              49.241724560536305
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 12,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.97,
+        "water_score": 0.7951,
+        "water_margin": 0.5704,
+        "nts": "32H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.29346046466995,
+              49.137022491925116
+            ],
+            [
+              -73.42714894355433,
+              49.1389122976314
+            ],
+            [
+              -73.42358857186392,
+              49.25109646871168
+            ],
+            [
+              -73.28959629634598,
+              49.24919916207051
+            ],
+            [
+              -73.29346046466995,
+              49.137022491925116
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "page": 13,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.83,
+        "water_score": 0.7782,
+        "water_margin": 0.6362,
+        "nts": "32H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.12343765167091,
+              49.21056401965219
+            ],
+            [
+              -73.12659801810315,
+              49.1268975183839
+            ],
+            [
+              -73.30360305599527,
+              49.12963485731288
+            ],
+            [
+              -73.30074066001977,
+              49.21330943540736
+            ],
+            [
+              -73.12343765167091,
+              49.21056401965219
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "page": 14,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.32,
+        "water_score": 0.826,
+        "water_margin": 0.3812,
+        "nts": "32H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.04319513679604,
+              49.01819955164436
+            ],
+            [
+              -73.17651716734358,
+              49.020371086476665
+            ],
+            [
+              -73.17240727162469,
+              49.1325221980685
+            ],
+            [
+              -73.03878408676563,
+              49.130343344856186
+            ],
+            [
+              -73.04319513679604,
+              49.01819955164436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "page": 15,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.2,
+        "water_score": 0.7843,
+        "water_margin": 0.6279,
+        "nts": "32A14"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.00656356474481,
+              48.91502581000672
+            ],
+            [
+              -73.13960506562518,
+              48.91723756323145
+            ],
+            [
+              -73.13542673257203,
+              49.029371495644355
+            ],
+            [
+              -73.00208664934975,
+              49.02715099175583
+            ],
+            [
+              -73.00656356474481,
+              48.91502581000672
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "page": 17,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.33,
+        "water_score": 0.7051,
+        "water_margin": 0.5278,
+        "nts": "32A15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.84093673506722,
+              48.948688795367964
+            ],
+            [
+              -72.84453777694667,
+              48.86505092299638
+            ],
+            [
+              -73.02061144120255,
+              48.868209307587406
+            ],
+            [
+              -73.01730397170232,
+              48.95185633942241
+            ],
+            [
+              -72.84093673506722,
+              48.948688795367964
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "page": 18,
+        "guide_slug": "riviere-ashuapmushuan-bernard-goutier-et-eric-leclair-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.73,
+        "water_score": 0.7842,
+        "water_margin": 0.5208,
+        "nts": "32A15"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.6758829008669,
+              48.88372612431617
+            ],
+            [
+              -72.6797506807712,
+              48.80009911489501
+            ],
+            [
+              -72.85567329139067,
+              48.80350797537475
+            ],
+            [
+              -72.8520983456756,
+              48.88714501095137
+            ],
+            [
+              -72.6758829008669,
+              48.88372612431617
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

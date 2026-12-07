@@ -1,35 +1,1294 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.36,"water_score":0.7095,"water_margin":0.472,"nts":"13D06"},"geometry":{"type":"Polygon","coordinates":[[[-63.244023692770014,52.500883070295025],[-63.243565287624108,52.417210244600277],[-63.433502872141212,52.416665527119335],[-63.434323657249109,52.50033574730017],[-63.244023692770014,52.500883070295025]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":4,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.38,"water_score":0.6484,"water_margin":0.3992,"nts":"13D06"},"geometry":{"type":"Polygon","coordinates":[[[-63.068014040673305,52.462461695809729],[-63.067883002542928,52.37878548641293],[-63.257690208955147,52.378523945777204],[-63.258174857967219,52.462199486927247],[-63.068014040673305,52.462461695809729]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":5,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":2.87,"water_score":0.654,"water_margin":0.4321,"nts":"13D07"},"geometry":{"type":"Polygon","coordinates":[[[-62.892688648619128,52.430142656335278],[-62.892895396274561,52.34650281985536],[-63.082596523049169,52.3465209067705],[-63.082748703009955,52.430161766967473],[-62.892688648619128,52.430142656335278]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":6,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.41,"water_score":0.753,"water_margin":0.4762,"nts":"13D07"},"geometry":{"type":"Polygon","coordinates":[[[-62.7164861068063,52.415715288385499],[-62.717019705731509,52.332059816665868],[-62.906641420549967,52.332362324584722],[-62.906466114870057,52.416018141255016],[-62.7164861068063,52.415715288385499]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":7,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.26,"water_score":0.6631,"water_margin":0.496,"nts":"13D07"},"geometry":{"type":"Polygon","coordinates":[[[-62.542412517376221,52.373222585578141],[-62.543274560611856,52.289582527247632],[-62.732687333571825,52.290162701349182],[-62.732182410545114,52.373804796383922],[-62.542412517376221,52.373222585578141]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":8,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":3.88,"water_score":0.6789,"water_margin":0.4511,"nts":"13D07"},"geometry":{"type":"Polygon","coordinates":[[[-62.414169613979553,52.29836058337532],[-62.415269658672102,52.214768231283863],[-62.604315443266486,52.215553036534487],[-62.603570834995196,52.299147364740548],[-62.414169613979553,52.29836058337532]]]}},
-{"type":"Feature","properties":{"sheet":7,"page":9,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":270,"rms_m":2.5,"water_score":0.4838,"water_margin":0.3189,"nts":"13D01"},"geometry":{"type":"Polygon","coordinates":[[[-62.2399789398184,52.2406505505609],[-62.241405622335662,52.157006794607454],[-62.430093197545325,52.15806939346087],[-62.429020940291949,52.241716273454458],[-62.2399789398184,52.2406505505609]]]}},
-{"type":"Feature","properties":{"sheet":8,"page":10,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.04,"water_score":0.6529,"water_margin":0.4792,"nts":"13D01"},"geometry":{"type":"Polygon","coordinates":[[[-62.115409202498519,52.065625972415368],[-62.257666369621496,52.066601483588656],[-62.255801386538273,52.178717335455765],[-62.113187005599698,52.177737906282275],[-62.115409202498519,52.065625972415368]]]}},
-{"type":"Feature","properties":{"sheet":9,"page":11,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.92,"water_score":0.6821,"water_margin":0.4771,"nts":"13D01"},"geometry":{"type":"Polygon","coordinates":[[[-62.101261798891464,51.963125629125777],[-62.243236838425339,51.964112976269107],[-62.24134237084494,52.076241597464879],[-62.099011834422704,52.075249850270495],[-62.101261798891464,51.963125629125777]]]}},
-{"type":"Feature","properties":{"sheet":10,"page":12,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.75,"water_score":0.7062,"water_margin":0.5215,"nts":"12M16"},"geometry":{"type":"Polygon","coordinates":[[[-62.030267413252595,51.860190261484732],[-62.17183588485495,51.861262225446048],[-62.169770273235862,51.973383067955297],[-62.027849356806549,51.972306221676178],[-62.030267413252595,51.860190261484732]]]}},
-{"type":"Feature","properties":{"sheet":11,"page":13,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.76,"water_score":0.7332,"water_margin":0.5338,"nts":"12M16"},"geometry":{"type":"Polygon","coordinates":[[[-61.936586505629698,51.75642860954347],[-62.07780333975191,51.757610713066086],[-62.075511922531405,51.869673951279346],[-61.933945965312653,51.868487520584608],[-61.936586505629698,51.75642860954347]]]}},
-{"type":"Feature","properties":{"sheet":12,"page":14,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.3,"water_score":0.6588,"water_margin":0.4575,"nts":"12N12"},"geometry":{"type":"Polygon","coordinates":[[[-61.854083001318969,51.65363306112036],[-61.995018962284625,51.654914029108511],[-61.992529736288546,51.767056397248027],[-61.85124750190775,51.765769761889104],[-61.854083001318969,51.65363306112036]]]}},
-{"type":"Feature","properties":{"sheet":13,"page":15,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.97,"water_score":0.6491,"water_margin":0.4861,"nts":"12N12"},"geometry":{"type":"Polygon","coordinates":[[[-61.790323797438596,51.550465728897649],[-61.930938153898779,51.551821961454181],[-61.928301338817192,51.663952218103525],[-61.787340250275165,51.662591141148759],[-61.790323797438596,51.550465728897649]]]}},
-{"type":"Feature","properties":{"sheet":14,"page":16,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.3,"water_score":0.8018,"water_margin":0.5878,"nts":"12N12"},"geometry":{"type":"Polygon","coordinates":[[[-61.763474331133501,51.447502721223188],[-61.903769199903685,51.44889230723826],[-61.901076107793038,51.561015727455349],[-61.760438728535235,51.559624365243472],[-61.763474331133501,51.447502721223188]]]}},
-{"type":"Feature","properties":{"sheet":15,"page":17,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.49,"water_score":0.7684,"water_margin":0.5622,"nts":"12N05"},"geometry":{"type":"Polygon","coordinates":[[[-61.727140867226382,51.344325044691786],[-61.867137751352786,51.345752720655938],[-61.864364045836524,51.457848329098034],[-61.724025157892711,51.456414778569766],[-61.727140867226382,51.344325044691786]]]}},
-{"type":"Feature","properties":{"sheet":16,"page":18,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.44,"water_score":0.7983,"water_margin":0.5667,"nts":"12N05"},"geometry":{"type":"Polygon","coordinates":[[[-61.644957123403415,51.240986366088713],[-61.784635702422108,51.242507520657064],[-61.781671097332584,51.354652479056845],[-61.641650212803683,51.353125760218468],[-61.644957123403415,51.240986366088713]]]}},
-{"type":"Feature","properties":{"sheet":17,"page":19,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.28,"water_score":0.8417,"water_margin":0.4064,"nts":"12N04"},"geometry":{"type":"Polygon","coordinates":[[[-61.602159296445521,51.138479131854425],[-61.741498212690047,51.140053527868261],[-61.738439546712627,51.252190625551648],[-61.598762824692805,51.250581832950765],[-61.602159296445521,51.138479131854425]]]}},
-{"type":"Feature","properties":{"sheet":18,"page":20,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.22,"water_score":0.7221,"water_margin":0.5081,"nts":"12N04"},"geometry":{"type":"Polygon","coordinates":[[[-61.502930975239387,51.034695692760508],[-61.641970246525069,51.036383867784714],[-61.638682911583842,51.148490809344601],[-61.499307980809071,51.14679624392091],[-61.502930975239387,51.034695692760508]]]}},
-{"type":"Feature","properties":{"sheet":19,"page":21,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.88,"water_score":0.7645,"water_margin":0.5497,"nts":"12K13"},"geometry":{"type":"Polygon","coordinates":[[[-61.526638415598875,50.932630580416607],[-61.665368351763256,50.934288416547133],[-61.662148092875924,51.046439574363255],[-61.523083766719608,51.044774128626521],[-61.526638415598875,50.932630580416607]]]}},
-{"type":"Feature","properties":{"sheet":20,"page":22,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.14,"water_score":0.7461,"water_margin":0.5274,"nts":"12K13"},"geometry":{"type":"Polygon","coordinates":[[[-61.614953711671248,50.831589308135008],[-61.753404203907536,50.833148581246128],[-61.750406268915746,50.94533287476095],[-61.611622108942889,50.943776098687025],[-61.614953711671248,50.831589308135008]]]}},
-{"type":"Feature","properties":{"sheet":21,"page":23,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.37,"water_score":0.666,"water_margin":0.4513,"nts":"12K13"},"geometry":{"type":"Polygon","coordinates":[[[-61.596058100252669,50.728640742605272],[-61.734285741943026,50.730212671304024],[-61.731253636384665,50.842357667922805],[-61.5926955381657,50.840767663381961],[-61.596058100252669,50.728640742605272]]]}},
-{"type":"Feature","properties":{"sheet":22,"page":24,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.19,"water_score":0.6894,"water_margin":0.4509,"nts":"12K12"},"geometry":{"type":"Polygon","coordinates":[[[-61.598931625331296,50.62633007439748],[-61.736724104487749,50.627898547665829],[-61.733709951199636,50.740019985573902],[-61.59558980449853,50.738444745376064],[-61.598931625331296,50.62633007439748]]]}},
-{"type":"Feature","properties":{"sheet":23,"page":25,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.05,"water_score":0.695,"water_margin":0.4148,"nts":"12K12"},"geometry":{"type":"Polygon","coordinates":[[[-61.618883425640831,50.524447121185851],[-61.756364211232516,50.52598446160529],[-61.753407425798756,50.638109151315064],[-61.615601808456233,50.636565722464795],[-61.618883425640831,50.524447121185851]]]}},
-{"type":"Feature","properties":{"sheet":24,"page":26,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":4.0,"water_score":0.6961,"water_margin":0.3834,"nts":"12K05"},"geometry":{"type":"Polygon","coordinates":[[[-61.637007596153211,50.42230145496265],[-61.774241344130523,50.423822095100974],[-61.771336231031846,50.535957279585602],[-61.633773530823063,50.534432953753161],[-61.637007596153211,50.42230145496265]]]}},
-{"type":"Feature","properties":{"sheet":25,"page":27,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.67,"water_score":0.7341,"water_margin":0.4777,"nts":"12K05"},"geometry":{"type":"Polygon","coordinates":[[[-61.614199146001887,50.322594908735674],[-61.751121169971661,50.324134263022124],[-61.74817110197457,50.436249020346473],[-61.61092941071265,50.434702438412891],[-61.614199146001887,50.322594908735674]]]}},
-{"type":"Feature","properties":{"sheet":26,"page":28,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.48,"water_score":0.6693,"water_margin":0.4127,"nts":"12K05"},"geometry":{"type":"Polygon","coordinates":[[[-61.543224728446056,50.218478760949083],[-61.679932736981954,50.220103954302871],[-61.676827067003856,50.332244642011304],[-61.539798903564765,50.330610431441208],[-61.543224728446056,50.218478760949083]]]}},
-{"type":"Feature","properties":{"sheet":27,"page":29,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.31,"water_score":0.3552,"water_margin":0.11,"nts":"12K04"},"geometry":{"type":"Polygon","coordinates":[[[-61.548241670158383,50.115884209381683],[-61.684642322299922,50.117499683324539],[-61.681561138226265,50.229639135720376],[-61.544842509711557,50.228017670023497],[-61.548241670158383,50.115884209381683]]]}},
-{"type":"Feature","properties":{"sheet":28,"page":30,"guide_slug":"riviere-natashquan-bernard-goutier-2013","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.1,"water_score":0.5127,"water_margin":0.0163,"nts":"12L08"},"geometry":{"type":"Polygon","coordinates":[[[-62.40165966610553,50.236074711624262],[-62.532162696359741,50.236671666882941],[-62.531022899456445,50.352808385622346],[-62.400201819774715,50.352210660870263],[-62.40165966610553,50.236074711624262]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 3,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.36,
+        "water_score": 0.5361,
+        "water_margin": 0.3284,
+        "quad_max_offset_m": 9.6,
+        "internal_map_seam": false,
+        "nts": "13D06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.244023692770014,
+              52.500883070295025
+            ],
+            [
+              -63.24356528762411,
+              52.41721024460028
+            ],
+            [
+              -63.43350287214121,
+              52.416665527119335
+            ],
+            [
+              -63.43432365724911,
+              52.50033574730017
+            ],
+            [
+              -63.244023692770014,
+              52.500883070295025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 4,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.38,
+        "water_score": 0.7949,
+        "water_margin": 0.4532,
+        "quad_max_offset_m": 15.4,
+        "internal_map_seam": false,
+        "nts": "13D06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -63.068014040673305,
+              52.46246169580973
+            ],
+            [
+              -63.06788300254293,
+              52.37878548641293
+            ],
+            [
+              -63.25769020895515,
+              52.378523945777204
+            ],
+            [
+              -63.25817485796722,
+              52.46219948692725
+            ],
+            [
+              -63.068014040673305,
+              52.46246169580973
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 5,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.87,
+        "water_score": 0.8018,
+        "water_margin": 0.5417,
+        "quad_max_offset_m": 5.9,
+        "internal_map_seam": false,
+        "nts": "13D07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.89268864861913,
+              52.43014265633528
+            ],
+            [
+              -62.89289539627456,
+              52.34650281985536
+            ],
+            [
+              -63.08259652304917,
+              52.3465209067705
+            ],
+            [
+              -63.082748703009955,
+              52.43016176696747
+            ],
+            [
+              -62.89268864861913,
+              52.43014265633528
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 6,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.41,
+        "water_score": 0.8837,
+        "water_margin": 0.6075,
+        "quad_max_offset_m": 8.4,
+        "internal_map_seam": false,
+        "nts": "13D07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.7164861068063,
+              52.4157152883855
+            ],
+            [
+              -62.71701970573151,
+              52.33205981666587
+            ],
+            [
+              -62.90664142054997,
+              52.33236232458472
+            ],
+            [
+              -62.90646611487006,
+              52.416018141255016
+            ],
+            [
+              -62.7164861068063,
+              52.4157152883855
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 7,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.26,
+        "water_score": 0.8623,
+        "water_margin": 0.6635,
+        "quad_max_offset_m": 14.1,
+        "internal_map_seam": false,
+        "nts": "13D07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.54241251737622,
+              52.37322258557814
+            ],
+            [
+              -62.543274560611856,
+              52.28958252724763
+            ],
+            [
+              -62.732687333571825,
+              52.29016270134918
+            ],
+            [
+              -62.732182410545114,
+              52.37380479638392
+            ],
+            [
+              -62.54241251737622,
+              52.37322258557814
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 8,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 3.88,
+        "water_score": 0.8471,
+        "water_margin": 0.5686,
+        "quad_max_offset_m": 10.4,
+        "internal_map_seam": false,
+        "nts": "13D07"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.41416961397955,
+              52.29836058337532
+            ],
+            [
+              -62.4152696586721,
+              52.21476823128386
+            ],
+            [
+              -62.604315443266486,
+              52.21555303653449
+            ],
+            [
+              -62.603570834995196,
+              52.29914736474055
+            ],
+            [
+              -62.41416961397955,
+              52.29836058337532
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "page": 9,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.5,
+        "water_score": 0.8889,
+        "water_margin": 0.7502,
+        "quad_max_offset_m": 10.6,
+        "internal_map_seam": false,
+        "nts": "13D01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.2399789398184,
+              52.2406505505609
+            ],
+            [
+              -62.24140562233566,
+              52.157006794607454
+            ],
+            [
+              -62.430093197545325,
+              52.15806939346087
+            ],
+            [
+              -62.42902094029195,
+              52.24171627345446
+            ],
+            [
+              -62.2399789398184,
+              52.2406505505609
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "page": 10,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.04,
+        "water_score": 0.8756,
+        "water_margin": 0.6013,
+        "quad_max_offset_m": 10.3,
+        "internal_map_seam": false,
+        "nts": "13D01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.11540920249852,
+              52.06562597241537
+            ],
+            [
+              -62.2576663696215,
+              52.066601483588656
+            ],
+            [
+              -62.25580138653827,
+              52.178717335455765
+            ],
+            [
+              -62.1131870055997,
+              52.177737906282275
+            ],
+            [
+              -62.11540920249852,
+              52.06562597241537
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "page": 11,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.92,
+        "water_score": 0.7566,
+        "water_margin": 0.4852,
+        "quad_max_offset_m": 12.1,
+        "internal_map_seam": false,
+        "nts": "13D01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.101261798891464,
+              51.96312562912578
+            ],
+            [
+              -62.24323683842534,
+              51.96411297626911
+            ],
+            [
+              -62.24134237084494,
+              52.07624159746488
+            ],
+            [
+              -62.099011834422704,
+              52.075249850270495
+            ],
+            [
+              -62.101261798891464,
+              51.96312562912578
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "page": 12,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.75,
+        "water_score": 0.6711,
+        "water_margin": 0.4721,
+        "quad_max_offset_m": 7.4,
+        "internal_map_seam": false,
+        "nts": "12M16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -62.030267413252595,
+              51.86019026148473
+            ],
+            [
+              -62.17183588485495,
+              51.86126222544605
+            ],
+            [
+              -62.16977027323586,
+              51.9733830679553
+            ],
+            [
+              -62.02784935680655,
+              51.97230622167618
+            ],
+            [
+              -62.030267413252595,
+              51.86019026148473
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "page": 13,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.76,
+        "water_score": 0.6773,
+        "water_margin": 0.3799,
+        "quad_max_offset_m": 14.2,
+        "internal_map_seam": false,
+        "nts": "12M16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.9365865056297,
+              51.75642860954347
+            ],
+            [
+              -62.07780333975191,
+              51.757610713066086
+            ],
+            [
+              -62.075511922531405,
+              51.869673951279346
+            ],
+            [
+              -61.93394596531265,
+              51.86848752058461
+            ],
+            [
+              -61.9365865056297,
+              51.75642860954347
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 12,
+        "page": 14,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.3,
+        "water_score": 0.5874,
+        "water_margin": 0.3104,
+        "quad_max_offset_m": 10.1,
+        "internal_map_seam": false,
+        "nts": "12N12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.85408300131897,
+              51.65363306112036
+            ],
+            [
+              -61.995018962284625,
+              51.65491402910851
+            ],
+            [
+              -61.992529736288546,
+              51.76705639724803
+            ],
+            [
+              -61.85124750190775,
+              51.7657697618891
+            ],
+            [
+              -61.85408300131897,
+              51.65363306112036
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 13,
+        "page": 15,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.97,
+        "water_score": 0.5717,
+        "water_margin": 0.3327,
+        "quad_max_offset_m": 9.8,
+        "internal_map_seam": false,
+        "nts": "12N12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.790323797438596,
+              51.55046572889765
+            ],
+            [
+              -61.93093815389878,
+              51.55182196145418
+            ],
+            [
+              -61.92830133881719,
+              51.663952218103525
+            ],
+            [
+              -61.787340250275165,
+              51.66259114114876
+            ],
+            [
+              -61.790323797438596,
+              51.55046572889765
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 14,
+        "page": 16,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.3,
+        "water_score": 0.7143,
+        "water_margin": 0.3735,
+        "quad_max_offset_m": 10.8,
+        "internal_map_seam": false,
+        "nts": "12N12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.7634743311335,
+              51.44750272122319
+            ],
+            [
+              -61.903769199903685,
+              51.44889230723826
+            ],
+            [
+              -61.90107610779304,
+              51.56101572745535
+            ],
+            [
+              -61.760438728535235,
+              51.55962436524347
+            ],
+            [
+              -61.7634743311335,
+              51.44750272122319
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 15,
+        "page": 17,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.49,
+        "water_score": 0.7351,
+        "water_margin": 0.386,
+        "quad_max_offset_m": 3.5,
+        "internal_map_seam": false,
+        "nts": "12N05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.72714086722638,
+              51.344325044691786
+            ],
+            [
+              -61.867137751352786,
+              51.34575272065594
+            ],
+            [
+              -61.864364045836524,
+              51.457848329098034
+            ],
+            [
+              -61.72402515789271,
+              51.456414778569766
+            ],
+            [
+              -61.72714086722638,
+              51.344325044691786
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 16,
+        "page": 18,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.44,
+        "water_score": 0.7482,
+        "water_margin": 0.3663,
+        "quad_max_offset_m": 6.7,
+        "internal_map_seam": false,
+        "nts": "12N05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.644957123403415,
+              51.24098636608871
+            ],
+            [
+              -61.78463570242211,
+              51.242507520657064
+            ],
+            [
+              -61.781671097332584,
+              51.354652479056845
+            ],
+            [
+              -61.64165021280368,
+              51.35312576021847
+            ],
+            [
+              -61.644957123403415,
+              51.24098636608871
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 17,
+        "page": 19,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.28,
+        "water_score": 0.767,
+        "water_margin": 0.227,
+        "quad_max_offset_m": 5.0,
+        "internal_map_seam": false,
+        "nts": "12N04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.60215929644552,
+              51.138479131854425
+            ],
+            [
+              -61.74149821269005,
+              51.14005352786826
+            ],
+            [
+              -61.73843954671263,
+              51.25219062555165
+            ],
+            [
+              -61.598762824692805,
+              51.250581832950765
+            ],
+            [
+              -61.60215929644552,
+              51.138479131854425
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 18,
+        "page": 20,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.22,
+        "water_score": 0.6603,
+        "water_margin": 0.4425,
+        "quad_max_offset_m": 10.2,
+        "internal_map_seam": false,
+        "nts": "12N04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.50293097523939,
+              51.03469569276051
+            ],
+            [
+              -61.64197024652507,
+              51.036383867784714
+            ],
+            [
+              -61.63868291158384,
+              51.1484908093446
+            ],
+            [
+              -61.49930798080907,
+              51.14679624392091
+            ],
+            [
+              -61.50293097523939,
+              51.03469569276051
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 19,
+        "page": 21,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.88,
+        "water_score": 0.799,
+        "water_margin": 0.4244,
+        "quad_max_offset_m": 12.0,
+        "internal_map_seam": false,
+        "nts": "12K13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.526638415598875,
+              50.93263058041661
+            ],
+            [
+              -61.665368351763256,
+              50.93428841654713
+            ],
+            [
+              -61.662148092875924,
+              51.046439574363255
+            ],
+            [
+              -61.52308376671961,
+              51.04477412862652
+            ],
+            [
+              -61.526638415598875,
+              50.93263058041661
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 20,
+        "page": 22,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.14,
+        "water_score": 0.7521,
+        "water_margin": 0.3361,
+        "quad_max_offset_m": 10.7,
+        "internal_map_seam": false,
+        "nts": "12K13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.61495371167125,
+              50.83158930813501
+            ],
+            [
+              -61.753404203907536,
+              50.83314858124613
+            ],
+            [
+              -61.75040626891575,
+              50.94533287476095
+            ],
+            [
+              -61.61162210894289,
+              50.943776098687025
+            ],
+            [
+              -61.61495371167125,
+              50.83158930813501
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 21,
+        "page": 23,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.37,
+        "water_score": 0.7113,
+        "water_margin": 0.383,
+        "quad_max_offset_m": 8.1,
+        "internal_map_seam": false,
+        "nts": "12K13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.59605810025267,
+              50.72864074260527
+            ],
+            [
+              -61.734285741943026,
+              50.730212671304024
+            ],
+            [
+              -61.731253636384665,
+              50.842357667922805
+            ],
+            [
+              -61.5926955381657,
+              50.84076766338196
+            ],
+            [
+              -61.59605810025267,
+              50.72864074260527
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 22,
+        "page": 24,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.19,
+        "water_score": 0.7117,
+        "water_margin": 0.2419,
+        "quad_max_offset_m": 7.0,
+        "internal_map_seam": false,
+        "nts": "12K12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.598931625331296,
+              50.62633007439748
+            ],
+            [
+              -61.73672410448775,
+              50.62789854766583
+            ],
+            [
+              -61.733709951199636,
+              50.7400199855739
+            ],
+            [
+              -61.59558980449853,
+              50.738444745376064
+            ],
+            [
+              -61.598931625331296,
+              50.62633007439748
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 23,
+        "page": 25,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.05,
+        "water_score": 0.7268,
+        "water_margin": 0.258,
+        "quad_max_offset_m": 19.3,
+        "internal_map_seam": false,
+        "nts": "12K12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.61888342564083,
+              50.52444712118585
+            ],
+            [
+              -61.756364211232516,
+              50.52598446160529
+            ],
+            [
+              -61.753407425798756,
+              50.638109151315064
+            ],
+            [
+              -61.61560180845623,
+              50.636565722464795
+            ],
+            [
+              -61.61888342564083,
+              50.52444712118585
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 24,
+        "page": 26,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 4.0,
+        "water_score": 0.7313,
+        "water_margin": 0.2661,
+        "quad_max_offset_m": 9.6,
+        "internal_map_seam": false,
+        "nts": "12K05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.63700759615321,
+              50.42230145496265
+            ],
+            [
+              -61.77424134413052,
+              50.423822095100974
+            ],
+            [
+              -61.771336231031846,
+              50.5359572795856
+            ],
+            [
+              -61.63377353082306,
+              50.53443295375316
+            ],
+            [
+              -61.63700759615321,
+              50.42230145496265
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 25,
+        "page": 27,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.67,
+        "water_score": 0.7543,
+        "water_margin": 0.3407,
+        "quad_max_offset_m": 8.3,
+        "internal_map_seam": false,
+        "nts": "12K05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.61419914600189,
+              50.322594908735674
+            ],
+            [
+              -61.75112116997166,
+              50.324134263022124
+            ],
+            [
+              -61.74817110197457,
+              50.43624902034647
+            ],
+            [
+              -61.61092941071265,
+              50.43470243841289
+            ],
+            [
+              -61.61419914600189,
+              50.322594908735674
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 26,
+        "page": 28,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.48,
+        "water_score": 0.7199,
+        "water_margin": 0.3546,
+        "quad_max_offset_m": 10.8,
+        "internal_map_seam": false,
+        "nts": "12K05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.543224728446056,
+              50.21847876094908
+            ],
+            [
+              -61.679932736981954,
+              50.22010395430287
+            ],
+            [
+              -61.676827067003856,
+              50.332244642011304
+            ],
+            [
+              -61.539798903564765,
+              50.33061043144121
+            ],
+            [
+              -61.543224728446056,
+              50.21847876094908
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 27,
+        "page": 29,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.31,
+        "water_score": 0.3685,
+        "water_margin": 0.1928,
+        "quad_max_offset_m": 12.9,
+        "internal_map_seam": false,
+        "nts": "12K04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.54824167015838,
+              50.11588420938168
+            ],
+            [
+              -61.68464232229992,
+              50.11749968332454
+            ],
+            [
+              -61.681561138226265,
+              50.229639135720376
+            ],
+            [
+              -61.54484250971156,
+              50.2280176700235
+            ],
+            [
+              -61.54824167015838,
+              50.11588420938168
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 28,
+        "page": 30,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-natashquan-bernard-goutier-2013",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 3.1,
+        "water_score": 0.3984,
+        "water_margin": 0.1135,
+        "quad_max_offset_m": 7.5,
+        "internal_map_seam": false,
+        "nts": "12K04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -61.85316275588295,
+              50.08156328502478
+            ],
+            [
+              -61.85116379054011,
+              50.16525448530881
+            ],
+            [
+              -61.67039904596262,
+              50.16332602553711
+            ],
+            [
+              -61.67271012463635,
+              50.079640480322134
+            ],
+            [
+              -61.85316275588295,
+              50.08156328502478
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

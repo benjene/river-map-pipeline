@@ -1,9 +1,54 @@
 {
-"type": "FeatureCollection",
-"name": "camps",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","id":"C01-001","sheet":1,"code":"2D","river_side":"left","dist_km":2.083,"notes":"Solid-outline white triangle with leader pointing to a rocky point/bend near km 13. Guide narrative: 'Un arrêt – habituellement pour dîner – près d’un cap rocheux au kilomètre 13 pourrait servir éventuellement de campement pour 2-3 tentes.'","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-75.87661821619966,46.41840331120197]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","id":"C01-002","sheet":1,"code":"Camping public projeté (2005)","river_side":"right","dist_km":10.267,"notes":"Dashed-outline white triangle with leader pointing SSW to the north bank of Rivière Joseph just east of the Route 107 bridge at Sainte-Famille-d'Aumond (~km 5). Guide narrative notes a potential public campground discussed in 2005 along Rivière Joseph and Route 107.","qa_status":"first_pass"},"geometry":{"type":"Point","coordinates":[-75.892075277180965,46.468502085704294]}}
-]
+  "type": "FeatureCollection",
+  "name": "camps",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "id": "C01-001",
+        "sheet": 1,
+        "code": "2D",
+        "river_side": "left",
+        "dist_km": 2.079,
+        "notes": "Solid-outline white triangle with leader pointing to a rocky point/bend near km 13. Guide narrative: 'Un arrêt – habituellement pour dîner – près d’un cap rocheux au kilomètre 13 pourrait servir éventuellement de campement pour 2-3 tentes.'",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.87661821619966,
+          46.41840331120197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "id": "C01-002",
+        "sheet": 1,
+        "code": "Camping public projeté (2005)",
+        "river_side": "right",
+        "dist_km": 10.262,
+        "notes": "Dashed-outline white triangle with leader pointing SSW to the north bank of Rivière Joseph just east of the Route 107 bridge at Sainte-Famille-d'Aumond (~km 5). Guide narrative notes a potential public campground discussed in 2005 along Rivière Joseph and Route 107.",
+        "qa_status": "first_pass"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.89207527718096,
+          46.468502085704294
+        ]
+      }
+    }
+  ]
 }

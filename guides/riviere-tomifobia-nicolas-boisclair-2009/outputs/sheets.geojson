@@ -1,9 +1,98 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":2.03,"water_score":0.2821,"water_margin":0.0905,"nts":"31H01"},"geometry":{"type":"Polygon","coordinates":[[[-71.995292689725829,45.091388827034557],[-71.996128637702768,45.000017944489137],[-72.164850231100758,45.000389969450588],[-72.164283365470297,45.091768755660503],[-71.995292689725829,45.091388827034557]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":4,"guide_slug":"riviere-tomifobia-nicolas-boisclair-2009","crs_epsg":26918,"datum":"NAD83","rotation_deg":0,"rms_m":1.74,"water_score":0.8401,"water_margin":0.0716,"nts":"31H01"},"geometry":{"type":"Polygon","coordinates":[[[-72.131367976973152,45.20043205699254],[-72.002475881909476,45.200153733422454],[-72.003460861709115,45.080265542628638],[-72.132082839294895,45.08053603061952],[-72.131367976973152,45.20043205699254]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 3,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.03,
+        "water_score": 0.5244,
+        "water_margin": 0.3821,
+        "quad_max_offset_m": 1.6,
+        "internal_map_seam": false,
+        "nts": "31H01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -71.99547289175057,
+              45.09141787707926
+            ],
+            [
+              -71.99630855560186,
+              45.000046986090304
+            ],
+            [
+              -72.16503024865463,
+              45.00041874703344
+            ],
+            [
+              -72.16446366761448,
+              45.09179754084436
+            ],
+            [
+              -71.99547289175057,
+              45.09141787707926
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 4,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-tomifobia-nicolas-boisclair-2009",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 1.74,
+        "water_score": 0.8552,
+        "water_margin": 0.1831,
+        "quad_max_offset_m": 7.4,
+        "internal_map_seam": false,
+        "nts": "31H01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -72.13136797697315,
+              45.20043205699254
+            ],
+            [
+              -72.00247588190948,
+              45.200153733422454
+            ],
+            [
+              -72.00346086170912,
+              45.08026554262864
+            ],
+            [
+              -72.1320828392949,
+              45.08053603061952
+            ],
+            [
+              -72.13136797697315,
+              45.20043205699254
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

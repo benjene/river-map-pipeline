@@ -1,13 +1,282 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":3,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":0,"rms_m":4.15,"water_score":0.4394,"water_margin":0.0124,"nts":"22K02"},"geometry":{"type":"Polygon","coordinates":[[[-68.689711589023375,50.243364307551943],[-68.547309194052815,50.244061411353101],[-68.545745855398749,50.124378945769784],[-68.687792860999537,50.123683144009526],[-68.689711589023375,50.243364307551943]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":4,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":90,"rms_m":2.66,"water_score":0.105,"water_margin":0.0127,"nts":"22F16"},"geometry":{"type":"Polygon","coordinates":[[[-68.178122675490343,49.806922252337301],[-68.176524573499194,49.898199840054993],[-67.991048564537309,49.89667352174515],[-67.992995551475701,49.80540070929657],[-68.178122675490343,49.806922252337301]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":5,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":180,"rms_m":3.41,"water_score":0.881,"water_margin":0.3347,"nts":"22J04"},"geometry":{"type":"Polygon","coordinates":[[[-67.670134304333985,49.955346269638412],[-67.811581739277344,49.955347123732636],[-67.811606900266469,50.075188637384976],[-67.669807165021155,50.075184903753701],[-67.670134304333985,49.955346269638412]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":6,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":180,"rms_m":1.94,"water_score":0.7529,"water_margin":0.557,"nts":"22G13"},"geometry":{"type":"Polygon","coordinates":[[[-67.647567177203129,49.849032116351133],[-67.788991631036822,49.849079568215792],[-67.788824763807284,49.969033015187364],[-67.647049072830896,49.96898238797133],[-67.647567177203129,49.849032116351133]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":7,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":180,"rms_m":1.75,"water_score":0.7891,"water_margin":0.5458,"nts":"22G13"},"geometry":{"type":"Polygon","coordinates":[[[-67.662751005517535,49.746743638708828],[-67.803834208390924,49.746751106466604],[-67.803678834034315,49.863489496191022],[-67.662255901389941,49.863478974479243],[-67.662751005517535,49.746743638708828]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":8,"guide_slug":"riviere-godbout-est-roger-gagnon-2026","crs_epsg":26919,"datum":"NAD27","rotation_deg":180,"rms_m":3.35,"water_score":0.625,"water_margin":0.4828,"nts":"22G12"},"geometry":{"type":"Polygon","coordinates":[[[-67.671716127137557,49.633319177799279],[-67.812375490743278,49.633501186209024],[-67.812248367714986,49.753254019235811],[-67.671242925487448,49.753068937624469],[-67.671716127137557,49.633319177799279]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 3,
+        "ok": false,
+        "quarantine_reason": "verify_ncc=0.03<0.18;whole_offset=152.4m>22m;quad_med_offset=152.4m>25m;quad_max_offset=152.4m>42m;low_margin=-0.004",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 0,
+        "rms_m": 4.15,
+        "water_score": 0.2131,
+        "water_margin": -0.0036,
+        "quad_max_offset_m": 152.4,
+        "internal_map_seam": false,
+        "nts": "22K02"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -68.68971158902337,
+              50.24336430755194
+            ],
+            [
+              -68.54730919405281,
+              50.2440614113531
+            ],
+            [
+              -68.54574585539875,
+              50.124378945769784
+            ],
+            [
+              -68.68779286099954,
+              50.123683144009526
+            ],
+            [
+              -68.68971158902337,
+              50.24336430755194
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 4,
+        "ok": false,
+        "quarantine_reason": "verify_ncc=0.07<0.18;whole_offset=61.9m>22m;quad_med_offset=61.9m>25m;quad_max_offset=61.9m>42m;low_margin=0.000",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 90,
+        "rms_m": 2.66,
+        "water_score": 0.0881,
+        "water_margin": 0.0004,
+        "quad_max_offset_m": 61.9,
+        "internal_map_seam": false,
+        "nts": "22F16"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -68.17812267549034,
+              49.8069222523373
+            ],
+            [
+              -68.1765245734992,
+              49.89819984005499
+            ],
+            [
+              -67.99104856453731,
+              49.89667352174515
+            ],
+            [
+              -67.9929955514757,
+              49.80540070929657
+            ],
+            [
+              -68.17812267549034,
+              49.8069222523373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 5,
+        "ok": false,
+        "quarantine_reason": "whole_offset=43.8m>22m;quad_med_offset=61.5m>25m;quad_max_offset=68.8m>42m",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 180,
+        "rms_m": 3.41,
+        "water_score": 0.8515,
+        "water_margin": 0.1722,
+        "quad_max_offset_m": 68.8,
+        "internal_map_seam": true,
+        "nts": "22J04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.67013430433398,
+              49.95534626963841
+            ],
+            [
+              -67.81158173927734,
+              49.955347123732636
+            ],
+            [
+              -67.81160690026647,
+              50.075188637384976
+            ],
+            [
+              -67.66980716502115,
+              50.0751849037537
+            ],
+            [
+              -67.67013430433398,
+              49.95534626963841
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 6,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 180,
+        "rms_m": 1.94,
+        "water_score": 0.7022,
+        "water_margin": 0.3666,
+        "quad_max_offset_m": 11.5,
+        "internal_map_seam": false,
+        "nts": "22G13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.64732017379343,
+              49.84960849318646
+            ],
+            [
+              -67.78874630427957,
+              49.84965625868625
+            ],
+            [
+              -67.78857880027539,
+              49.96960968904232
+            ],
+            [
+              -67.64680142133437,
+              49.969558746912995
+            ],
+            [
+              -67.64732017379343,
+              49.84960849318646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 7,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 180,
+        "rms_m": 1.75,
+        "water_score": 0.729,
+        "water_margin": 0.3586,
+        "quad_max_offset_m": 38.7,
+        "internal_map_seam": true,
+        "nts": "22G13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.6623340080557,
+              49.74721824949214
+            ],
+            [
+              -67.80341857887676,
+              49.74722623514053
+            ],
+            [
+              -67.80326218195997,
+              49.86396460748677
+            ],
+            [
+              -67.66183787239859,
+              49.86395356579259
+            ],
+            [
+              -67.6623340080557,
+              49.74721824949214
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 8,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
+        "crs_epsg": 26919,
+        "datum": "NAD27",
+        "rotation_deg": 180,
+        "rms_m": 3.35,
+        "water_score": 0.5947,
+        "water_margin": 0.3966,
+        "quad_max_offset_m": 29.6,
+        "internal_map_seam": true,
+        "nts": "22G12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -67.67102618873693,
+              49.63337962107426
+            ],
+            [
+              -67.8116857094295,
+              49.633562469117464
+            ],
+            [
+              -67.81155688639198,
+              49.75331528757497
+            ],
+            [
+              -67.67055128600971,
+              49.75312936279433
+            ],
+            [
+              -67.67102618873693,
+              49.63337962107426
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

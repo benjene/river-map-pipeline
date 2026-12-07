@@ -1,10 +1,78 @@
 {
-"type": "FeatureCollection",
-"name": "pois",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"O01-001","sheet":1,"kind":"unsurveyed_reach","label":"NON RELEVÉ","river_side":"left","dist_km":1.81,"notes":"Bifurcated leader bracketing the unsurveyed reach upstream of the Boscobel put-in, from near the east map edge [705300, 5043190] downstream to [703010, 5041930]."},"geometry":{"type":"Point","coordinates":[-72.401455853609576,45.501339351992627]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"O01-002","sheet":1,"kind":"bridge","label":"sous la passerelle","river_side":"right","dist_km":14.166,"notes":"Bracketed burned-in annotation above S5-6 and S5 indicating the metal footbridge spanning the double ledge (narrative recommends river-left portage, though no dashed portage track is drawn on the map here)."},"geometry":{"type":"Point","coordinates":[-72.487351189649189,45.552949150088125]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"O01-003","sheet":1,"kind":"unsurveyed_reach","label":"NON RELEVÉ","river_side":"left","dist_km":16.806,"notes":"Bifurcated leader bracketing the unsurveyed reach downstream of Camping de l'Île take-out (through Roxton Falls / Chutes de Roxton Falls), from [693860, 5048040] downstream to the NW map edge [691940, 5049910]."},"geometry":{"type":"Point","coordinates":[-72.516044384717915,45.558887772325605]}}
-]
+  "type": "FeatureCollection",
+  "name": "pois",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "O01-001",
+        "sheet": 1,
+        "kind": "unsurveyed_reach",
+        "label": "NON RELEVÉ",
+        "river_side": "left",
+        "dist_km": 1.809,
+        "notes": "Bifurcated leader bracketing the unsurveyed reach upstream of the Boscobel put-in, from near the east map edge [705300, 5043190] downstream to [703010, 5041930]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.40145585360958,
+          45.50133935199263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "O01-002",
+        "sheet": 1,
+        "kind": "bridge",
+        "label": "sous la passerelle",
+        "river_side": "right",
+        "dist_km": 14.175,
+        "notes": "Bracketed burned-in annotation above S5-6 and S5 indicating the metal footbridge spanning the double ledge (narrative recommends river-left portage, though no dashed portage track is drawn on the map here)."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.48735118964919,
+          45.552949150088125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "O01-003",
+        "sheet": 1,
+        "kind": "unsurveyed_reach",
+        "label": "NON RELEVÉ",
+        "river_side": "left",
+        "dist_km": 16.809,
+        "notes": "Bifurcated leader bracketing the unsurveyed reach downstream of Camping de l'Île take-out (through Roxton Falls / Chutes de Roxton Falls), from [693860, 5048040] downstream to the NW map edge [691940, 5049910]."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.51604438471792,
+          45.558887772325605
+        ]
+      }
+    }
+  ]
 }

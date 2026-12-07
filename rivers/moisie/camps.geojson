@@ -1,53 +1,1800 @@
 {
-"type": "FeatureCollection",
-"name": "camps",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"id":"C06-572","label_raw":"GC","capacity":"G","quality":"C","bank":"","km_map":348.3,"dist_from_mouth_km":356.341,"notes":"","fire_2023":false,"sheet":6,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 6","pptx_shape_ids":"572 573","line_offset_m":431.6,"on_lake":"Lac Opocopa","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.57931766531118,52.53004005850979]}},
-{"type":"Feature","properties":{"id":"C06-577","label_raw":"GC","capacity":"G","quality":"C","bank":"right","km_map":335.6,"dist_from_mouth_km":343.877,"notes":"","fire_2023":false,"sheet":6,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 6","pptx_shape_ids":"577 578","line_offset_m":101.2,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.629624557801634,52.462493245082783]}},
-{"type":"Feature","properties":{"id":"C07-724","label_raw":"GC","capacity":"G","quality":"C","bank":"","km_map":324.3,"dist_from_mouth_km":332.071,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"724 725","line_offset_m":541.7,"on_lake":"Lac Félix","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.673090914461511,52.405233890080567]}},
-{"type":"Feature","properties":{"id":"C07-726","label_raw":"4C","capacity":"4","quality":"C","bank":"left","km_map":323.4,"dist_from_mouth_km":331.168,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"726","line_offset_m":62.5,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.681504509416754,52.414975042140796]}},
-{"type":"Feature","properties":{"id":"C07-730","label_raw":"GD","capacity":"G","quality":"D","bank":"right","km_map":320.6,"dist_from_mouth_km":328.143,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"730 731","line_offset_m":187.3,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.713975855703083,52.414014918563488]}},
-{"type":"Feature","properties":{"id":"C07-735","label_raw":"GD","capacity":"G","quality":"D","bank":"left","km_map":318.4,"dist_from_mouth_km":325.856,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"735 736","line_offset_m":19.1,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.731175573015477,52.400920253271522]}},
-{"type":"Feature","properties":{"id":"C07-737","label_raw":"4D","capacity":"4","quality":"D","bank":"left","km_map":319.1,"dist_from_mouth_km":326.646,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"737","line_offset_m":76.2,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.724108508114682,52.401193524448949]}},
-{"type":"Feature","properties":{"id":"C07-739","label_raw":"GB","capacity":"G","quality":"B","bank":"left","km_map":312.9,"dist_from_mouth_km":320.284,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"739 740","line_offset_m":84.3,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.738701377398868,52.358632762358731]}},
-{"type":"Feature","properties":{"id":"C07-741","label_raw":"GC","capacity":"G","quality":"C","bank":"right","km_map":310.6,"dist_from_mouth_km":317.959,"notes":"","fire_2023":false,"sheet":7,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7","pptx_shape_ids":"741 742","line_offset_m":70.8,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.748653074364597,52.339716650864553]}},
-{"type":"Feature","properties":{"id":"C08-821","label_raw":"GC","capacity":"G","quality":"C","bank":"right","km_map":310.4,"dist_from_mouth_km":317.955,"notes":"","fire_2023":false,"sheet":8,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 8","pptx_shape_ids":"821 822","line_offset_m":75.9,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.748719064750347,52.339673390904061]}},
-{"type":"Feature","properties":{"id":"C08-824","label_raw":"4C","capacity":"4","quality":"C","bank":"left","km_map":297.3,"dist_from_mouth_km":304.582,"notes":"","fire_2023":false,"sheet":8,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 8","pptx_shape_ids":"824","line_offset_m":156.1,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.810833750839393,52.236249274254185]}},
-{"type":"Feature","properties":{"id":"C09-938","label_raw":"4C","capacity":"4","quality":"C","bank":"left","km_map":297.4,"dist_from_mouth_km":304.579,"notes":"","fire_2023":false,"sheet":9,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9","pptx_shape_ids":"938","line_offset_m":135.2,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.811122494935503,52.236180396525981]}},
-{"type":"Feature","properties":{"id":"C09-941","label_raw":"","capacity":"","quality":"","bank":"left","km_map":294.1,"dist_from_mouth_km":301.002,"notes":"Cool camping spot, with access to falls and hikes. Good place to do a day off","fire_2023":false,"sheet":9,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9","pptx_shape_ids":"941 942 935","line_offset_m":76.3,"on_lake":"","n_tents_drawn":2,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.806967359610724,52.206581914265264]}},
-{"type":"Feature","properties":{"id":"C09-944","label_raw":"","capacity":"","quality":"","bank":"right","km_map":290.2,"dist_from_mouth_km":296.872,"notes":"","fire_2023":false,"sheet":9,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9","pptx_shape_ids":"944","line_offset_m":72.7,"on_lake":"","n_tents_drawn":1,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.801126182878249,52.171461275463372]}},
-{"type":"Feature","properties":{"id":"C09-946","label_raw":"GC","capacity":"G","quality":"C","bank":"left","km_map":287.8,"dist_from_mouth_km":294.436,"notes":"","fire_2023":false,"sheet":9,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9","pptx_shape_ids":"946","line_offset_m":107.8,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.794484925799111,52.150775059648055]}},
-{"type":"Feature","properties":{"id":"C10-1016","label_raw":"4B","capacity":"4","quality":"B","bank":"left","km_map":281.4,"dist_from_mouth_km":288.03,"notes":"Elevated site, area burnt around the site","fire_2023":false,"sheet":10,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 10","pptx_shape_ids":"1016 1011","line_offset_m":152.2,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.785959947449768,52.096412071217372]}},
-{"type":"Feature","properties":{"id":"C11-1084","label_raw":"GD","capacity":"G","quality":"D","bank":"right","km_map":259.3,"dist_from_mouth_km":265.164,"notes":"Par eau basse","fire_2023":false,"sheet":11,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 11","pptx_shape_ids":"1084 1085 1081","line_offset_m":81.4,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.635912692455037,51.933884669568329]}},
-{"type":"Feature","properties":{"id":"C11-1086","label_raw":"GB","capacity":"G","quality":"B","bank":"right","km_map":268.8,"dist_from_mouth_km":274.649,"notes":"Portage SIV right, also has an opening where it’s an RIII right","fire_2023":false,"sheet":11,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 11","pptx_shape_ids":"1086 1087 1093","line_offset_m":161.2,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.709210455659004,51.999613191461513]}},
-{"type":"Feature","properties":{"id":"C12-1142","label_raw":"","capacity":"","quality":"","bank":"left","km_map":255.9,"dist_from_mouth_km":261.441,"notes":"nice lunch spot","fire_2023":false,"sheet":12,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 12","pptx_shape_ids":"1142 1143 1139","line_offset_m":127.3,"on_lake":"","n_tents_drawn":2,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.59853122958323,51.915055054280458]}},
-{"type":"Feature","properties":{"id":"C12-1144","label_raw":"GD","capacity":"G","quality":"D","bank":"right","km_map":259.4,"dist_from_mouth_km":265.165,"notes":"Par eau basse","fire_2023":false,"sheet":12,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 12","pptx_shape_ids":"1144 1145 1138","line_offset_m":73.5,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.635805091874246,51.933913815674963]}},
-{"type":"Feature","properties":{"id":"C14-1291","label_raw":"GC","capacity":"G","quality":"C","bank":"left","km_map":221.9,"dist_from_mouth_km":227.022,"notes":"","fire_2023":false,"sheet":14,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14","pptx_shape_ids":"1291 1292","line_offset_m":92.5,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.356146163889036,51.677041461348075]}},
-{"type":"Feature","properties":{"id":"C14-1294","label_raw":"GD","capacity":"G","quality":"D","bank":"left","km_map":226.6,"dist_from_mouth_km":231.912,"notes":"","fire_2023":false,"sheet":14,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14","pptx_shape_ids":"1294 1295","line_offset_m":292.7,"on_lake":"","n_tents_drawn":2,"confidence":"medium","flags":"several_leaders leader_without_dot","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.399160419930425,51.705608265394737]}},
-{"type":"Feature","properties":{"id":"C14-1297","label_raw":"GC","capacity":"G","quality":"C","bank":"left","km_map":227.2,"dist_from_mouth_km":232.462,"notes":"Beau site au vent sur les roches","fire_2023":false,"sheet":14,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14","pptx_shape_ids":"1297 1298 1275","line_offset_m":103.5,"on_lake":"","n_tents_drawn":2,"confidence":"medium","flags":"several_leaders leader_without_dot","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.408875335872111,51.708512761245984]}},
-{"type":"Feature","properties":{"id":"C14-1302","label_raw":"3C","capacity":"3","quality":"C","bank":"left","km_map":230.0,"dist_from_mouth_km":235.42,"notes":"Camping en hauteur, praticable mais brûlé autour, belle vue.","fire_2023":false,"sheet":14,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14","pptx_shape_ids":"1302 1273","line_offset_m":111.7,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.434796032464192,51.725991067886262]}},
-{"type":"Feature","properties":{"id":"C14-1303","label_raw":"4C","capacity":"4","quality":"C","bank":"left","km_map":231.5,"dist_from_mouth_km":236.874,"notes":"","fire_2023":false,"sheet":14,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14","pptx_shape_ids":"1303","line_offset_m":107.1,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.446524022557441,51.736952808690887]}},
-{"type":"Feature","properties":{"id":"C15-1352","label_raw":"GD","capacity":"G","quality":"D","bank":"left","km_map":212.6,"dist_from_mouth_km":217.084,"notes":"Dans les cailloux à eau basse","fire_2023":false,"sheet":15,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 15","pptx_shape_ids":"1352 1353 1357","line_offset_m":270.1,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.371115799117007,51.604101189920854]}},
-{"type":"Feature","properties":{"id":"C18-1492","label_raw":"GC","capacity":"G","quality":"C","bank":"left","km_map":169.5,"dist_from_mouth_km":173.158,"notes":"","fire_2023":false,"sheet":18,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 18","pptx_shape_ids":"1492 1493","line_offset_m":196.3,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.279021875110729,51.274191774865912]}},
-{"type":"Feature","properties":{"id":"C18-1502","label_raw":"GB","capacity":"G","quality":"B","bank":"right","km_map":172.1,"dist_from_mouth_km":175.936,"notes":"Nice campsite","fire_2023":false,"sheet":18,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 18","pptx_shape_ids":"1502 1503 1506","line_offset_m":84.5,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":true,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.290405755376995,51.297956260068055]}},
-{"type":"Feature","properties":{"id":"C20-1599","label_raw":"3D","capacity":"3","quality":"D","bank":"right","km_map":138.7,"dist_from_mouth_km":142.355,"notes":"","fire_2023":false,"sheet":20,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 20","pptx_shape_ids":"1599","line_offset_m":148.7,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.354022130289337,51.042161946165521]}},
-{"type":"Feature","properties":{"id":"C22-1747","label_raw":"4C","capacity":"4","quality":"C","bank":"left","km_map":107.4,"dist_from_mouth_km":109.471,"notes":"","fire_2023":false,"sheet":22,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 22","pptx_shape_ids":"1747","line_offset_m":156.6,"on_lake":"","n_tents_drawn":1,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.403560644650867,50.84034201804613]}},
-{"type":"Feature","properties":{"id":"C23-1802","label_raw":"","capacity":"","quality":"","bank":"left","km_map":91.2,"dist_from_mouth_km":92.885,"notes":"","fire_2023":false,"sheet":23,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23","pptx_shape_ids":"1802 1803","line_offset_m":106.3,"on_lake":"","n_tents_drawn":2,"confidence":"low","flags":"several_leaders no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.295746440044653,50.732404124460459]}},
-{"type":"Feature","properties":{"id":"C23-1804","label_raw":"GB","capacity":"G","quality":"B","bank":"right","km_map":104.1,"dist_from_mouth_km":106.246,"notes":"","fire_2023":false,"sheet":23,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23","pptx_shape_ids":"1804 1805","line_offset_m":175.1,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.391113508889717,50.814736171551324]}},
-{"type":"Feature","properties":{"id":"C23-1806","label_raw":"","capacity":"","quality":"","bank":"left","km_map":99.6,"dist_from_mouth_km":101.834,"notes":"","fire_2023":false,"sheet":23,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23","pptx_shape_ids":"1806 1807","line_offset_m":136.7,"on_lake":"","n_tents_drawn":2,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.387354951328163,50.777122078232289]}},
-{"type":"Feature","properties":{"id":"C23-1808","label_raw":"","capacity":"","quality":"","bank":"left","km_map":99.0,"dist_from_mouth_km":101.174,"notes":"","fire_2023":false,"sheet":23,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23","pptx_shape_ids":"1808 1809","line_offset_m":176.8,"on_lake":"","n_tents_drawn":2,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.380200564070904,50.775600303581101]}},
-{"type":"Feature","properties":{"id":"C24-1865","label_raw":"GB","capacity":"G","quality":"B","bank":"left","km_map":80.5,"dist_from_mouth_km":82.269,"notes":"","fire_2023":false,"sheet":24,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24","pptx_shape_ids":"1865 1866","line_offset_m":157.7,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.20630987126458,50.681654665294857]}},
-{"type":"Feature","properties":{"id":"C24-1867","label_raw":"GC","capacity":"G","quality":"C","bank":"right","km_map":82.1,"dist_from_mouth_km":83.967,"notes":"","fire_2023":false,"sheet":24,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24","pptx_shape_ids":"1867 1868","line_offset_m":273.6,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.207407135553765,50.696291018163627]}},
-{"type":"Feature","properties":{"id":"C24-1869","label_raw":"","capacity":"","quality":"","bank":"left","km_map":83.4,"dist_from_mouth_km":85.443,"notes":"","fire_2023":false,"sheet":24,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24","pptx_shape_ids":"1869","line_offset_m":147.4,"on_lake":"","n_tents_drawn":1,"confidence":"low","flags":"no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.21161367858771,50.708438332568221]}},
-{"type":"Feature","properties":{"id":"C24-1880","label_raw":"GB","capacity":"G","quality":"B","bank":"left","km_map":86.8,"dist_from_mouth_km":88.745,"notes":"Pourvoirie à l’eau-dorée; Inexistant à eau haute","fire_2023":false,"sheet":24,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24","pptx_shape_ids":"1880 1881 1874 1884","line_offset_m":525.7,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"far_from_line","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.24391666873322,50.732683911075895]}},
-{"type":"Feature","properties":{"id":"C25-1948","label_raw":"","capacity":"","quality":"","bank":"left","km_map":68.7,"dist_from_mouth_km":69.856,"notes":"","fire_2023":false,"sheet":25,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25","pptx_shape_ids":"1948","line_offset_m":117.7,"on_lake":"","n_tents_drawn":1,"confidence":"low","flags":"leader_without_dot no_code","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.168899438383164,50.583863597794512]}},
-{"type":"Feature","properties":{"id":"C25-1949","label_raw":"GC ?","capacity":"G","quality":"C","bank":"right","km_map":64.7,"dist_from_mouth_km":65.863,"notes":"","fire_2023":true,"sheet":25,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25","pptx_shape_ids":"1949 1950","line_offset_m":245.6,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"uncertain_on_map","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.145323038044097,50.571389603740222]}},
-{"type":"Feature","properties":{"id":"C25-1954","label_raw":"GC ?","capacity":"G","quality":"C","bank":"right","km_map":64.4,"dist_from_mouth_km":65.561,"notes":"Par eau moyenne-basse","fire_2023":true,"sheet":25,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25","pptx_shape_ids":"1954 1955 1942","line_offset_m":142.4,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"uncertain_on_map","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.145929230489457,50.568232696919161]}},
-{"type":"Feature","properties":{"id":"C26-2007","label_raw":"GB ?","capacity":"G","quality":"B","bank":"right","km_map":52.7,"dist_from_mouth_km":53.479,"notes":"","fire_2023":true,"sheet":26,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 26","pptx_shape_ids":"2007 2008","line_offset_m":204.3,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"uncertain_on_map","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.12411813001016,50.49144879147849]}},
-{"type":"Feature","properties":{"id":"C26-2009","label_raw":"GC ?","capacity":"G","quality":"C","bank":"left","km_map":52.1,"dist_from_mouth_km":52.866,"notes":"Feu de forêt juin 2023 position approximative","fire_2023":true,"sheet":26,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 26","pptx_shape_ids":"2009 2010 2021","line_offset_m":81.9,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"uncertain_on_map","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.130513901160967,50.486909601454627]}},
-{"type":"Feature","properties":{"id":"C27-2098","label_raw":"GB","capacity":"G","quality":"B","bank":"left","km_map":31.7,"dist_from_mouth_km":32.502,"notes":"","fire_2023":false,"sheet":27,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 27","pptx_shape_ids":"2098 2099","line_offset_m":116.4,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.197306403555217,50.340937310360808]}},
-{"type":"Feature","properties":{"id":"C27-2100","label_raw":"GC ?","capacity":"G","quality":"C","bank":"left","km_map":37.0,"dist_from_mouth_km":37.944,"notes":"Il est possible de terminer la descente ici en prenant le train pour Sept-Îles. Le train passager passe deux fois par semaine, il peut s’arrêter n’importe où.","fire_2023":true,"sheet":27,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 27","pptx_shape_ids":"2100 2101 2094","line_offset_m":189.2,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"uncertain_on_map","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.167145213368983,50.382756641460134]}},
-{"type":"Feature","properties":{"id":"C29-2245","label_raw":"GB","capacity":"G","quality":"B","bank":"right","km_map":12.0,"dist_from_mouth_km":11.926,"notes":"Payant","fire_2023":false,"sheet":29,"source":"Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 29","pptx_shape_ids":"2245 2246 2248","line_offset_m":368.1,"on_lake":"","n_tents_drawn":2,"confidence":"high","flags":"","reviewed":false,"guide_slug":"moisie-via-lac-de-mille-bernard-goutier-2023"},"geometry":{"type":"Point","coordinates":[-66.036754219116503,50.265726575546012]}}
-]
+  "type": "FeatureCollection",
+  "name": "camps",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C06-572",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "",
+        "km_map": 348.3,
+        "dist_from_mouth_km": 356.341,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 6,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 6",
+        "pptx_shape_ids": "572 573",
+        "line_offset_m": 431.6,
+        "on_lake": "Lac Opocopa",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "",
+        "dist_km": 356.341,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.57931766531118,
+          52.53004005850979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C06-577",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 335.6,
+        "dist_from_mouth_km": 343.877,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 6,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 6",
+        "pptx_shape_ids": "577 578",
+        "line_offset_m": 101.2,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 343.877,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.62962455780163,
+          52.46249324508278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-724",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "",
+        "km_map": 324.3,
+        "dist_from_mouth_km": 332.071,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "724 725",
+        "line_offset_m": 541.7,
+        "on_lake": "Lac Félix",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "",
+        "dist_km": 332.071,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.67309091446151,
+          52.40523389008057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-726",
+        "label_raw": "4C",
+        "capacity": "4",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 323.4,
+        "dist_from_mouth_km": 331.168,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "726",
+        "line_offset_m": 62.5,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4C",
+        "river_side": "left",
+        "dist_km": 331.168,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.68150450941675,
+          52.414975042140796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-730",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "right",
+        "km_map": 320.6,
+        "dist_from_mouth_km": 328.143,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "730 731",
+        "line_offset_m": 187.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "right",
+        "dist_km": 328.143,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.71397585570308,
+          52.41401491856349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-735",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "left",
+        "km_map": 318.4,
+        "dist_from_mouth_km": 325.856,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "735 736",
+        "line_offset_m": 19.1,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "left",
+        "dist_km": 325.856,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.73117557301548,
+          52.40092025327152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-737",
+        "label_raw": "4D",
+        "capacity": "4",
+        "quality": "D",
+        "bank": "left",
+        "km_map": 319.1,
+        "dist_from_mouth_km": 326.646,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "737",
+        "line_offset_m": 76.2,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4D",
+        "river_side": "left",
+        "dist_km": 326.646,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.72410850811468,
+          52.40119352444895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-739",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "left",
+        "km_map": 312.9,
+        "dist_from_mouth_km": 320.284,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "739 740",
+        "line_offset_m": 84.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 320.284,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.73870137739887,
+          52.35863276235873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C07-741",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 310.6,
+        "dist_from_mouth_km": 317.959,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 7,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 7",
+        "pptx_shape_ids": "741 742",
+        "line_offset_m": 70.8,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 317.959,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.7486530743646,
+          52.33971665086455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C08-821",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 310.4,
+        "dist_from_mouth_km": 317.955,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 8,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 8",
+        "pptx_shape_ids": "821 822",
+        "line_offset_m": 75.9,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 317.955,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.74871906475035,
+          52.33967339090406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C08-824",
+        "label_raw": "4C",
+        "capacity": "4",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 297.3,
+        "dist_from_mouth_km": 304.582,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 8,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 8",
+        "pptx_shape_ids": "824",
+        "line_offset_m": 156.1,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4C",
+        "river_side": "left",
+        "dist_km": 304.582,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8108337508394,
+          52.236249274254185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C09-938",
+        "label_raw": "4C",
+        "capacity": "4",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 297.4,
+        "dist_from_mouth_km": 304.579,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 9,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9",
+        "pptx_shape_ids": "938",
+        "line_offset_m": 135.2,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4C",
+        "river_side": "left",
+        "dist_km": 304.579,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8111224949355,
+          52.23618039652598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C09-941",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 294.1,
+        "dist_from_mouth_km": 301.002,
+        "notes": "Cool camping spot, with access to falls and hikes. Good place to do a day off",
+        "fire_2023": false,
+        "sheet": 9,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9",
+        "pptx_shape_ids": "941 942 935",
+        "line_offset_m": 76.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 301.002,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.80696735961072,
+          52.206581914265264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C09-944",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "right",
+        "km_map": 290.2,
+        "dist_from_mouth_km": 296.872,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 9,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9",
+        "pptx_shape_ids": "944",
+        "line_offset_m": 72.7,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "right",
+        "dist_km": 296.872,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.80112618287825,
+          52.17146127546337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C09-946",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 287.8,
+        "dist_from_mouth_km": 294.436,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 9,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 9",
+        "pptx_shape_ids": "946",
+        "line_offset_m": 107.8,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 294.436,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.79448492579911,
+          52.150775059648055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C10-1016",
+        "label_raw": "4B",
+        "capacity": "4",
+        "quality": "B",
+        "bank": "left",
+        "km_map": 281.4,
+        "dist_from_mouth_km": 288.03,
+        "notes": "Elevated site, area burnt around the site",
+        "fire_2023": false,
+        "sheet": 10,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 10",
+        "pptx_shape_ids": "1016 1011",
+        "line_offset_m": 152.2,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4B",
+        "river_side": "left",
+        "dist_km": 288.03,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.78595994744977,
+          52.09641207121737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C11-1084",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "right",
+        "km_map": 259.3,
+        "dist_from_mouth_km": 265.164,
+        "notes": "Par eau basse",
+        "fire_2023": false,
+        "sheet": 11,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 11",
+        "pptx_shape_ids": "1084 1085 1081",
+        "line_offset_m": 81.4,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "right",
+        "dist_km": 265.164,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.63591269245504,
+          51.93388466956833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C11-1086",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "right",
+        "km_map": 268.8,
+        "dist_from_mouth_km": 274.649,
+        "notes": "Portage SIV right, also has an opening where it’s an RIII right",
+        "fire_2023": false,
+        "sheet": 11,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 11",
+        "pptx_shape_ids": "1086 1087 1093",
+        "line_offset_m": 161.2,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 274.649,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.709210455659,
+          51.99961319146151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C12-1142",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 255.9,
+        "dist_from_mouth_km": 261.441,
+        "notes": "nice lunch spot",
+        "fire_2023": false,
+        "sheet": 12,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 12",
+        "pptx_shape_ids": "1142 1143 1139",
+        "line_offset_m": 127.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 261.441,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.59853122958323,
+          51.91505505428046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C12-1144",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "right",
+        "km_map": 259.4,
+        "dist_from_mouth_km": 265.165,
+        "notes": "Par eau basse",
+        "fire_2023": false,
+        "sheet": 12,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 12",
+        "pptx_shape_ids": "1144 1145 1138",
+        "line_offset_m": 73.5,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "right",
+        "dist_km": 265.165,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.63580509187425,
+          51.93391381567496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C14-1291",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 221.9,
+        "dist_from_mouth_km": 227.022,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 14,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14",
+        "pptx_shape_ids": "1291 1292",
+        "line_offset_m": 92.5,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 227.022,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.35614616388904,
+          51.677041461348075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C14-1294",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "left",
+        "km_map": 226.6,
+        "dist_from_mouth_km": 231.912,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 14,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14",
+        "pptx_shape_ids": "1294 1295",
+        "line_offset_m": 292.7,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "medium",
+        "flags": "several_leaders leader_without_dot",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "left",
+        "dist_km": 231.912,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.39916041993042,
+          51.70560826539474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C14-1297",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 227.2,
+        "dist_from_mouth_km": 232.462,
+        "notes": "Beau site au vent sur les roches",
+        "fire_2023": false,
+        "sheet": 14,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14",
+        "pptx_shape_ids": "1297 1298 1275",
+        "line_offset_m": 103.5,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "medium",
+        "flags": "several_leaders leader_without_dot",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 232.462,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.40887533587211,
+          51.708512761245984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C14-1302",
+        "label_raw": "3C",
+        "capacity": "3",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 230.0,
+        "dist_from_mouth_km": 235.42,
+        "notes": "Camping en hauteur, praticable mais brûlé autour, belle vue.",
+        "fire_2023": false,
+        "sheet": 14,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14",
+        "pptx_shape_ids": "1302 1273",
+        "line_offset_m": 111.7,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "3C",
+        "river_side": "left",
+        "dist_km": 235.42,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.43479603246419,
+          51.72599106788626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C14-1303",
+        "label_raw": "4C",
+        "capacity": "4",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 231.5,
+        "dist_from_mouth_km": 236.874,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 14,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 14",
+        "pptx_shape_ids": "1303",
+        "line_offset_m": 107.1,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4C",
+        "river_side": "left",
+        "dist_km": 236.874,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.44652402255744,
+          51.73695280869089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C15-1352",
+        "label_raw": "GD",
+        "capacity": "G",
+        "quality": "D",
+        "bank": "left",
+        "km_map": 212.6,
+        "dist_from_mouth_km": 217.084,
+        "notes": "Dans les cailloux à eau basse",
+        "fire_2023": false,
+        "sheet": 15,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 15",
+        "pptx_shape_ids": "1352 1353 1357",
+        "line_offset_m": 270.1,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GD",
+        "river_side": "left",
+        "dist_km": 217.084,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.371115799117,
+          51.604101189920854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C18-1492",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 169.5,
+        "dist_from_mouth_km": 173.158,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 18,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 18",
+        "pptx_shape_ids": "1492 1493",
+        "line_offset_m": 196.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "left",
+        "dist_km": 173.158,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.27902187511073,
+          51.27419177486591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C18-1502",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "right",
+        "km_map": 172.1,
+        "dist_from_mouth_km": 175.936,
+        "notes": "Nice campsite",
+        "fire_2023": false,
+        "sheet": 18,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 18",
+        "pptx_shape_ids": "1502 1503 1506",
+        "line_offset_m": 84.5,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": true,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 175.936,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.290405755377,
+          51.297956260068055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C20-1599",
+        "label_raw": "3D",
+        "capacity": "3",
+        "quality": "D",
+        "bank": "right",
+        "km_map": 138.7,
+        "dist_from_mouth_km": 142.355,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 20,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 20",
+        "pptx_shape_ids": "1599",
+        "line_offset_m": 148.7,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "3D",
+        "river_side": "right",
+        "dist_km": 142.355,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.35402213028934,
+          51.04216194616552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C22-1747",
+        "label_raw": "4C",
+        "capacity": "4",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 107.4,
+        "dist_from_mouth_km": 109.471,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 22,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 22",
+        "pptx_shape_ids": "1747",
+        "line_offset_m": 156.6,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "4C",
+        "river_side": "left",
+        "dist_km": 109.471,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.40356064465087,
+          50.84034201804613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C23-1802",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 91.2,
+        "dist_from_mouth_km": 92.885,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 23,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23",
+        "pptx_shape_ids": "1802 1803",
+        "line_offset_m": 106.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "low",
+        "flags": "several_leaders no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 92.885,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.29574644004465,
+          50.73240412446046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C23-1804",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "right",
+        "km_map": 104.1,
+        "dist_from_mouth_km": 106.246,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 23,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23",
+        "pptx_shape_ids": "1804 1805",
+        "line_offset_m": 175.1,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 106.246,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.39111350888972,
+          50.814736171551324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C23-1806",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 99.6,
+        "dist_from_mouth_km": 101.834,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 23,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23",
+        "pptx_shape_ids": "1806 1807",
+        "line_offset_m": 136.7,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 101.834,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.38735495132816,
+          50.77712207823229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C23-1808",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 99.0,
+        "dist_from_mouth_km": 101.174,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 23,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 23",
+        "pptx_shape_ids": "1808 1809",
+        "line_offset_m": 176.8,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 101.174,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.3802005640709,
+          50.7756003035811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C24-1865",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "left",
+        "km_map": 80.5,
+        "dist_from_mouth_km": 82.269,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 24,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24",
+        "pptx_shape_ids": "1865 1866",
+        "line_offset_m": 157.7,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 82.269,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.20630987126458,
+          50.68165466529486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C24-1867",
+        "label_raw": "GC",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 82.1,
+        "dist_from_mouth_km": 83.967,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 24,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24",
+        "pptx_shape_ids": "1867 1868",
+        "line_offset_m": 273.6,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC",
+        "river_side": "right",
+        "dist_km": 83.967,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.20740713555377,
+          50.69629101816363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C24-1869",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 83.4,
+        "dist_from_mouth_km": 85.443,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 24,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24",
+        "pptx_shape_ids": "1869",
+        "line_offset_m": 147.4,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "low",
+        "flags": "no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 85.443,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.21161367858771,
+          50.70843833256822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C24-1880",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "left",
+        "km_map": 86.8,
+        "dist_from_mouth_km": 88.745,
+        "notes": "Pourvoirie à l’eau-dorée; Inexistant à eau haute",
+        "fire_2023": false,
+        "sheet": 24,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 24",
+        "pptx_shape_ids": "1880 1881 1874 1884",
+        "line_offset_m": 525.7,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "far_from_line",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 88.745,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.24391666873322,
+          50.732683911075895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C25-1948",
+        "label_raw": "",
+        "capacity": "",
+        "quality": "",
+        "bank": "left",
+        "km_map": 68.7,
+        "dist_from_mouth_km": 69.856,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 25,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25",
+        "pptx_shape_ids": "1948",
+        "line_offset_m": 117.7,
+        "on_lake": "",
+        "n_tents_drawn": 1,
+        "confidence": "low",
+        "flags": "leader_without_dot no_code",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "",
+        "river_side": "left",
+        "dist_km": 69.856,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.16889943838316,
+          50.58386359779451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C25-1949",
+        "label_raw": "GC ?",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 64.7,
+        "dist_from_mouth_km": 65.863,
+        "notes": "",
+        "fire_2023": true,
+        "sheet": 25,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25",
+        "pptx_shape_ids": "1949 1950",
+        "line_offset_m": 245.6,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "uncertain_on_map",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC ?",
+        "river_side": "right",
+        "dist_km": 65.863,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.1453230380441,
+          50.57138960374022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C25-1954",
+        "label_raw": "GC ?",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "right",
+        "km_map": 64.4,
+        "dist_from_mouth_km": 65.561,
+        "notes": "Par eau moyenne-basse",
+        "fire_2023": true,
+        "sheet": 25,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 25",
+        "pptx_shape_ids": "1954 1955 1942",
+        "line_offset_m": 142.4,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "uncertain_on_map",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC ?",
+        "river_side": "right",
+        "dist_km": 65.561,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.14592923048946,
+          50.56823269691916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C26-2007",
+        "label_raw": "GB ?",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "right",
+        "km_map": 52.7,
+        "dist_from_mouth_km": 53.479,
+        "notes": "",
+        "fire_2023": true,
+        "sheet": 26,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 26",
+        "pptx_shape_ids": "2007 2008",
+        "line_offset_m": 204.3,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "uncertain_on_map",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB ?",
+        "river_side": "right",
+        "dist_km": 53.479,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.12411813001016,
+          50.49144879147849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C26-2009",
+        "label_raw": "GC ?",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 52.1,
+        "dist_from_mouth_km": 52.866,
+        "notes": "Feu de forêt juin 2023 position approximative",
+        "fire_2023": true,
+        "sheet": 26,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 26",
+        "pptx_shape_ids": "2009 2010 2021",
+        "line_offset_m": 81.9,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "uncertain_on_map",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC ?",
+        "river_side": "left",
+        "dist_km": 52.866,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.13051390116097,
+          50.48690960145463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C27-2098",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "left",
+        "km_map": 31.7,
+        "dist_from_mouth_km": 32.502,
+        "notes": "",
+        "fire_2023": false,
+        "sheet": 27,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 27",
+        "pptx_shape_ids": "2098 2099",
+        "line_offset_m": 116.4,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "left",
+        "dist_km": 32.502,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.19730640355522,
+          50.34093731036081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C27-2100",
+        "label_raw": "GC ?",
+        "capacity": "G",
+        "quality": "C",
+        "bank": "left",
+        "km_map": 37.0,
+        "dist_from_mouth_km": 37.944,
+        "notes": "Il est possible de terminer la descente ici en prenant le train pour Sept-Îles. Le train passager passe deux fois par semaine, il peut s’arrêter n’importe où.",
+        "fire_2023": true,
+        "sheet": 27,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 27",
+        "pptx_shape_ids": "2100 2101 2094",
+        "line_offset_m": 189.2,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "uncertain_on_map",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GC ?",
+        "river_side": "left",
+        "dist_km": 37.944,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.16714521336898,
+          50.38275664146013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "C29-2245",
+        "label_raw": "GB",
+        "capacity": "G",
+        "quality": "B",
+        "bank": "right",
+        "km_map": 12.0,
+        "dist_from_mouth_km": 11.926,
+        "notes": "Payant",
+        "fire_2023": false,
+        "sheet": 29,
+        "source": "Cartes Plein Air, Moisie via lac Ashuanipi (Goutier 2023), sheet 29",
+        "pptx_shape_ids": "2245 2246 2248",
+        "line_offset_m": 368.1,
+        "on_lake": "",
+        "n_tents_drawn": 2,
+        "confidence": "high",
+        "flags": "",
+        "reviewed": false,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "author": "Bernard Goutier",
+        "year": 2023,
+        "source_url": "",
+        "survey_flow": "",
+        "code": "GB",
+        "river_side": "right",
+        "dist_km": 11.926,
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.0367542191165,
+          50.26572657554601
+        ]
+      }
+    }
+  ]
 }

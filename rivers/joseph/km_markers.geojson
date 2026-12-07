@@ -1,11 +1,90 @@
 {
-"type": "FeatureCollection",
-"name": "km_markers",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","sheet":1,"km":14.0,"dist_km":0.876,"offset_from_channel_m":20.9},"geometry":{"type":"Point","coordinates":[-75.869390129950489,46.422372227111609]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","sheet":1,"km":10.0,"dist_km":5.073,"offset_from_channel_m":60.3},"geometry":{"type":"Point","coordinates":[-75.882992590816784,46.434600387661071]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","sheet":1,"km":5.0,"dist_km":10.162,"offset_from_channel_m":1.5},"geometry":{"type":"Point","coordinates":[-75.891688289044538,46.467600953136049]}},
-{"type":"Feature","properties":{"guide_slug":"riviere-joseph-stephane-labelle-2005-2","author":"Stéphane Labelle","year":"2005","source_url":"https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2","survey_flow":"Débit: moyen","sheet":1,"km":0.0,"dist_km":15.335,"offset_from_channel_m":41.0},"geometry":{"type":"Point","coordinates":[-75.907416308320791,46.497351228955665]}}
-]
+  "type": "FeatureCollection",
+  "name": "km_markers",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "sheet": 1,
+        "km": 14.0,
+        "dist_km": 0.877,
+        "offset_from_channel_m": 27.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86945342022372,
+          46.42241633608357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "sheet": 1,
+        "km": 10.0,
+        "dist_km": 5.066,
+        "offset_from_channel_m": 59.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.88299611407407,
+          46.43457926657277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "sheet": 1,
+        "km": 5.0,
+        "dist_km": 10.157,
+        "offset_from_channel_m": 3.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.89172045550374,
+          46.46760683533352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-joseph-stephane-labelle-2005-2",
+        "author": "Stéphane Labelle",
+        "year": "2005",
+        "source_url": "https://cartespleinair.org/cartes/riviere-joseph-stephane-labelle-2005-2",
+        "survey_flow": "Débit: moyen",
+        "sheet": 1,
+        "km": 0.0,
+        "dist_km": 15.329,
+        "offset_from_channel_m": 41.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.90741630832079,
+          46.497351228955665
+        ]
+      }
+    }
+  ]
 }

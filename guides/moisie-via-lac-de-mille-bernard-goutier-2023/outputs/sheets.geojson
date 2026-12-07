@@ -1,31 +1,1134 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":6,"label":"6","route":"shared","source":"ashuanipi","page":10,"nts":"23B07","utm_zone":19,"rotation_deg":180.0,"map_scale":49894.264,"rms_m":2.986,"max_m":6.452,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.52115795138684,52.436641072104436],[-66.664443140593477,52.439562259261791],[-66.658499317597446,52.551568921052315],[-66.51485087494703,52.548642863717539],[-66.52115795138684,52.436641072104436]]]}},
-{"type":"Feature","properties":{"sheet":7,"label":"7","route":"shared","source":"ashuanipi","page":11,"nts":"23B07","utm_zone":19,"rotation_deg":180.0,"map_scale":49905.424,"rms_m":3.749,"max_m":6.601,"n_points":130},"geometry":{"type":"Polygon","coordinates":[[[-66.615147988389481,52.333908587897],[-66.758111825147708,52.336697458586485],[-66.752424747843065,52.44876929292009],[-66.609105096254083,52.445969127719074],[-66.615147988389481,52.333908587897]]]}},
-{"type":"Feature","properties":{"sheet":8,"label":"8","route":"shared","source":"ashuanipi","page":12,"nts":"23B07","utm_zone":19,"rotation_deg":180.0,"map_scale":49907.316,"rms_m":3.169,"max_m":5.032,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.705921734935302,52.232299050262498],[-66.848586291296115,52.234982750421544],[-66.843148894496935,52.347056414735732],[-66.700124005710819,52.34436165644577],[-66.705921734935302,52.232299050262498]]]}},
-{"type":"Feature","properties":{"sheet":9,"label":"9","route":"shared","source":"ashuanipi","page":13,"nts":"23B02","utm_zone":19,"rotation_deg":180.0,"map_scale":49920.171,"rms_m":2.907,"max_m":5.664,"n_points":130},"geometry":{"type":"Polygon","coordinates":[[[-66.761381457792609,52.128986442633199],[-66.903731523616131,52.131595196259219],[-66.898455149235161,52.243646282392284],[-66.755746852443522,52.241026425278633],[-66.761381457792609,52.128986442633199]]]}},
-{"type":"Feature","properties":{"sheet":10,"label":"10","route":"shared","source":"ashuanipi","page":14,"nts":"23B02","utm_zone":19,"rotation_deg":180.001,"map_scale":49909.936,"rms_m":2.697,"max_m":5.295,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.702903207103887,52.024443180769815],[-66.844878137038421,52.027111797934566],[-66.83947746039118,52.139159257446728],[-66.697143849142549,52.136478304682797],[-66.702903207103887,52.024443180769815]]]}},
-{"type":"Feature","properties":{"sheet":11,"label":"11","route":"shared","source":"ashuanipi","page":15,"nts":"22O15","utm_zone":19,"rotation_deg":180.0,"map_scale":49923.086,"rms_m":4.184,"max_m":8.487,"n_points":130},"geometry":{"type":"Polygon","coordinates":[[[-66.635956932850164,51.919788975610608],[-66.77764313045472,51.922540705709494],[-66.772089996299059,52.034641115494559],[-66.630048567178449,52.031882574494652],[-66.635956932850164,51.919788975610608]]]}},
-{"type":"Feature","properties":{"sheet":12,"label":"12","route":"shared","source":"ashuanipi","page":17,"nts":"22O15","utm_zone":19,"rotation_deg":180.001,"map_scale":49932.709,"rms_m":3.362,"max_m":6.76,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.516476551641716,51.830719044410031],[-66.657902090072682,51.83359726563274],[-66.652073816622547,51.945649795089913],[-66.510298503339001,51.942761122215664],[-66.516476551641716,51.830719044410031]]]}},
-{"type":"Feature","properties":{"sheet":13,"label":"13","route":"shared","source":"ashuanipi","page":18,"nts":"22O16","utm_zone":19,"rotation_deg":180.0,"map_scale":49930.137,"rms_m":2.978,"max_m":5.578,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.393288584442416,51.749312120929233],[-66.534396516980294,51.752350845654092],[-66.5282792718275,51.864415555334368],[-66.386808904960915,51.861365751661467],[-66.393288584442416,51.749312120929233]]]}},
-{"type":"Feature","properties":{"sheet":14,"label":"14","route":"shared","source":"ashuanipi","page":19,"nts":"22O09","utm_zone":19,"rotation_deg":180.001,"map_scale":49907.298,"rms_m":3.556,"max_m":5.791,"n_points":130},"geometry":{"type":"Polygon","coordinates":[[[-66.338391941739403,51.64500798342479],[-66.479184961669858,51.648107033166092],[-66.472955905557541,51.760123778475553],[-66.33180787802597,51.75701056170309],[-66.338391941739403,51.64500798342479]]]}},
-{"type":"Feature","properties":{"sheet":15,"label":"15","route":"shared","source":"ashuanipi","page":20,"nts":"22O09","utm_zone":19,"rotation_deg":180.001,"map_scale":49913.573,"rms_m":3.217,"max_m":7.02,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.295880011471695,51.540637393328623],[-66.436375675251313,51.543785132478355],[-66.430060885440284,51.655808125418261],[-66.289220152199505,51.65264907510003],[-66.295880011471695,51.540637393328623]]]}},
-{"type":"Feature","properties":{"sheet":16,"label":"16","route":"shared","source":"ashuanipi","page":21,"nts":"22O08","utm_zone":19,"rotation_deg":180.0,"map_scale":49925.837,"rms_m":3.506,"max_m":6.042,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.261280219755122,51.436572482296079],[-66.401422906478771,51.439745790931902],[-66.395033626941071,51.551801407026794],[-66.254554925014816,51.548628282557267],[-66.261280219755122,51.436572482296079]]]}},
-{"type":"Feature","properties":{"sheet":17,"label":"17","route":"shared","source":"ashuanipi","page":22,"nts":"22O08","utm_zone":19,"rotation_deg":180.0,"map_scale":49917.792,"rms_m":3.786,"max_m":6.113,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.230115500204434,51.332505404491798],[-66.369931222624501,51.335720345430083],[-66.363500254198229,51.447732526016111],[-66.223336615498482,51.444497824457954],[-66.230115500204434,51.332505404491798]]]}},
-{"type":"Feature","properties":{"sheet":18,"label":"18","route":"shared","source":"ashuanipi","page":23,"nts":"22O08","utm_zone":19,"rotation_deg":179.999,"map_scale":49940.65,"rms_m":3.11,"max_m":6.16,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.224698411187362,51.229623839664569],[-66.364247853375787,51.232864661458599],[-66.357818539892477,51.344958488839772],[-66.217928788984182,51.341731880543037],[-66.224698411187362,51.229623839664569]]]}},
-{"type":"Feature","properties":{"sheet":19,"label":"19","route":"shared","source":"ashuanipi","page":24,"nts":"22O01","utm_zone":19,"rotation_deg":180.0,"map_scale":49908.806,"rms_m":3.148,"max_m":5.458,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.193271013767159,51.125477464673502],[-66.332405979090112,51.128723281217475],[-66.325924980733689,51.240791981363195],[-66.18645372628194,51.237531977836092],[-66.193271013767159,51.125477464673502]]]}},
-{"type":"Feature","properties":{"sheet":20,"label":"20","route":"shared","source":"ashuanipi","page":25,"nts":"22O01","utm_zone":19,"rotation_deg":179.999,"map_scale":49939.134,"rms_m":3.541,"max_m":5.239,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.242790232989279,51.023027924109641],[-66.381690856007594,51.026232162663995],[-66.375350775318495,51.138317679669242],[-66.236114144112662,51.135116640031917],[-66.242790232989279,51.023027924109641]]]}},
-{"type":"Feature","properties":{"sheet":21,"label":"21","route":"shared","source":"ashuanipi","page":26,"nts":"22J16","utm_zone":19,"rotation_deg":180.001,"map_scale":49949.427,"rms_m":3.034,"max_m":4.803,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.310261071097003,50.920096632196525],[-66.448911802433116,50.923194158246972],[-66.44277998415194,51.035262918420649],[-66.303778363022857,51.032149343107228],[-66.310261071097003,50.920096632196525]]]}},
-{"type":"Feature","properties":{"sheet":22,"label":"22","route":"shared","source":"ashuanipi","page":27,"nts":"22J16","utm_zone":19,"rotation_deg":179.999,"map_scale":49909.159,"rms_m":2.985,"max_m":5.608,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.358722690985843,50.818493140461243],[-66.496964275672809,50.82153616642627],[-66.490956830080492,50.933608895235913],[-66.35237712179179,50.930545848157401],[-66.358722690985843,50.818493140461243]]]}},
-{"type":"Feature","properties":{"sheet":23,"label":"23","route":"shared","source":"ashuanipi","page":28,"nts":"22J16","utm_zone":19,"rotation_deg":180.0,"map_scale":49904.218,"rms_m":3.305,"max_m":5.093,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.273441882776453,50.713209441848988],[-66.411391159758224,50.71634114944181],[-66.405199428029974,50.828360402541549],[-66.266918197458054,50.825226026230148],[-66.273441882776453,50.713209441848988]]]}},
-{"type":"Feature","properties":{"sheet":24,"label":"24","route":"shared","source":"ashuanipi","page":29,"nts":"22J09","utm_zone":19,"rotation_deg":179.999,"map_scale":49916.821,"rms_m":3.553,"max_m":6.659,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.156325682816615,50.62085704648181],[-66.294025518433685,50.624120754470347],[-66.287565479641842,50.736172362740646],[-66.149547988801203,50.732886051324407],[-66.156325682816615,50.62085704648181]]]}},
-{"type":"Feature","properties":{"sheet":25,"label":"25","route":"shared","source":"ashuanipi","page":30,"nts":"22J09","utm_zone":19,"rotation_deg":180.0,"map_scale":49916.904,"rms_m":3.059,"max_m":6.256,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.083128156874324,50.51617829828951],[-66.220509711184661,50.519533069976568],[-66.213902082004552,50.631585092077515],[-66.076201742703205,50.628212750824531],[-66.083128156874324,50.51617829828951]]]}},
-{"type":"Feature","properties":{"sheet":26,"label":"26","route":"shared","source":"ashuanipi","page":31,"nts":"22J08","utm_zone":19,"rotation_deg":180.0,"map_scale":49906.404,"rms_m":3.147,"max_m":5.836,"n_points":130},"geometry":{"type":"Polygon","coordinates":[[[-66.056148842261223,50.41229882085112],[-66.193237785383857,50.415675989764814],[-66.18659764194966,50.527645579012216],[-66.049181701465173,50.524288095655407],[-66.056148842261223,50.41229882085112]]]}},
-{"type":"Feature","properties":{"sheet":27,"label":"27","route":"shared","source":"ashuanipi","page":32,"nts":"22J08","utm_zone":19,"rotation_deg":180.0,"map_scale":49922.814,"rms_m":3.653,"max_m":6.395,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-66.090357851698897,50.311553046433581],[-66.227152610360676,50.314879819122233],[-66.220610759675296,50.426929535808483],[-66.083496896200558,50.423586907825054],[-66.090357851698897,50.311553046433581]]]}},
-{"type":"Feature","properties":{"sheet":28,"label":"28","route":"shared","source":"ashuanipi","page":33,"nts":"22J08","utm_zone":19,"rotation_deg":180.0,"map_scale":49917.872,"rms_m":4.204,"max_m":6.993,"n_points":108},"geometry":{"type":"Polygon","coordinates":[[[-66.115239791951723,50.211004585615662],[-66.251675679469429,50.214315052136449],[-66.245216251595892,50.326335953018607],[-66.108461757193922,50.323016680612],[-66.115239791951723,50.211004585615662]]]}},
-{"type":"Feature","properties":{"sheet":29,"label":"29","route":"shared","source":"ashuanipi","page":34,"nts":"22J01","utm_zone":19,"rotation_deg":180.0,"map_scale":49925.405,"rms_m":3.791,"max_m":6.733,"n_points":120},"geometry":{"type":"Polygon","coordinates":[[[-65.997468786714279,50.172936076222342],[-66.13382103726083,50.176377380316602],[-66.127089038547325,50.288385673885458],[-65.990415362561961,50.284935968352798],[-65.997468786714279,50.172936076222342]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "label": "6",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 10,
+        "nts": "23B07",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49894.264,
+        "rms_m": 2.986,
+        "max_m": 6.452,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.52115795138684,
+              52.436641072104436
+            ],
+            [
+              -66.66444314059348,
+              52.43956225926179
+            ],
+            [
+              -66.65849931759745,
+              52.551568921052315
+            ],
+            [
+              -66.51485087494703,
+              52.54864286371754
+            ],
+            [
+              -66.52115795138684,
+              52.436641072104436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "label": "7",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 11,
+        "nts": "23B07",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49905.424,
+        "rms_m": 3.749,
+        "max_m": 6.601,
+        "n_points": 130,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.61514798838948,
+              52.333908587897
+            ],
+            [
+              -66.75811182514771,
+              52.336697458586485
+            ],
+            [
+              -66.75242474784307,
+              52.44876929292009
+            ],
+            [
+              -66.60910509625408,
+              52.445969127719074
+            ],
+            [
+              -66.61514798838948,
+              52.333908587897
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "label": "8",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 12,
+        "nts": "23B07",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49907.316,
+        "rms_m": 3.169,
+        "max_m": 5.032,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.7059217349353,
+              52.2322990502625
+            ],
+            [
+              -66.84858629129612,
+              52.234982750421544
+            ],
+            [
+              -66.84314889449693,
+              52.34705641473573
+            ],
+            [
+              -66.70012400571082,
+              52.34436165644577
+            ],
+            [
+              -66.7059217349353,
+              52.2322990502625
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "label": "9",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 13,
+        "nts": "23B02",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49920.171,
+        "rms_m": 2.907,
+        "max_m": 5.664,
+        "n_points": 130,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.76138145779261,
+              52.1289864426332
+            ],
+            [
+              -66.90373152361613,
+              52.13159519625922
+            ],
+            [
+              -66.89845514923516,
+              52.243646282392284
+            ],
+            [
+              -66.75574685244352,
+              52.24102642527863
+            ],
+            [
+              -66.76138145779261,
+              52.1289864426332
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "label": "10",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 14,
+        "nts": "23B02",
+        "utm_zone": 19,
+        "rotation_deg": 180.001,
+        "map_scale": 49909.936,
+        "rms_m": 2.697,
+        "max_m": 5.295,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.70290320710389,
+              52.024443180769815
+            ],
+            [
+              -66.84487813703842,
+              52.027111797934566
+            ],
+            [
+              -66.83947746039118,
+              52.13915925744673
+            ],
+            [
+              -66.69714384914255,
+              52.1364783046828
+            ],
+            [
+              -66.70290320710389,
+              52.024443180769815
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "label": "11",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 15,
+        "nts": "22O15",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49923.086,
+        "rms_m": 4.184,
+        "max_m": 8.487,
+        "n_points": 130,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.63595693285016,
+              51.91978897561061
+            ],
+            [
+              -66.77764313045472,
+              51.922540705709494
+            ],
+            [
+              -66.77208999629906,
+              52.03464111549456
+            ],
+            [
+              -66.63004856717845,
+              52.03188257449465
+            ],
+            [
+              -66.63595693285016,
+              51.91978897561061
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 12,
+        "label": "12",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 17,
+        "nts": "22O15",
+        "utm_zone": 19,
+        "rotation_deg": 180.001,
+        "map_scale": 49932.709,
+        "rms_m": 3.362,
+        "max_m": 6.76,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.51647655164172,
+              51.83071904441003
+            ],
+            [
+              -66.65790209007268,
+              51.83359726563274
+            ],
+            [
+              -66.65207381662255,
+              51.94564979508991
+            ],
+            [
+              -66.510298503339,
+              51.942761122215664
+            ],
+            [
+              -66.51647655164172,
+              51.83071904441003
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 13,
+        "label": "13",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 18,
+        "nts": "22O16",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49930.137,
+        "rms_m": 2.978,
+        "max_m": 5.578,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.39328858444242,
+              51.74931212092923
+            ],
+            [
+              -66.5343965169803,
+              51.75235084565409
+            ],
+            [
+              -66.5282792718275,
+              51.86441555533437
+            ],
+            [
+              -66.38680890496092,
+              51.86136575166147
+            ],
+            [
+              -66.39328858444242,
+              51.74931212092923
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 14,
+        "label": "14",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 19,
+        "nts": "22O09",
+        "utm_zone": 19,
+        "rotation_deg": 180.001,
+        "map_scale": 49907.298,
+        "rms_m": 3.556,
+        "max_m": 5.791,
+        "n_points": 130,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.3383919417394,
+              51.64500798342479
+            ],
+            [
+              -66.47918496166986,
+              51.64810703316609
+            ],
+            [
+              -66.47295590555754,
+              51.76012377847555
+            ],
+            [
+              -66.33180787802597,
+              51.75701056170309
+            ],
+            [
+              -66.3383919417394,
+              51.64500798342479
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 15,
+        "label": "15",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 20,
+        "nts": "22O09",
+        "utm_zone": 19,
+        "rotation_deg": 180.001,
+        "map_scale": 49913.573,
+        "rms_m": 3.217,
+        "max_m": 7.02,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.2958800114717,
+              51.54063739332862
+            ],
+            [
+              -66.43637567525131,
+              51.543785132478355
+            ],
+            [
+              -66.43006088544028,
+              51.65580812541826
+            ],
+            [
+              -66.2892201521995,
+              51.65264907510003
+            ],
+            [
+              -66.2958800114717,
+              51.54063739332862
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 16,
+        "label": "16",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 21,
+        "nts": "22O08",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49925.837,
+        "rms_m": 3.506,
+        "max_m": 6.042,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.26128021975512,
+              51.43657248229608
+            ],
+            [
+              -66.40142290647877,
+              51.4397457909319
+            ],
+            [
+              -66.39503362694107,
+              51.551801407026794
+            ],
+            [
+              -66.25455492501482,
+              51.54862828255727
+            ],
+            [
+              -66.26128021975512,
+              51.43657248229608
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 17,
+        "label": "17",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 22,
+        "nts": "22O08",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49917.792,
+        "rms_m": 3.786,
+        "max_m": 6.113,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.23011550020443,
+              51.3325054044918
+            ],
+            [
+              -66.3699312226245,
+              51.33572034543008
+            ],
+            [
+              -66.36350025419823,
+              51.44773252601611
+            ],
+            [
+              -66.22333661549848,
+              51.444497824457954
+            ],
+            [
+              -66.23011550020443,
+              51.3325054044918
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 18,
+        "label": "18",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 23,
+        "nts": "22O08",
+        "utm_zone": 19,
+        "rotation_deg": 179.999,
+        "map_scale": 49940.65,
+        "rms_m": 3.11,
+        "max_m": 6.16,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.22469841118736,
+              51.22962383966457
+            ],
+            [
+              -66.36424785337579,
+              51.2328646614586
+            ],
+            [
+              -66.35781853989248,
+              51.34495848883977
+            ],
+            [
+              -66.21792878898418,
+              51.34173188054304
+            ],
+            [
+              -66.22469841118736,
+              51.22962383966457
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 19,
+        "label": "19",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 24,
+        "nts": "22O01",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49908.806,
+        "rms_m": 3.148,
+        "max_m": 5.458,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.19327101376716,
+              51.1254774646735
+            ],
+            [
+              -66.33240597909011,
+              51.128723281217475
+            ],
+            [
+              -66.32592498073369,
+              51.240791981363195
+            ],
+            [
+              -66.18645372628194,
+              51.23753197783609
+            ],
+            [
+              -66.19327101376716,
+              51.1254774646735
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 20,
+        "label": "20",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 25,
+        "nts": "22O01",
+        "utm_zone": 19,
+        "rotation_deg": 179.999,
+        "map_scale": 49939.134,
+        "rms_m": 3.541,
+        "max_m": 5.239,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.24279023298928,
+              51.02302792410964
+            ],
+            [
+              -66.3816908560076,
+              51.026232162663995
+            ],
+            [
+              -66.3753507753185,
+              51.13831767966924
+            ],
+            [
+              -66.23611414411266,
+              51.13511664003192
+            ],
+            [
+              -66.24279023298928,
+              51.02302792410964
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 21,
+        "label": "21",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 26,
+        "nts": "22J16",
+        "utm_zone": 19,
+        "rotation_deg": 180.001,
+        "map_scale": 49949.427,
+        "rms_m": 3.034,
+        "max_m": 4.803,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.310261071097,
+              50.920096632196525
+            ],
+            [
+              -66.44891180243312,
+              50.92319415824697
+            ],
+            [
+              -66.44277998415194,
+              51.03526291842065
+            ],
+            [
+              -66.30377836302286,
+              51.03214934310723
+            ],
+            [
+              -66.310261071097,
+              50.920096632196525
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 22,
+        "label": "22",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 27,
+        "nts": "22J16",
+        "utm_zone": 19,
+        "rotation_deg": 179.999,
+        "map_scale": 49909.159,
+        "rms_m": 2.985,
+        "max_m": 5.608,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.35872269098584,
+              50.81849314046124
+            ],
+            [
+              -66.49696427567281,
+              50.82153616642627
+            ],
+            [
+              -66.49095683008049,
+              50.93360889523591
+            ],
+            [
+              -66.35237712179179,
+              50.9305458481574
+            ],
+            [
+              -66.35872269098584,
+              50.81849314046124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 23,
+        "label": "23",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 28,
+        "nts": "22J16",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49904.218,
+        "rms_m": 3.305,
+        "max_m": 5.093,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.27344188277645,
+              50.71320944184899
+            ],
+            [
+              -66.41139115975822,
+              50.71634114944181
+            ],
+            [
+              -66.40519942802997,
+              50.82836040254155
+            ],
+            [
+              -66.26691819745805,
+              50.82522602623015
+            ],
+            [
+              -66.27344188277645,
+              50.71320944184899
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 24,
+        "label": "24",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 29,
+        "nts": "22J09",
+        "utm_zone": 19,
+        "rotation_deg": 179.999,
+        "map_scale": 49916.821,
+        "rms_m": 3.553,
+        "max_m": 6.659,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.15632568281661,
+              50.62085704648181
+            ],
+            [
+              -66.29402551843368,
+              50.62412075447035
+            ],
+            [
+              -66.28756547964184,
+              50.736172362740646
+            ],
+            [
+              -66.1495479888012,
+              50.73288605132441
+            ],
+            [
+              -66.15632568281661,
+              50.62085704648181
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 25,
+        "label": "25",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 30,
+        "nts": "22J09",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49916.904,
+        "rms_m": 3.059,
+        "max_m": 6.256,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.08312815687432,
+              50.51617829828951
+            ],
+            [
+              -66.22050971118466,
+              50.51953306997657
+            ],
+            [
+              -66.21390208200455,
+              50.631585092077515
+            ],
+            [
+              -66.0762017427032,
+              50.62821275082453
+            ],
+            [
+              -66.08312815687432,
+              50.51617829828951
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 26,
+        "label": "26",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 31,
+        "nts": "22J08",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49906.404,
+        "rms_m": 3.147,
+        "max_m": 5.836,
+        "n_points": 130,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.05614884226122,
+              50.41229882085112
+            ],
+            [
+              -66.19323778538386,
+              50.415675989764814
+            ],
+            [
+              -66.18659764194966,
+              50.527645579012216
+            ],
+            [
+              -66.04918170146517,
+              50.52428809565541
+            ],
+            [
+              -66.05614884226122,
+              50.41229882085112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 27,
+        "label": "27",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 32,
+        "nts": "22J08",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49922.814,
+        "rms_m": 3.653,
+        "max_m": 6.395,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.0903578516989,
+              50.31155304643358
+            ],
+            [
+              -66.22715261036068,
+              50.31487981912223
+            ],
+            [
+              -66.2206107596753,
+              50.42692953580848
+            ],
+            [
+              -66.08349689620056,
+              50.423586907825054
+            ],
+            [
+              -66.0903578516989,
+              50.31155304643358
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 28,
+        "label": "28",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 33,
+        "nts": "22J08",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49917.872,
+        "rms_m": 4.204,
+        "max_m": 6.993,
+        "n_points": 108,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -66.11523979195172,
+              50.21100458561566
+            ],
+            [
+              -66.25167567946943,
+              50.21431505213645
+            ],
+            [
+              -66.24521625159589,
+              50.32633595301861
+            ],
+            [
+              -66.10846175719392,
+              50.323016680612
+            ],
+            [
+              -66.11523979195172,
+              50.21100458561566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 29,
+        "label": "29",
+        "route": "shared",
+        "source": "ashuanipi",
+        "page": 34,
+        "nts": "22J01",
+        "utm_zone": 19,
+        "rotation_deg": 180.0,
+        "map_scale": 49925.405,
+        "rms_m": 3.791,
+        "max_m": 6.733,
+        "n_points": 120,
+        "guide_slug": "moisie-via-lac-de-mille-bernard-goutier-2023",
+        "crs_epsg": 26919,
+        "datum": "NAD83"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.99746878671428,
+              50.17293607622234
+            ],
+            [
+              -66.13382103726083,
+              50.1763773803166
+            ],
+            [
+              -66.12708903854733,
+              50.28838567388546
+            ],
+            [
+              -65.99041536256196,
+              50.2849359683528
+            ],
+            [
+              -65.99746878671428,
+              50.17293607622234
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

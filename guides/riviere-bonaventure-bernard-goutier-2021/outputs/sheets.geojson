@@ -1,20 +1,552 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":4,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.54,"water_score":0.6694,"water_margin":0.3529,"nts":"22A13"},"geometry":{"type":"Polygon","coordinates":[[[-65.527930484058558,48.757166804425545],[-65.612607783915706,48.755265876413397],[-65.61633035477756,48.826897929598452],[-65.531533313898294,48.82880358351975],[-65.527930484058558,48.757166804425545]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":5,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.6,"water_score":0.3846,"water_margin":0.1512,"nts":"22A12"},"geometry":{"type":"Polygon","coordinates":[[[-65.50823184337554,48.693411337120608],[-65.592794348058803,48.691531083763778],[-65.596478507561571,48.763175103575009],[-65.511799177121858,48.765059984305566],[-65.50823184337554,48.693411337120608]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":6,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.86,"water_score":0.4713,"water_margin":0.2895,"nts":"22A12"},"geometry":{"type":"Polygon","coordinates":[[[-65.471859280914913,48.632779656755886],[-65.556334117302171,48.630923196614731],[-65.559968501522945,48.702558244611978],[-65.475369562708153,48.704419433808127],[-65.471859280914913,48.632779656755886]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":7,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.02,"water_score":0.52,"water_margin":0.3664,"nts":"22A12"},"geometry":{"type":"Polygon","coordinates":[[[-65.458756555527728,48.569094886969424],[-65.54322012929488,48.567248459828939],[-65.546817687835897,48.638882363092307],[-65.462238085149352,48.640733318961068],[-65.458756555527728,48.569094886969424]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":8,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.84,"water_score":0.4135,"water_margin":0.2069,"nts":"22A11"},"geometry":{"type":"Polygon","coordinates":[[[-65.437596565171745,48.508138688537144],[-65.521848076761586,48.506312034754977],[-65.525412206415538,48.577948173575471],[-65.441041404153935,48.579779390732476],[-65.437596565171745,48.508138688537144]]]}},
-{"type":"Feature","properties":{"sheet":6,"page":9,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.32,"water_score":0.3856,"water_margin":0.2201,"nts":"22A06"},"geometry":{"type":"Polygon","coordinates":[[[-65.415898331484456,48.444216357620171],[-65.500060330630859,48.442409252206915],[-65.503586952051066,48.514040753664347],[-65.419304643265448,48.51585240835125],[-65.415898331484456,48.444216357620171]]]}},
-{"type":"Feature","properties":{"sheet":7,"page":10,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.13,"water_score":0.3375,"water_margin":0.1958,"nts":"22A06"},"geometry":{"type":"Polygon","coordinates":[[[-65.434768229004121,48.381481150777716],[-65.518834311375983,48.379659157008447],[-65.52237599165575,48.451259415331819],[-65.438191932790545,48.453085749978726],[-65.434768229004121,48.381481150777716]]]}},
-{"type":"Feature","properties":{"sheet":8,"page":11,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.72,"water_score":0.4019,"water_margin":0.2329,"nts":"22A06"},"geometry":{"type":"Polygon","coordinates":[[[-65.430580452245266,48.318803509616487],[-65.514535277886807,48.316982603717264],[-65.518065758206433,48.388632218888979],[-65.433992565769742,48.390453682401265],[-65.430580452245266,48.318803509616487]]]}},
-{"type":"Feature","properties":{"sheet":9,"page":12,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":90,"rms_m":2.75,"water_score":0.4953,"water_margin":0.3257,"nts":"22A05"},"geometry":{"type":"Polygon","coordinates":[[[-65.561980854848827,48.27182180537708],[-65.564662399935898,48.325237450086433],[-65.453398281692202,48.327665554677154],[-65.450832518653598,48.27424539717763],[-65.561980854848827,48.27182180537708]]]}},
-{"type":"Feature","properties":{"sheet":10,"page":13,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":3.68,"water_score":0.4907,"water_margin":0.3105,"nts":"22A05"},"geometry":{"type":"Polygon","coordinates":[[[-65.546709217157343,48.231185606682679],[-65.630599888298732,48.229288153398343],[-65.634281555283337,48.300925227460738],[-65.550273390497253,48.302827421766978],[-65.546709217157343,48.231185606682679]]]}},
-{"type":"Feature","properties":{"sheet":11,"page":14,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.95,"water_score":0.5977,"water_margin":0.4526,"nts":"22A04"},"geometry":{"type":"Polygon","coordinates":[[[-65.503643472339803,48.167187223405797],[-65.587380755256703,48.165322740318452],[-65.590993608779812,48.236958121309392],[-65.507139118011523,48.238827261769423],[-65.503643472339803,48.167187223405797]]]}},
-{"type":"Feature","properties":{"sheet":12,"page":15,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":2.58,"water_score":0.6156,"water_margin":0.4089,"nts":"22A03"},"geometry":{"type":"Polygon","coordinates":[[[-65.449902564695449,48.105837059308115],[-65.533568483606061,48.104007847434183],[-65.537098006735221,48.175642945089002],[-65.45331582393915,48.177476698635118],[-65.449902564695449,48.105837059308115]]]}},
-{"type":"Feature","properties":{"sheet":13,"page":16,"guide_slug":"riviere-bonaventure-bernard-goutier-2021","crs_epsg":26920,"datum":"NAD83","rotation_deg":180,"rms_m":1.92,"water_score":0.48,"water_margin":0.0987,"nts":"22A03"},"geometry":{"type":"Polygon","coordinates":[[[-65.418879720804114,48.042389810092459],[-65.502717957605853,48.040581386811233],[-65.506196372826281,48.112212550825603],[-65.422242300064767,48.114025459644203],[-65.418879720804114,48.042389810092459]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 4,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.54,
+        "water_score": 0.6694,
+        "water_margin": 0.3529,
+        "nts": "22A13"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.52793048405856,
+              48.757166804425545
+            ],
+            [
+              -65.6126077839157,
+              48.7552658764134
+            ],
+            [
+              -65.61633035477756,
+              48.82689792959845
+            ],
+            [
+              -65.5315333138983,
+              48.82880358351975
+            ],
+            [
+              -65.52793048405856,
+              48.757166804425545
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 5,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.6,
+        "water_score": 0.3846,
+        "water_margin": 0.1512,
+        "nts": "22A12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.50823184337554,
+              48.69341133712061
+            ],
+            [
+              -65.5927943480588,
+              48.69153108376378
+            ],
+            [
+              -65.59647850756157,
+              48.76317510357501
+            ],
+            [
+              -65.51179917712186,
+              48.765059984305566
+            ],
+            [
+              -65.50823184337554,
+              48.69341133712061
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 6,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.86,
+        "water_score": 0.4713,
+        "water_margin": 0.2895,
+        "nts": "22A12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.47185928091491,
+              48.632779656755886
+            ],
+            [
+              -65.55633411730217,
+              48.63092319661473
+            ],
+            [
+              -65.55996850152295,
+              48.70255824461198
+            ],
+            [
+              -65.47536956270815,
+              48.70441943380813
+            ],
+            [
+              -65.47185928091491,
+              48.632779656755886
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 7,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.02,
+        "water_score": 0.52,
+        "water_margin": 0.3664,
+        "nts": "22A12"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.45875655552773,
+              48.569094886969424
+            ],
+            [
+              -65.54322012929488,
+              48.56724845982894
+            ],
+            [
+              -65.5468176878359,
+              48.63888236309231
+            ],
+            [
+              -65.46223808514935,
+              48.64073331896107
+            ],
+            [
+              -65.45875655552773,
+              48.569094886969424
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 8,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.84,
+        "water_score": 0.4135,
+        "water_margin": 0.2069,
+        "nts": "22A11"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.43759656517175,
+              48.508138688537144
+            ],
+            [
+              -65.52184807676159,
+              48.50631203475498
+            ],
+            [
+              -65.52541220641554,
+              48.57794817357547
+            ],
+            [
+              -65.44104140415394,
+              48.579779390732476
+            ],
+            [
+              -65.43759656517175,
+              48.508138688537144
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 6,
+        "page": 9,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.32,
+        "water_score": 0.3856,
+        "water_margin": 0.2201,
+        "nts": "22A06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.41589833148446,
+              48.44421635762017
+            ],
+            [
+              -65.50006033063086,
+              48.442409252206915
+            ],
+            [
+              -65.50358695205107,
+              48.51404075366435
+            ],
+            [
+              -65.41930464326545,
+              48.51585240835125
+            ],
+            [
+              -65.41589833148446,
+              48.44421635762017
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 7,
+        "page": 10,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.13,
+        "water_score": 0.3375,
+        "water_margin": 0.1958,
+        "nts": "22A06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.43476822900412,
+              48.38148115077772
+            ],
+            [
+              -65.51883431137598,
+              48.37965915700845
+            ],
+            [
+              -65.52237599165575,
+              48.45125941533182
+            ],
+            [
+              -65.43819193279055,
+              48.453085749978726
+            ],
+            [
+              -65.43476822900412,
+              48.38148115077772
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 8,
+        "page": 11,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.72,
+        "water_score": 0.4019,
+        "water_margin": 0.2329,
+        "nts": "22A06"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.43058045224527,
+              48.31880350961649
+            ],
+            [
+              -65.51453527788681,
+              48.316982603717264
+            ],
+            [
+              -65.51806575820643,
+              48.38863221888898
+            ],
+            [
+              -65.43399256576974,
+              48.390453682401265
+            ],
+            [
+              -65.43058045224527,
+              48.31880350961649
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 9,
+        "page": 12,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 2.75,
+        "water_score": 0.4953,
+        "water_margin": 0.3257,
+        "nts": "22A05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.56198085484883,
+              48.27182180537708
+            ],
+            [
+              -65.5646623999359,
+              48.32523745008643
+            ],
+            [
+              -65.4533982816922,
+              48.327665554677154
+            ],
+            [
+              -65.4508325186536,
+              48.27424539717763
+            ],
+            [
+              -65.56198085484883,
+              48.27182180537708
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 10,
+        "page": 13,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 3.68,
+        "water_score": 0.4907,
+        "water_margin": 0.3105,
+        "nts": "22A05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.54670921715734,
+              48.23118560668268
+            ],
+            [
+              -65.63059988829873,
+              48.22928815339834
+            ],
+            [
+              -65.63428155528334,
+              48.30092522746074
+            ],
+            [
+              -65.55027339049725,
+              48.30282742176698
+            ],
+            [
+              -65.54670921715734,
+              48.23118560668268
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 11,
+        "page": 14,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.95,
+        "water_score": 0.5977,
+        "water_margin": 0.4526,
+        "nts": "22A04"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.5036434723398,
+              48.1671872234058
+            ],
+            [
+              -65.5873807552567,
+              48.16532274031845
+            ],
+            [
+              -65.59099360877981,
+              48.23695812130939
+            ],
+            [
+              -65.50713911801152,
+              48.23882726176942
+            ],
+            [
+              -65.5036434723398,
+              48.1671872234058
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 12,
+        "page": 15,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.58,
+        "water_score": 0.6156,
+        "water_margin": 0.4089,
+        "nts": "22A03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.44990256469545,
+              48.105837059308115
+            ],
+            [
+              -65.53356848360606,
+              48.10400784743418
+            ],
+            [
+              -65.53709800673522,
+              48.175642945089
+            ],
+            [
+              -65.45331582393915,
+              48.17747669863512
+            ],
+            [
+              -65.44990256469545,
+              48.105837059308115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 13,
+        "page": 16,
+        "guide_slug": "riviere-bonaventure-bernard-goutier-2021",
+        "crs_epsg": 26920,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 1.92,
+        "water_score": 0.48,
+        "water_margin": 0.0987,
+        "nts": "22A03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -65.41887972080411,
+              48.04238981009246
+            ],
+            [
+              -65.50271795760585,
+              48.04058138681123
+            ],
+            [
+              -65.50619637282628,
+              48.1122125508256
+            ],
+            [
+              -65.42224230006477,
+              48.1140254596442
+            ],
+            [
+              -65.41887972080411,
+              48.04238981009246
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

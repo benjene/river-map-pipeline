@@ -2,8 +2,9 @@
   "guide_slug": "riviere-godbout-est-roger-gagnon-2026",
   "sheet": 3,
   "page": 5,
-  "ok": true,
-  "georef_method": "grid_lattice_water_match",
+  "ok": false,
+  "quarantine_reason": "whole_offset=43.8m>22m;quad_med_offset=61.5m>25m;quad_max_offset=68.8m>42m",
+  "georef_method": "grid_lattice_1to50k_match",
   "grid_mode": "blue",
   "grid_tilt_deg": 0.9389,
   "grid_spacing_px": [
@@ -18,6 +19,8 @@
   "width": 2399,
   "height": 3149,
   "dpi": 300.0,
+  "image_source": "embedded_raster",
+  "page_rotation_orig": 0,
   "flipped_v": false,
   "flipped_h": false,
   "px2pt": [
@@ -44,15 +47,60 @@
     595729.3309987597,
     5534194.612018841
   ],
+  "seam_split": null,
+  "subgrid_shift_m": [
+    0.0,
+    0.0
+  ],
   "n_crossings": 130,
   "fit_rms_m": 3.41,
   "fit_max_m": 9.19,
-  "water_score": 0.881,
-  "water_margin": 0.3347,
+  "water_score": 0.8515,
+  "water_margin": 0.1722,
   "water_residual_m": [
-    -15.9,
-    -24.8
+    -29.5,
+    27.7
   ],
+  "verify_whole_offset_m": 43.8,
+  "verify_quad_max_offset_m": 68.8,
+  "verify_quad_spread_m": 73.5,
+  "verify_whole_ncc": 0.86,
+  "verify_quads": [
+    {
+      "quad": "NW",
+      "dx_m": -18.8,
+      "dy_m": 13.7,
+      "offset_m": 23.3,
+      "ncc": 0.918,
+      "valid": true
+    },
+    {
+      "quad": "NE",
+      "dx_m": -53.8,
+      "dy_m": 30.1,
+      "offset_m": 61.6,
+      "ncc": 0.82,
+      "valid": true
+    },
+    {
+      "quad": "SW",
+      "dx_m": 9.0,
+      "dy_m": 68.2,
+      "offset_m": 68.8,
+      "ncc": 0.716,
+      "valid": true
+    },
+    {
+      "quad": "SE",
+      "dx_m": -20.8,
+      "dy_m": 57.8,
+      "offset_m": 61.4,
+      "ncc": 0.863,
+      "valid": true
+    }
+  ],
+  "internal_map_seam": true,
+  "chain_jump_km": null,
   "origin_native_m": [
     595000.0,
     5535000.0

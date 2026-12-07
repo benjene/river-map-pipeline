@@ -1,12 +1,236 @@
 {
-"type": "FeatureCollection",
-"name": "sheets",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"sheet":1,"page":5,"guide_slug":"aigle-desert-leduc-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":270,"rms_m":11.23,"water_score":0.6994,"water_margin":0.1469,"nts":"31J05"},"geometry":{"type":"Polygon","coordinates":[[[-75.90093626647149,46.429901096989113],[-75.900963749822211,46.338560012672986],[-76.074400260238988,46.338870042195168],[-76.074662322408116,46.430208666410806],[-75.90093626647149,46.429901096989113]]]}},
-{"type":"Feature","properties":{"sheet":2,"page":6,"guide_slug":"aigle-desert-leduc-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":180,"rms_m":2.42,"water_score":0.5702,"water_margin":0.065,"nts":"31K08"},"geometry":{"type":"Polygon","coordinates":[[[-76.000318241564443,46.380671445450432],[-76.132456700055755,46.381000168338417],[-76.13223257628826,46.500838389784086],[-75.999804019884408,46.500511699191364],[-76.000318241564443,46.380671445450432]]]}},
-{"type":"Feature","properties":{"sheet":3,"page":7,"guide_slug":"aigle-desert-leduc-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":0,"rms_m":2.35,"water_score":0.6857,"water_margin":0.1527,"nts":"31K08"},"geometry":{"type":"Polygon","coordinates":[[[-76.248491738103041,46.43374291362688],[-76.116075057473097,46.433525999639713],[-76.116310227489919,46.313689443080158],[-76.248437521951672,46.313908982956661],[-76.248491738103041,46.43374291362688]]]}},
-{"type":"Feature","properties":{"sheet":4,"page":8,"guide_slug":"aigle-desert-leduc-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":0,"rms_m":4.16,"water_score":0.8437,"water_margin":0.2034,"nts":"31K08"},"geometry":{"type":"Polygon","coordinates":[[[-76.353094249972401,46.325305433240061],[-76.221031079010402,46.325257642591374],[-76.221137681184388,46.205179129659768],[-76.35291275193525,46.205229941880297],[-76.353094249972401,46.325305433240061]]]}},
-{"type":"Feature","properties":{"sheet":5,"page":9,"guide_slug":"aigle-desert-leduc-2022","crs_epsg":26918,"datum":"NAD83","rotation_deg":90,"rms_m":1.99,"water_score":0.7948,"water_margin":0.1484,"nts":"31K01"},"geometry":{"type":"Polygon","coordinates":[[[-76.358047274921475,46.125162407610901],[-76.358422929966878,46.216506965543658],[-76.185377212232964,46.216478309436283],[-76.185287854100565,46.125130455723522],[-76.358047274921475,46.125162407610901]]]}}
-]
+  "type": "FeatureCollection",
+  "name": "sheets",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 1,
+        "page": 5,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "aigle-desert-leduc-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 270,
+        "rms_m": 2.58,
+        "water_score": 0.7894,
+        "water_margin": 0.2678,
+        "quad_max_offset_m": 22.5,
+        "internal_map_seam": false,
+        "nts": "31J05"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -75.900990629814,
+              46.42988048259847
+            ],
+            [
+              -75.90056643404336,
+              46.33848143439366
+            ],
+            [
+              -76.07484625352777,
+              46.339001924644094
+            ],
+            [
+              -76.07458544175915,
+              46.430273888116325
+            ],
+            [
+              -75.900990629814,
+              46.42988048259847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 2,
+        "page": 6,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "aigle-desert-leduc-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 180,
+        "rms_m": 2.42,
+        "water_score": 0.7945,
+        "water_margin": 0.3236,
+        "quad_max_offset_m": 36.8,
+        "internal_map_seam": false,
+        "nts": "31K08"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.00031824156444,
+              46.38067144545043
+            ],
+            [
+              -76.13245670005576,
+              46.38100016833842
+            ],
+            [
+              -76.13223257628826,
+              46.500838389784086
+            ],
+            [
+              -75.99980401988441,
+              46.500511699191364
+            ],
+            [
+              -76.00031824156444,
+              46.38067144545043
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 3,
+        "page": 7,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "aigle-desert-leduc-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 2.35,
+        "water_score": 0.8002,
+        "water_margin": 0.3841,
+        "quad_max_offset_m": 24.3,
+        "internal_map_seam": false,
+        "nts": "31K08"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.24849173810304,
+              46.43374291362688
+            ],
+            [
+              -76.1160750574731,
+              46.43352599963971
+            ],
+            [
+              -76.11631022748992,
+              46.31368944308016
+            ],
+            [
+              -76.24843752195167,
+              46.31390898295666
+            ],
+            [
+              -76.24849173810304,
+              46.43374291362688
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 4,
+        "page": 8,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "aigle-desert-leduc-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 0,
+        "rms_m": 4.16,
+        "water_score": 0.8554,
+        "water_margin": 0.3064,
+        "quad_max_offset_m": 30.1,
+        "internal_map_seam": false,
+        "nts": "31K08"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.3530942499724,
+              46.32530543324006
+            ],
+            [
+              -76.2210310790104,
+              46.325257642591374
+            ],
+            [
+              -76.22113768118439,
+              46.20517912965977
+            ],
+            [
+              -76.35291275193525,
+              46.2052299418803
+            ],
+            [
+              -76.3530942499724,
+              46.32530543324006
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet": 5,
+        "page": 9,
+        "ok": true,
+        "quarantine_reason": "",
+        "guide_slug": "aigle-desert-leduc-2022",
+        "crs_epsg": 26918,
+        "datum": "NAD83",
+        "rotation_deg": 90,
+        "rms_m": 1.99,
+        "water_score": 0.8147,
+        "water_margin": 0.3083,
+        "quad_max_offset_m": 31.8,
+        "internal_map_seam": false,
+        "nts": "31K01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.35804727492147,
+              46.1251624076109
+            ],
+            [
+              -76.35842292996688,
+              46.21650696554366
+            ],
+            [
+              -76.18537721223296,
+              46.21647830943628
+            ],
+            [
+              -76.18528785410057,
+              46.12513045572352
+            ],
+            [
+              -76.35804727492147,
+              46.1251624076109
+            ]
+          ]
+        ]
+      }
+    }
+  ]
 }

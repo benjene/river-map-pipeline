@@ -1,8 +1,40 @@
 {
-"type": "FeatureCollection",
-"name": "portages",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{"type":"Feature","properties":{"guide_slug":"riviere-noire-roxton-falls-charles-leduc-2011","author":"Charles Leduc","year":"2011","source_url":"https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011","survey_flow":"45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)","id":"P01-001","sheet":1,"length_m":null,"bank":"G","dist_km":5.216,"notes":"Labelled 'portage à G' beneath the Canyon S5 label; dashed/dotted black trail drawn along river left (west bank) bypassing the S5 ledge.","qa_status":"first_pass"},"geometry":{"type":"LineString","coordinates":[[-72.426004332860174,45.507566331948503],[-72.426035466972635,45.508287135896865],[-72.425682937265051,45.508999288327338]]}}
-]
+  "type": "FeatureCollection",
+  "name": "portages",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "guide_slug": "riviere-noire-roxton-falls-charles-leduc-2011",
+        "author": "Charles Leduc",
+        "year": "2011",
+        "source_url": "https://cartespleinair.org/cartes/riviere-noire-roxton-falls-charles-leduc-2011",
+        "survey_flow": "45 m³/s (source : Sécurité publique du Québec, débit au confluent de la Yamaska multiplié par 0.3)",
+        "id": "P01-001",
+        "sheet": 1,
+        "length_m": null,
+        "bank": "left",
+        "dist_km": 5.215,
+        "notes": "Labelled 'portage à G' beneath the Canyon S5 label; dashed/dotted black trail drawn along river left (west bank) bypassing the S5 ledge.",
+        "qa_status": "checked"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -72.42600433286017,
+            45.5075663319485
+          ],
+          [
+            -72.42603546697264,
+            45.508287135896865
+          ],
+          [
+            -72.42568293726505,
+            45.50899928832734
+          ]
+        ]
+      }
+    }
+  ]
 }

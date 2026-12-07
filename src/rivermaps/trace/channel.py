@@ -30,7 +30,7 @@ from scipy.sparse.csgraph import dijkstra
 from shapely.geometry import LineString, Point
 from shapely.ops import substring
 
-from ..config import GUIDES_DIR, get_cache_dir
+from ..config import GUIDES_DIR, get_cache_dir, write_rfc7946_geojson
 from ..hydro.elevation import fetch_dem_window
 from ..hydro.toporama import fetch_toporama_layer, toporama_water_mask
 from .satwater import SatWater
@@ -77,6 +77,11 @@ class CoarseHydroGrid:
             self.water.astype(np.float32), gx, gy, interpolation=cv2.INTER_NEAREST, borderMode=cv2.BORDER_CONSTANT, borderValue=0.0
         )
         return sampled > 0.5
+
+    def depth_at(self, x: float, y: float) -> float:
+        c, r = self.to_px(x, y)
+        ci, ri = int(np.clip(round(c), 0, self.w - 1)), int(np.clip(round(r), 0, self.h - 1))
+        return float(self.depth[ri, ci])
 
     def nearest_water_utm(self, x: float, y: float, reach_m: float = 350.0) -> tuple[float, float]:
         c, r = self.to_px(x, y)
@@ -233,10 +238,89 @@ def _apply_lidar_hand(sw: SatWater, coarse_piece: LineString) -> str:
     high_land = valid & (hand > 2.2)
     if sw.water.any() and float((sw.water & ~high_land).sum()) >= 0.25 * float(sw.water.sum()):
         sw.water = sw.water & ~high_land
+
+    # Leaf-off RGB fallback (e.g. Tomifobia): when satellite RGB water classification failed (`sw.source == "map"`),
+    # fuse 1 m bare-earth LiDAR low-HAND valley floor (`HAND <= 0.70 m` within 45 m of mapped hydrography)
+    # directly into `sw.water` and discount the incised thalweg (`HAND <= 0.45 m`) so tracing hugs the real river!
+    if sw.source == "map" and sw.map_water.any():
+        dout_map = ndimage.distance_transform_edt(~sw.map_water) * sw.m
+        lidar_thalweg = valid & (hand <= 0.70) & (dout_map <= 45.0)
+        lidar_thalweg = ndimage.binary_opening(lidar_thalweg, iterations=1)
+        if int(lidar_thalweg.sum()) >= int(150.0 / (sw.m * sw.m)):
+            sw.water = (sw.water | lidar_thalweg) & ~high_land
+            sw.depth = ndimage.distance_transform_edt(sw.water) * sw.m
+            sw.band = ndimage.distance_transform_edt(~sw.water) * sw.m <= 60.0
+            # Re-discount incised low-HAND thalweg inside sw.cost
+            thalweg_core = valid & (hand <= 0.45) & (dout_map <= 40.0)
+            sw.cost = np.where(thalweg_core, np.minimum(sw.cost, 1.5 + 18.0 / (4.0 + sw.depth)), sw.cost)
+            sw.cost = sw.cost * pen
+            return f"{src}_thalweg"
     return src
 
 
+def _unloop_coords(coords: list[tuple[float, float]], max_loop_m: float = 650.0) -> list[tuple[float, float]]:
+    """Remove any self-intersecting local loops (e.g. window-boundary teardrops or tight-meander
+    pretzels) by excising the enclosed loop cleanly at the exact crossing point so the output
+    LineString is guaranteed `is_simple == True`.
+    """
+    pts = [tuple(p) for p in coords]
+    if len(pts) < 4:
+        return pts
+    # Deduplicate consecutive identical points
+    dedup = [pts[0]]
+    for p in pts[1:]:
+        if math.hypot(p[0] - dedup[-1][0], p[1] - dedup[-1][1]) > 1e-3:
+            dedup.append(p)
+    pts = dedup
+    if len(pts) < 4 or LineString(pts).is_simple:
+        return pts
+
+    # Iteratively find and excise the earliest self-intersection loop
+    for _ in range(80):
+        if len(pts) < 4 or LineString(pts).is_simple:
+            break
+        cum = [0.0]
+        for k in range(1, len(pts)):
+            cum.append(cum[-1] + math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]))
+        found = False
+        n_seg = len(pts) - 1
+        for i in range(n_seg - 2):
+            x1a, y1a = pts[i]
+            x1b, y1b = pts[i + 1]
+            bi_x0, bi_x1 = (x1a, x1b) if x1a <= x1b else (x1b, x1a)
+            bi_y0, bi_y1 = (y1a, y1b) if y1a <= y1b else (y1b, y1a)
+            seg_i: LineString | None = None
+            for j in range(i + 2, n_seg):
+                # cum is strictly monotonic -> BREAK immediately once past max_loop_m (O(N) instead of O(N^2)!)
+                if cum[j] - cum[i + 1] > max_loop_m:
+                    break
+                x2a, y2a = pts[j]
+                x2b, y2b = pts[j + 1]
+                x0, x1 = (x2a, x2b) if x2a <= x2b else (x2b, x2a)
+                y0, y1 = (y2a, y2b) if y2a <= y2b else (y2b, y2a)
+                if x1 < bi_x0 or x0 > bi_x1 or y1 < bi_y0 or y0 > bi_y1:
+                    continue
+                if seg_i is None:
+                    seg_i = LineString([(x1a, y1a), (x1b, y1b)])
+                seg_j = LineString([(x2a, y2a), (x2b, y2b)])
+                if seg_i.intersects(seg_j):
+                    inter = seg_i.intersection(seg_j)
+                    if isinstance(inter, Point):
+                        cross = (float(inter.x), float(inter.y))
+                        pts = pts[: i + 1] + [cross] + pts[j + 1 :]
+                    else:
+                        pts = pts[: i + 1] + pts[j + 1 :]
+                    found = True
+                    break
+            if found:
+                break
+        if not found:
+            break
+    return pts
+
+
 def _smooth_line(coords: list[tuple[float, float]], win_pts: int = 5) -> LineString:
+    coords = _unloop_coords(coords)
     if len(coords) < win_pts + 2:
         return LineString(coords)
     arr = np.asarray(coords, dtype=np.float64)
@@ -250,7 +334,69 @@ def _smooth_line(coords: list[tuple[float, float]], win_pts: int = 5) -> LineStr
         for i in range(k, len(pts) - k):
             sm[i] = pts[i - k : i + k + 1].mean(axis=0)
         pts = sm
-    return LineString(pts).simplify(1.5, preserve_topology=True)
+    cleaned = _unloop_coords([tuple(p) for p in pts])
+    simp = LineString(cleaned).simplify(1.5, preserve_topology=True)
+    if not simp.is_simple:
+        simp = LineString(_unloop_coords(list(simp.coords)))
+    return simp
+
+
+def _order_window_vias(
+    cur_start: tuple[float, float],
+    aim_target: tuple[float, float],
+    piece_aim: LineString,
+    raw_vias: list[tuple[float, float, float]],
+) -> list[tuple[float, float]]:
+    """Order candidate `channel_via` points inside a window along a monotonic forward chain
+    from `cur_start` to `aim_target`, preventing tight-meander projection scrambling and
+    sharp >120 deg hairpin reversals!
+    """
+    if not raw_vias:
+        return []
+    remaining = list(raw_vias)  # list of (s_proj, x, y)
+    ordered: list[tuple[float, float]] = []
+    cur = cur_start
+    last_s = piece_aim.project(Point(cur_start))
+    # Initial forward unit tangent from cur_start along piece_aim
+    p_ahead = piece_aim.interpolate(min(piece_aim.length, last_s + 25.0))
+    prev_vec = (p_ahead.x - cur[0], p_ahead.y - cur[1])
+    pv_norm = math.hypot(*prev_vec)
+    prev_dir = (prev_vec[0] / pv_norm, prev_vec[1] / pv_norm) if pv_norm > 1.0 else None
+
+    while remaining:
+        d_cur_aim = math.hypot(aim_target[0] - cur[0], aim_target[1] - cur[1])
+        best_idx = None
+        best_cost = 1e18
+        for idx, (sv, vx, vy) in enumerate(remaining):
+            step = math.hypot(vx - cur[0], vy - cur[1])
+            if step < 20.0:
+                continue
+            d_v_aim = math.hypot(aim_target[0] - vx, aim_target[1] - vy)
+            if d_v_aim < 22.0:
+                continue
+            # Must advance along piece_aim (allowing small ±35 m bend projection wobble) OR move strictly closer to aim
+            if sv < last_s - 35.0 and d_v_aim >= d_cur_aim - 15.0:
+                continue
+            # Reject sharp >115 deg reversal relative to incoming direction (prevents hairpin spikes!)
+            if prev_dir is not None:
+                ux, uy = (vx - cur[0]) / step, (vy - cur[1]) / step
+                if ux * prev_dir[0] + uy * prev_dir[1] < -0.42:
+                    continue
+            # Prefer nearby forward vias along the channel (prevents leapfrogging across a meander bend!)
+            s_adv = max(0.0, sv - last_s)
+            score = step + 0.35 * s_adv
+            if score < best_cost:
+                best_cost = score
+                best_idx = idx
+        if best_idx is None:
+            break
+        sv, vx, vy = remaining.pop(best_idx)
+        step = math.hypot(vx - cur[0], vy - cur[1])
+        prev_dir = ((vx - cur[0]) / step, (vy - cur[1]) / step)
+        cur = (vx, vy)
+        last_s = max(last_s, sv)
+        ordered.append(cur)
+    return ordered
 
 
 def _load_overrides(gdir: Path) -> tuple[list[tuple[float, float, str]], list[dict[str, Any]]]:
@@ -320,10 +466,11 @@ def _refine_coarse_route(
         aim_target = sw.deep_point(p_aim_end[0], p_aim_end[1], 160.0) or p_aim_end
 
         # Pull ONLY through hand-specified channel_via points strictly FORWARD of cur_start
-        # and strictly BEFORE aim_target along piece_aim (prevents window-boundary teardrop loops!)
+        # and strictly BEFORE aim_target, preserving exact reviewer coords (<= 8 m snap only!)
+        # and ordering along a monotonic forward chain so meanders NEVER scramble into knots!
         s_start = piece_aim.project(Point(cur_start))
         s_end = piece_aim.project(Point(aim_target))
-        win_vias_proj: list[tuple[float, float, float]] = []
+        win_vias_raw: list[tuple[float, float, float]] = []
         for vx, vy, _ in vias:
             if not (bx0 + 30 < vx < bx1 - 30 and by0 + 30 < vy < by1 - 30):
                 continue
@@ -331,46 +478,82 @@ def _refine_coarse_route(
             if piece_aim.distance(pt_v) > 220.0:
                 continue
             sv = piece_aim.project(pt_v)
-            if s_start + 25.0 < sv < s_end - 25.0:
-                win_vias_proj.append((sv, vx, vy))
-        win_vias_proj.sort(key=lambda t: t[0])
-
-        waypoints = [cur_start]
-        last_s = s_start
-        for sv, vx, vy in win_vias_proj:
-            if sv - last_s < 25.0:
-                continue
-            if math.hypot(vx - waypoints[-1][0], vy - waypoints[-1][1]) >= 22.0 and math.hypot(vx - aim_target[0], vy - aim_target[1]) >= 22.0:
-                # Snap (±40 m) into deepest local water so minor coordinate jitter never shoots a spur onto dry bank/bluff
-                snapped = sw.deep_point(vx, vy, 40.0)
+            if s_start + 22.0 < sv < s_end - 22.0:
+                # Preserve exact reviewer coord if on water; snap at most 8 m to nearest water (NEVER 40 m onto bank!)
+                snapped = sw.snap_via_point(vx, vy, max_snap_m=8.0)
                 if snapped is not None:
-                    waypoints.append(snapped)
-                    last_s = sv
-        waypoints.append(aim_target)
-        win_vias = win_vias_proj
+                    win_vias_raw.append((sv, snapped[0], snapped[1]))
+
+        ordered_vias = _order_window_vias(cur_start, aim_target, piece_aim, win_vias_raw)
+        waypoints = [cur_start] + ordered_vias + [aim_target]
+        win_vias = ordered_vias
 
         def _trace_waypoints(engine: SatWater, pts: list[tuple[float, float]]) -> tuple[list[tuple[float, float]], bool, float]:
-            sc_out: list[tuple[float, float]] = []
-            m_sh = 1.0
-            for a, b in zip(pts[:-1], pts[1:]):
-                ln, sh = engine.trace(a, b)
-                if ln is None or sh < 0.55:
-                    ln, sh = engine.trace(a, b, wide_band=True)
-                if ln is None or sh < 0.45:
+            # Trace leg-by-leg; if an intermediate via causes a self-intersection loop, drop that conflicting via!
+            active = list(pts)
+            for _attempt in range(len(active)):
+                sc_out: list[tuple[float, float]] = []
+                m_sh = 1.0
+                bad_via_idx: int | None = None
+                failed = False
+                for leg_i, (a, b) in enumerate(zip(active[:-1], active[1:])):
+                    ln, sh = engine.trace(a, b)
+                    if ln is None or sh < 0.55:
+                        ln, sh = engine.trace(a, b, wide_band=True)
+                    # When tracing through explicit reviewer channel_via points on dark/glinted imagery seams
+                    # (e.g. Saint-Maurice strip_007), check combined satellite+hydrography water share BEFORE
+                    # ever rejecting a reviewer via!
+                    eff_sh = sh
+                    if ln is not None and len(active) > 2 and sh < 0.45 and engine.map_water.any():
+                        pts_chk = [engine.to_px(x, y) for x, y in ln.coords]
+                        comb_hits = [
+                            bool(
+                                engine.water[int(np.clip(round(r), 0, engine.h - 1)), int(np.clip(round(c), 0, engine.w - 1))]
+                                or engine.map_water[int(np.clip(round(r), 0, engine.h - 1)), int(np.clip(round(c), 0, engine.w - 1))]
+                            )
+                            for c, r in pts_chk
+                        ]
+                        eff_sh = max(sh, float(np.mean(comb_hits))) if comb_hits else sh
+                    if ln is None or eff_sh < 0.45:
+                        if 0 < leg_i < len(active) - 1:
+                            bad_via_idx = leg_i
+                        elif leg_i + 1 < len(active) - 1:
+                            bad_via_idx = leg_i + 1
+                        else:
+                            failed = True
+                        break
+                    cl = list(ln.coords)
+                    cand_coords = sc_out + (cl[1:] if sc_out else cl)
+                    # Reject via if adding this leg creates a self-intersection knot!
+                    if len(cand_coords) >= 4 and len(active) > 2 and not LineString(cand_coords).is_simple:
+                        bad_via_idx = min(leg_i + 1, len(active) - 2)
+                        break
+                    m_sh = min(m_sh, eff_sh)
+                    sc_out = cand_coords
+                if bad_via_idx is not None and 0 < bad_via_idx < len(active) - 1:
+                    active.pop(bad_via_idx)
+                    continue
+                if failed or len(sc_out) < 2:
                     return [], False, 0.0
-                m_sh = min(m_sh, sh)
-                cl = list(ln.coords)
-                if sc_out:
-                    cl = cl[1:]
-                sc_out.extend(cl)
-            return sc_out, True, m_sh
+                return sc_out, True, m_sh
+            return [], False, 0.0
 
         seg_coords, ok_all, min_share = _trace_waypoints(sw, waypoints)
+        # If explicit reviewer vias were provided and RGB SatWater failed/dropped vias on a dark imagery seam,
+        # retry on map hydrography + LiDAR HAND so reviewer mid-channel vias are ALWAYS honored!
+        if win_vias and (not ok_all or any(LineString(seg_coords).distance(Point(vx, vy)) > 30.0 for vx, vy in win_vias)):
+            sw_via = SatWater(bx0, by0, bx1, by1, epsg=epsg, map_water_fn=hydro.crop_mask, force_map=True)
+            _apply_route_bias(sw_via, piece_aim)
+            _apply_lidar_hand(sw_via, piece_aim)
+            sc_v, ok_v, sh_v = _trace_waypoints(sw_via, waypoints)
+            if ok_v and len(sc_v) >= 2 and LineString(sc_v).is_simple:
+                seg_coords, ok_all, min_share = sc_v, True, sh_v
+                sw = sw_via
 
-        traced_on = sw.source
+        traced_on = "lidar_hand_thalweg" if (sw.source == "map" and lidar_src.endswith("_thalweg")) else sw.source
         chosen_line: LineString | None = None
         if ok_all and len(seg_coords) >= 2:
-            full_ln = LineString(seg_coords)
+            full_ln = LineString(_unloop_coords(seg_coords))
             # Check agreement with reference hydrography (skip strict max check when reviewer explicitly pinned vias)
             agree_ok = True
             if sw.source == "satellite" and not win_vias:
@@ -387,14 +570,14 @@ def _refine_coarse_route(
                     agree_ok = False
 
             if not agree_ok:
-                # Fall back to reference hydrography minus bare sandbars (still honoring waypoints!)
+                # Fall back to reference hydrography + LiDAR HAND thalweg (still honoring waypoints!)
                 sw_map = SatWater(bx0, by0, bx1, by1, epsg=epsg, map_water_fn=hydro.crop_mask, force_map=True)
                 _apply_route_bias(sw_map, piece_aim)
-                _apply_lidar_hand(sw_map, piece_aim)
+                lsrc2 = _apply_lidar_hand(sw_map, piece_aim)
                 sc2, ok2, sh2 = _trace_waypoints(sw_map, waypoints)
                 if ok2 and len(sc2) >= 2 and sh2 >= 0.45:
-                    full_ln = LineString(sc2)
-                    traced_on = "map_fallback_agree"
+                    full_ln = LineString(_unloop_coords(sc2))
+                    traced_on = "lidar_hand_thalweg" if lsrc2.endswith("_thalweg") else "map_fallback_agree"
                     min_share = sh2
                 else:
                     full_ln = piece_keep
@@ -570,54 +753,135 @@ def trace_guide_channel(guide_slug: str) -> dict[str, Any]:
     epsg = int(ann["epsg"])
     vias, gap_specs = _load_overrides(gdir)
 
-    # Build ordered anchor waypoints from km_markers (upstream -> downstream, multi-river aware!)
-    descending = manifest.get("km_direction", "from_mouth") == "from_mouth"
-    km_ordered = _order_km_markers(ann.get("km_markers") or [], descending=descending)
-    if len(km_ordered) >= 2:
-        anchors = km_ordered
-        # Extend upstream/downstream if a mapped put_in or take_out sits beyond the outer km markers
-        ap_list = ann.get("access_points") or []
-        put_ins = [p for p in ap_list if p.get("kind") == "put_in" and p.get("pt_utm")]
-        if put_ins:
-            a0, a1 = anchors[0], anchors[1]
-            d01 = math.hypot(a1[0] - a0[0], a1[1] - a0[1])
-            best_pi = min(put_ins, key=lambda p: math.hypot(p["pt_utm"][0] - a0[0], p["pt_utm"][1] - a0[1]))
-            px, py = float(best_pi["pt_utm"][0]), float(best_pi["pt_utm"][1])
-            d0 = math.hypot(px - a0[0], py - a0[1])
-            d1 = math.hypot(px - a1[0], py - a1[1])
-            if 200.0 < d0 < 4000.0 and d1 > max(d0, 0.85 * d01):
-                anchors.insert(0, (px, py, round(a0[2] + d0 / 1000.0, 2)))
-        take_outs = [p for p in ap_list if p.get("kind") == "take_out" and p.get("pt_utm")]
-        if take_outs:
-            al, ap = anchors[-1], anchors[-2]
-            dlp = math.hypot(al[0] - ap[0], al[1] - ap[1])
-            best_to = min(take_outs, key=lambda p: math.hypot(p["pt_utm"][0] - al[0], p["pt_utm"][1] - al[1]))
-            tx, ty = float(best_to["pt_utm"][0]), float(best_to["pt_utm"][1])
-            dl = math.hypot(tx - al[0], ty - al[1])
-            dp = math.hypot(tx - ap[0], ty - ap[1])
-            if 200.0 < dl < 4000.0 and dp > max(dl, 0.85 * dlp):
-                anchors.append((tx, ty, round(max(0.0, al[2] - dl / 1000.0), 2)))
-    else:
-        # Fallback for guides without km markers: order access points + main rapids by sheet order
-        pts = []
-        for r in ann.get("rapids") or []:
-            if not r.get("is_alternate_arm") and r.get("anchor_utm"):
-                pts.append((float(r["anchor_utm"][0]), float(r["anchor_utm"][1]), float(r["sheet"])))
-        if len(pts) < 2:
-            raise RuntimeError(f"Not enough waypoints to trace route for {guide_slug}")
-        anchors = pts
-
-    # Compute river corridor bounding box from all sheets + anchors
-    all_e = [a[0] for a in anchors]
-    all_n = [a[1] for a in anchors]
+    # 1. Build 8 m Toporama hydrography corridor FIRST so km_markers & endpoints snap cleanly to real water!
+    all_e: list[float] = []
+    all_n: list[float] = []
     for p in sorted((gdir / "georef").glob("sheet*.json")):
         srec = json.loads(p.read_text(encoding="utf-8"))
         for e, n in srec["frame_utm"]:
-            all_e.append(e)
-            all_n.append(n)
+            all_e.append(float(e))
+            all_n.append(float(n))
+    for k in ann.get("km_markers") or []:
+        if k.get("pt_utm"):
+            all_e.append(float(k["pt_utm"][0]))
+            all_n.append(float(k["pt_utm"][1]))
+    for r in ann.get("rapids") or []:
+        if r.get("anchor_utm"):
+            all_e.append(float(r["anchor_utm"][0]))
+            all_n.append(float(r["anchor_utm"][1]))
+    for a in ann.get("access_points") or []:
+        if a.get("pt_utm"):
+            all_e.append(float(a["pt_utm"][0]))
+            all_n.append(float(a["pt_utm"][1]))
+
     bbox_utm = (min(all_e) - 1500.0, min(all_n) - 1500.0, max(all_e) + 1500.0, max(all_n) + 1500.0)
     print(f"[{guide_slug}] Building 8 m Toporama hydrography corridor ({(bbox_utm[2]-bbox_utm[0])/1000:.1f} x {(bbox_utm[3]-bbox_utm[1])/1000:.1f} km)...")
     hydro = CoarseHydroGrid(bbox_utm, epsg=epsg, m_per_px=COARSE_M)
+
+    # 2. Snap km_markers onto real hydrography first (prevents off-river text ovals like Tomifobia 40 km!)
+    raw_kms = ann.get("km_markers") or []
+    snapped_kms: list[dict[str, Any]] = []
+    for km in raw_kms:
+        if not km.get("pt_utm"):
+            continue
+        x0, y0 = float(km["pt_utm"][0]), float(km["pt_utm"][1])
+        wx, wy = hydro.nearest_water_utm(x0, y0, reach_m=500.0)
+        off = math.hypot(wx - x0, wy - y0)
+        # Skip wildly off-water text boxes (> 350 m from ANY water) if we have plenty of valid km markers
+        if off > 350.0 and len(raw_kms) >= 3:
+            print(f"  [channel] Skipping off-water km marker {km['km']} ({off:.0f} m from hydrography)")
+            continue
+        kcopy = dict(km)
+        kcopy["pt_utm"] = [wx, wy]
+        snapped_kms.append(kcopy)
+
+    descending = manifest.get("km_direction", "from_mouth") == "from_mouth"
+    km_ordered = _order_km_markers(snapped_kms, descending=descending)
+    if len(km_ordered) >= 2:
+        anchors = list(km_ordered)
+        ap_list = ann.get("access_points") or []
+        put_ins = [p for p in ap_list if p.get("kind") == "put_in" and p.get("pt_utm")]
+        take_outs = [p for p in ap_list if p.get("kind") == "take_out" and p.get("pt_utm")]
+
+        # If the final marker (e.g. floating 0 km text box in St. Lawrence shipping lane on Saint-Maurice)
+        # sits deep inside wide open water (depth > 180 m) AND a mapped take_out sits cleanly upstream within 2.5 km,
+        # terminate at the mapped take_out instead of paddling into a major shipping lane!
+        if take_outs and len(anchors) >= 2:
+            al = anchors[-1]
+            if hydro.depth_at(al[0], al[1]) > 180.0:
+                best_to = min(take_outs, key=lambda p: math.hypot(p["pt_utm"][0] - al[0], p["pt_utm"][1] - al[1]))
+                tx, ty = hydro.nearest_water_utm(float(best_to["pt_utm"][0]), float(best_to["pt_utm"][1]), reach_m=300.0)
+                d_to_end = math.hypot(tx - al[0], ty - al[1])
+                if 200.0 < d_to_end < 2600.0 and hydro.depth_at(tx, ty) < 150.0:
+                    print(f"  [channel] Trimming open-water terminal marker km {al[2]} (depth {hydro.depth_at(al[0], al[1]):.0f}m) to mapped take_out ({d_to_end:.0f}m upstream)")
+                    anchors[-1] = (tx, ty, al[2])
+
+        # Helper to extend either end cleanly to cover outer put_in / take_out OR outer main-river rapids!
+        main_rapid_pts: list[tuple[float, float]] = []
+        for r in ann.get("rapids") or []:
+            if r.get("is_alternate_arm"):
+                continue
+            pts_r = (r.get("hatch_pts_utm") or []) + (r.get("leader_pts_utm") or [])
+            if not pts_r and r.get("anchor_utm"):
+                pts_r = [r["anchor_utm"]]
+            for pr in pts_r:
+                wx, wy = hydro.nearest_water_utm(float(pr[0]), float(pr[1]), reach_m=220.0)
+                if math.hypot(wx - pr[0], wy - pr[1]) <= 200.0:
+                    main_rapid_pts.append((wx, wy))
+
+        # Upstream extension: check put_ins AND outermost upstream main-river rapids
+        up_cands: list[tuple[float, float]] = [
+            hydro.nearest_water_utm(float(p["pt_utm"][0]), float(p["pt_utm"][1]), reach_m=300.0) for p in put_ins
+        ] + main_rapid_pts
+        if up_cands:
+            a0, a1 = anchors[0], anchors[1]
+            d01 = math.hypot(a1[0] - a0[0], a1[1] - a0[1])
+            best_up = None
+            best_d0 = 0.0
+            for px, py in up_cands:
+                d0 = math.hypot(px - a0[0], py - a0[1])
+                d1 = math.hypot(px - a1[0], py - a1[1])
+                if 150.0 < d0 < 5000.0 and d1 > max(d0, 0.85 * d01):
+                    # Ensure it is genuinely upstream (closer to a0 than any other anchor)
+                    if all(d0 < math.hypot(px - ak[0], py - ak[1]) for ak in anchors[1:]):
+                        if d0 > best_d0:
+                            best_d0 = d0
+                            best_up = (px, py)
+            if best_up is not None:
+                anchors.insert(0, (best_up[0], best_up[1], round(a0[2] + best_d0 / 1000.0, 2)))
+
+        # Downstream extension: when ANY mapped take_out exists, ONLY extend to take_outs (never extend
+        # past a mapped take_out over downstream hazards like Chute Chaudière on Beaurivage!);
+        # fall back to outermost main-river rapids only if no take_out was mapped!
+        al, ap = anchors[-1], anchors[-2]
+        dn_cands: list[tuple[float, float]] = [
+            hydro.nearest_water_utm(float(p["pt_utm"][0]), float(p["pt_utm"][1]), reach_m=300.0) for p in take_outs
+        ]
+        if not dn_cands:
+            dn_cands = list(main_rapid_pts)
+        if dn_cands:
+            dlp = math.hypot(al[0] - ap[0], al[1] - ap[1])
+            best_dn = None
+            best_dl = 0.0
+            for tx, ty in dn_cands:
+                dl = math.hypot(tx - al[0], ty - al[1])
+                dp = math.hypot(tx - ap[0], ty - ap[1])
+                if 150.0 < dl < 5000.0 and dp > max(dl, 0.85 * dlp):
+                    if all(dl < math.hypot(tx - ak[0], ty - ak[1]) for ak in anchors[:-1]):
+                        if dl > best_dl:
+                            best_dl = dl
+                            best_dn = (tx, ty)
+            if best_dn is not None:
+                anchors.append((best_dn[0], best_dn[1], round(max(0.0, al[2] - best_dl / 1000.0), 2)))
+    else:
+        pts = []
+        for r in ann.get("rapids") or []:
+            if not r.get("is_alternate_arm") and r.get("anchor_utm"):
+                wx, wy = hydro.nearest_water_utm(float(r["anchor_utm"][0]), float(r["anchor_utm"][1]), reach_m=250.0)
+                pts.append((wx, wy, float(r["sheet"])))
+        if len(pts) < 2:
+            raise RuntimeError(f"Not enough waypoints to trace route for {guide_slug}")
+        anchors = pts
 
     # Trace coarse legs between consecutive anchors
     leg_lines: list[LineString] = []
@@ -675,7 +939,7 @@ def trace_guide_channel(guide_slug: str) -> dict[str, Any]:
         )
     gdf_ch = gpd.GeoDataFrame(seg_rows, crs=f"EPSG:{epsg}")
     gdf_ch.to_file(cache_ch / "channel_utm.gpkg", layer="channel", driver="GPKG")
-    gdf_ch.to_crs(4326).to_file(out_dir / "channel.geojson", driver="GeoJSON")
+    write_rfc7946_geojson(gdf_ch, out_dir / "channel.geojson")
 
     # Also save unbroken full reference line in cache (for distance stationing & gap plotting)
     gpd.GeoDataFrame([{"guide_slug": guide_slug, "length_m": refined.length, "geometry": refined}], crs=f"EPSG:{epsg}").to_file(
@@ -687,7 +951,7 @@ def trace_guide_channel(guide_slug: str) -> dict[str, Any]:
             [{"guide_slug": guide_slug, **{k: v for k, v in g.items() if k != "geometry"}, "geometry": g["geometry"]} for g in gaps],
             crs=f"EPSG:{epsg}",
         )
-        gdf_g.to_crs(4326).to_file(out_dir / "route_gaps.geojson", driver="GeoJSON")
+        write_rfc7946_geojson(gdf_g, out_dir / "route_gaps.geojson")
     else:
         (out_dir / "route_gaps.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": []}, indent=2) + "\n")
 

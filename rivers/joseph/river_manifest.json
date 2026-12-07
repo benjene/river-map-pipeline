@@ -4,10 +4,12 @@
   "guides": [
     "riviere-joseph-stephane-labelle-2005-2"
   ],
+  "layer1_passed": true,
+  "frozen_gold_exempt": false,
   "counts": {
     "channel": 1,
     "route_gaps": 0,
-    "rapids": 3,
+    "rapids": 4,
     "portages": 0,
     "camps": 2,
     "access_points": 3,

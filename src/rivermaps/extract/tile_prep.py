@@ -40,6 +40,8 @@ def extract_pdf_text_hints(pdf_path: Path, page_num: int, pt2utm: list[float]) -
     doc = pymupdf.open(str(pdf_path))
     try:
         page = doc[page_num - 1]
+        if int(page.rotation) != 0:
+            page.set_rotation(0)
         hints = []
         for blk in page.get_text("blocks"):
             x0, y0, x1, y1, txt, *_ = blk
@@ -62,20 +64,23 @@ def render_annotated_sheet_northup(
 ) -> tuple[np.ndarray, float, float, float]:
     """Render the FULL annotated PDF page (including vector labels/leaders/icons) and warp
     north-up onto exact UTM pixel grid (out_m_per_px). Returns (rgb, e_min, n_max, out_m_per_px).
+    Supports both single affine `pt2utm` and piecewise seam-split `seam_split` transforms.
     """
     doc = pymupdf.open(str(pdf_path))
     try:
         page = doc[int(sheet_rec["page"]) - 1]
+        # Force unrotated MediaBox/CropBox space so pixmap aligns 1:1 with get_image_info() & pt2utm!
+        if int(page.rotation) != 0:
+            page.set_rotation(0)
         pix = page.get_pixmap(dpi=render_dpi, alpha=False)
         page_rgb = np.frombuffer(pix.samples, dtype=np.uint8).reshape(pix.height, pix.width, 3).copy()
+        rx0, ry0 = float(page.rect.x0), float(page.rect.y0)
         pw, ph = float(page.rect.width), float(page.rect.height)
     finally:
         doc.close()
 
-    # Map rendered page pixel (rx, ry) -> page pt -> UTM
-    rpx2pt = [pw / page_rgb.shape[1], 0.0, 0.0, ph / page_rgb.shape[0], 0.0, 0.0]
-    rpx2utm = aff_compose(sheet_rec["pt2utm"], rpx2pt)
-
+    # Map rendered page pixel (rx, ry) -> unrotated page pt -> UTM
+    rpx2pt = [pw / page_rgb.shape[1], 0.0, 0.0, ph / page_rgb.shape[0], rx0, ry0]
     frame_utm = sheet_rec["frame_utm"]
     e_min = math.floor(min(p[0] for p in frame_utm) / out_m_per_px) * out_m_per_px
     e_max = math.ceil(max(p[0] for p in frame_utm) / out_m_per_px) * out_m_per_px
@@ -85,15 +90,48 @@ def render_annotated_sheet_northup(
     out_w = int(round((e_max - e_min) / out_m_per_px))
     out_h = int(round((n_max - n_min) / out_m_per_px))
 
-    a, b, c, d, e, f = rpx2utm
-    M = np.array(
-        [
-            [a / out_m_per_px, c / out_m_per_px, (e - e_min) / out_m_per_px],
-            [-b / out_m_per_px, -d / out_m_per_px, (n_max - f) / out_m_per_px],
-        ],
-        dtype=np.float32,
-    )
-    warped = cv2.warpAffine(page_rgb, M, (out_w, out_h), flags=cv2.INTER_CUBIC, borderValue=(255, 255, 255))
+    def _warp_with_pt2utm(src_img: np.ndarray, pt2utm_aff: list[float]) -> np.ndarray:
+        rpx2utm = aff_compose(pt2utm_aff, rpx2pt)
+        a, b, c, d, e, f = rpx2utm
+        M = np.array(
+            [
+                [a / out_m_per_px, c / out_m_per_px, (e - e_min) / out_m_per_px],
+                [-b / out_m_per_px, -d / out_m_per_px, (n_max - f) / out_m_per_px],
+            ],
+            dtype=np.float32,
+        )
+        return cv2.warpAffine(src_img, M, (out_w, out_h), flags=cv2.INTER_CUBIC, borderValue=(255, 255, 255))
+
+    seam = sheet_rec.get("seam_split")
+    if seam and seam.get("pt2utm_lo") and seam.get("pt2utm_hi"):
+        # Composite each half of a pasted multi-NTS page using its exact per-half affine!
+        w_lo = _warp_with_pt2utm(page_rgb, seam["pt2utm_lo"])
+        w_hi = _warp_with_pt2utm(page_rgb, seam["pt2utm_hi"])
+        # Build source-space half mask in rendered page pixels using seam split coordinate in page pts
+        ph_px, pw_px = page_rgb.shape[:2]
+        m_hi = np.zeros((ph_px, pw_px), dtype=np.uint8)
+        if seam["axis"] == "y":
+            split_pt = float(seam["coord_pt"])
+            split_ry = int(round((split_pt - ry0) * ph_px / max(1e-6, ph)))
+            m_hi[max(0, split_ry) :, :] = 255
+        else:
+            split_pt = float(seam["coord_pt"])
+            split_rx = int(round((split_pt - rx0) * pw_px / max(1e-6, pw)))
+            m_hi[:, max(0, split_rx) :] = 255
+        rpx2utm_hi = aff_compose(seam["pt2utm_hi"], rpx2pt)
+        a, b, c, d, e, f = rpx2utm_hi
+        M_hi = np.array(
+            [
+                [a / out_m_per_px, c / out_m_per_px, (e - e_min) / out_m_per_px],
+                [-b / out_m_per_px, -d / out_m_per_px, (n_max - f) / out_m_per_px],
+            ],
+            dtype=np.float32,
+        )
+        m_hi_w = cv2.warpAffine(m_hi, M_hi, (out_w, out_h), flags=cv2.INTER_NEAREST, borderValue=0) > 128
+        warped = w_lo.copy()
+        warped[m_hi_w] = w_hi[m_hi_w]
+    else:
+        warped = _warp_with_pt2utm(page_rgb, sheet_rec["pt2utm"])
     return warped, float(e_min), float(n_max), float(out_m_per_px)
 
 
